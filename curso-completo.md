@@ -1,6 +1,6 @@
 # Anatomía de una página web: los nombres para pedirle cambios a la IA
 
-> La nomenclatura de las interfaces para quien no es de tecnología: las partes de una página (encabezado, hero, barra lateral, pie), los componentes (botones, tarjetas, pestañas, modales, avisos), los formularios, los estados (hover, foco, cargando, vacío, error), la disposición, la tipografía y el color, los sistemas de diseño, la accesibilidad, los patrones de página y cómo pedirle cambios precisos a la IA, con un laboratorio por cada término.
+> La nomenclatura de las interfaces para quien no es de tecnología: las partes de una página (encabezado, hero, barra lateral, pie), los componentes (botones, tarjetas, pestañas, modales, avisos), los formularios, los estados (hover, foco, cargando, vacío, error), la disposición, la tipografía y el color, los sistemas de diseño, la accesibilidad, las buenas prácticas (jerarquía, un solo desplazamiento, espaciado, vocabulario sin ambigüedad), los patrones de página y cómo pedirle cambios precisos a la IA, con un laboratorio por cada término.
 
 Autor: Alexander A. Ramírez M.. Licencia: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/anatomia-de-una-pagina-web/
 
@@ -47,15 +47,18 @@ Las grandes zonas de una página y los nombres con que se pide mover, agregar o 
 - Pie de página (*footer*): contacto, enlaces legales y mapa del sitio
 - Migas de pan (*breadcrumbs*): Inicio > Productos > Salsas, para saber dónde estás
 - El pliegue (*above the fold*): lo que se ve antes de bajar, y por qué lo más importante va ahí
+- Inspeccionar elemento (*inspect element*): la radiografía de la página para ver cómo se llama cada parte, solo para mirar
 
 **Laboratorios**
 
 - Desarma la página: activa y desactiva cada zona (encabezado, hero, barra lateral, pie) de la página de Alimentos Ejemplo y mira cómo se llama cada hueco que queda
 - ¿Dónde está el pliegue?: cambia la altura de la pantalla y mira qué queda arriba del pliegue y qué se pierde, y mueve el botón de compra hasta que se vea sin bajar
 - Vago o preciso, estructura: elige un cambio (que el teléfono se vea más) y mira el pedido vago y el preciso para encabezado, hero y pie
+- Inspector de juguete: haz clic en una parte de la página de ejemplo y mira su nombre, su tamaño, su color y su fuente, como en el panel real del navegador
 
 **Prácticas**
 
+- En el navegador, haz clic derecho sobre un botón de un sitio público, elige «Inspeccionar» y pasa el cursor sobre los elementos del panel, sin editar nada. Qué observar: qué parte de la página se resalta, cuál es su nombre y qué tamaño tiene
 - Abre la página principal de un sitio público de noticias o de una tienda y señala, sin inspeccionar nada, el encabezado, la barra de navegación, el hero y el pie. Qué observar: qué zonas se repiten en las páginas internas del mismo sitio y cuáles cambian
 
 **La idea clave:** Antes de pedir un cambio, di en qué zona ocurre: «en el hero» y «en el pie» son dos lugares distintos para la IA, aunque para ti sea «la página».
@@ -314,11 +317,37 @@ Las cuatro prácticas básicas que puedes pedir y verificar sin ser técnico, y 
 
 **La idea clave:** La accesibilidad se pide y se verifica con cuatro cosas concretas, contraste, texto alternativo, teclado y foco visible, y se revisa antes de publicar, no después.
 
+### 14. Las reglas de una buena interfaz: jerarquía, orden, un solo desplazamiento, espacio y palabras claras
+
+Las buenas prácticas que hacen que una página se entienda sin explicarla, cómo reconocer cuando se rompen y cómo exigírselas a la IA en cada pedido.
+
+- La señalización de un aeropuerto: nadie la lee entera, y aun así todos encuentran su puerta
+- Jerarquía visual y jerarquía tipográfica (*type scale*): pocos tamaños bien escalonados para título, subtítulo, texto y notas, y no más de dos familias de letra
+- Lo más relevante, primero: cómo se recorre una pantalla (los patrones de lectura en F y en Z), arriba lo que decide, la acción principal donde el ojo la espera y los datos clave del tablero en la primera fila
+- Un solo desplazamiento: evitar el desplazamiento dentro de otro desplazamiento (*nested scroll*, scroll anidado) y el desplazamiento horizontal (*horizontal scroll*), sobre todo en el celular, y qué hacer con las tablas anchas
+- Espaciado suficiente y agrupación: espacio en blanco (*white space*), proximidad para mostrar qué va junto y áreas táctiles del tamaño de un dedo
+- Intuitivo quiere decir conocido: convenciones, consistencia y señales de uso (*affordance*), con las heurísticas de Nielsen como lista de control
+- Vocabulario sin ambigüedad: el microtexto (*microcopy*), botones con verbo («Guardar cambios», no «Aceptar»), un solo término por concepto y mensajes de error que dicen qué hacer
+- Las reglas de la casa para la IA: una lista corta de buenas prácticas que se pega al inicio de cada pedido y se revisa en cada resultado
+
+**Laboratorios**
+
+- Detector de malas prácticas: activa en la página de Alimentos Ejemplo un scroll anidado, un desplazamiento horizontal, espaciado apretado o una jerarquía plana, y mira el problema, cómo se llama y el pedido que lo arregla
+- Escala tipográfica: mueve el tamaño del título, el subtítulo y el texto, y mira cuándo se distingue cada nivel y cuándo todo parece igual de importante
+- ¿Dónde mira primero?: reordena las tarjetas del tablero de ventas y mira el recorrido de lectura y cuánto tarda en encontrarse el dato que decide
+- Palabras que no se confunden: elige entre etiquetas ambiguas y claras para botones y mensajes, y mira cuántas personas simuladas se equivocan con cada una
+
+**Prácticas**
+
+- Abre un sitio público en el navegador, activa la vista de celular de las herramientas del desarrollador y recorre la página sin editar nada. Qué observar: si aparece desplazamiento horizontal, si hay una zona con su propio desplazamiento dentro de la página y si los botones tienen espacio suficiente para el dedo
+
+**La idea clave:** Una buena interfaz se entiende sin explicarla: jerarquía clara, lo importante primero, un solo desplazamiento, espacio para respirar y palabras que significan una sola cosa.
+
 ## Parte 5 · Patrones y cómo pedirle a la IA
 
-Las páginas completas que se repiten, el método para pedir cambios precisos y las herramientas del navegador para ver los nombres reales.
+Las páginas completas que se repiten, el método para pedir cambios precisos y el proyecto final.
 
-### 14. Patrones de página: aterrizaje, tablero, formulario por pasos, lista con detalle y configuración
+### 15. Patrones de página: aterrizaje, tablero, formulario por pasos, lista con detalle y configuración
 
 Las cinco plantillas que cubren casi todo lo que se pide, con las piezas de cada una y lo que suele salir mal.
 
@@ -343,7 +372,7 @@ Las cinco plantillas que cubren casi todo lo que se pide, con las piezas de cada
 
 **La idea clave:** Antes de describir una pantalla desde cero, nómbrala como un patrón: «una página de aterrizaje con hero, tres beneficios y precios» ya dice el noventa por ciento.
 
-### 15. Cómo pedirle cambios a la IA: de vago a preciso
+### 16. Cómo pedirle cambios a la IA: de vago a preciso
 
 El método completo para escribir un pedido que una IA cumple a la primera, y el flujo de revisar, corregir y no romper lo que ya estaba bien.
 
@@ -355,6 +384,7 @@ El método completo para escribir un pedido que una IA cumple a la primera, y el
 - Revisar el resultado en el celular, en los estados y con el teclado: la lista de comprobación de tres minutos
 - Qué hacen las herramientas de hoy: IA que genera páginas, edita con un clic y propone variantes (v0, Lovable, Claude y otras, como ejemplos públicos)
 - Cuando la IA se equivoca: deshacer, versionar y pedir de nuevo con más contexto
+- Proyecto final: el pedido completo de Andrea para la página y el tablero de Alimentos Ejemplo
 
 **Laboratorios**
 
@@ -363,30 +393,8 @@ El método completo para escribir un pedido que una IA cumple a la primera, y el
 - Un cambio a la vez: parte un pedido de siete cambios en siete pedidos y mira qué queda mal en el pedido largo
 - Lista de revisión: aprueba o rechaza un resultado marcando celular, estados, contraste y teclado, y mira lo que se te pasó
 
-**La idea clave:** Un buen pedido a la IA dice qué componente, en qué estado, dónde, qué cambia y qué se queda igual, y se pide de a un cambio y se revisa en el celular.
-
-### 16. Ver los nombres reales: las herramientas del navegador, solo para mirar
-
-Cómo usar «inspeccionar elemento» para descubrir cómo se llama cualquier parte de cualquier página, sin tocar nada y sin saber programar, y un proyecto que reúne todo el curso.
-
-- La radiografía: ver por dentro una página sin romperla
-- Inspeccionar elemento (*inspect element*): abrir el panel y señalar una parte de la página
-- Qué se lee sin saber programar: el nombre del componente, su tamaño, sus colores y su fuente
-- Probar un cambio sin guardarlo: por qué lo que se modifica ahí desaparece al recargar
-- Vista de celular y estados forzados (*force state*): ver el hover y el foco sin tener el cursor encima
-- Pedirle a la IA con lo que viste: copiar el nombre y la medida al pedido
-- Cuándo parar: las herramientas del navegador solo para mirar, y a quién llevar lo demás
-- Proyecto final: el pedido completo de Andrea para la página y el tablero de Alimentos Ejemplo
-
-**Laboratorios**
-
-- Inspector de juguete: haz clic en una parte de la página de ejemplo y mira su nombre, su tamaño, su color y su fuente, como en el panel real
-- Cambia sin guardar: cambia el color y el texto de un botón en el inspector de juguete, recarga y mira que todo vuelve a como estaba
-- El pedido final: arma, con todo el curso, los diez pedidos precisos para renovar la página de Alimentos Ejemplo y compáralos con una solución de referencia
-
 **Prácticas**
 
-- En el navegador, haz clic derecho sobre un botón de un sitio público, elige «Inspeccionar» y pasa el cursor sobre los elementos del panel, sin editar nada. Qué observar: qué parte de la página se resalta, cuál es su nombre y qué tamaño tiene
-- Con el panel abierto, fuerza el estado «:hover» de un botón y luego el estado «:focus». Qué observar: qué cambia en cada estado y cómo se lo pedirías a la IA
+- Con el panel «Inspeccionar» abierto en un sitio público, fuerza el estado «:hover» de un botón y luego «:focus», sin editar nada. Qué observar: qué cambia en cada estado y cómo se lo pedirías a la IA
 
-**La idea clave:** Inspeccionar es mirar, no editar: sirve para aprender cómo se llama lo que ves y para pegar ese nombre exacto en el próximo pedido.
+**La idea clave:** Un buen pedido a la IA dice qué componente, en qué estado, dónde, qué cambia y qué se queda igual, y se pide de a un cambio y se revisa en el celular.
