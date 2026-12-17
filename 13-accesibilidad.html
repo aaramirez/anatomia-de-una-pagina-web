@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accesibilidad · Anatomía de una página web: los nombres para pedirle cambios a la IA · Anatomía de una página web: los nombres para pedirle cambios a la IA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="La nomenclatura de las interfaces para quien no es de tecnología: las partes de una página (encabezado, hero, barra lateral, pie), los componentes (botones, tarjetas, pestañas, modales, avisos), los formularios, los estados (hover, foco, cargando, vacío, error), la disposición, la tipografía y el color, los sistemas de diseño, la accesibilidad, las buenas prácticas (jerarquía, un solo desplazamiento, espaciado, vocabulario sin ambigüedad), los patrones de página y cómo pedirle cambios precisos a la IA, con un laboratorio por cada término.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="accesibilidad">
+<header class="topbar"><a class="brand" href="index.html">Anatomía de una <b>página web</b>: los nombres para pedirle cambios a la IA</a><span class="eyebrow">Curso visual e interactivo · Datos e inteligencia artificial</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 13 DE 16</span><h1>Accesibilidad: que todas las personas puedan usar la página</h1><p class="lede">Andrea Salas quiere que el botón «Ver productos» resalte más y está a punto de pedirle a una inteligencia artificial (IA) un color de moda. Antes de hacerlo, este capítulo le muestra que un botón que resalta mucho pero no se lee deja afuera a clientes, y le enseña las cuatro cosas concretas que puede pedir y comprobar sin ser técnica: contraste, texto alternativo, teclado con foco visible y no depender solo del color.</p><p class="descargas"><a href="13-accesibilidad.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<section><div class="prose"><p><b>Andrea Salas</b>, coordinadora de mercadeo de <b>Alimentos Ejemplo</b>, tiene en la cabeza su tercer pedido vago: «que el botón resalte más». Su primera idea es pintarlo de mostaza, el color de acento de la marca, con las letras blancas. Se ve vistoso. Pero <b>Tomás Quintero</b>, el analista que mantiene el tablero de ventas, le recuerda algo que ella no había pensado: hay clientes que no verían esas letras, y el <b>tablero</b> (<i>dashboard</i>) de ventas de Tomás, que mira <b>Valeria Saavedra</b>, la directora financiera, tiene un gráfico que algunos compañeros no pueden leer. Este capítulo es el de los nombres para pedir que la página la pueda usar cualquier persona, y para comprobar que la inteligencia artificial (<i>artificial intelligence</i>, IA) lo cumplió.</p></div></section>
+<section><h2>La rampa y la escalera: lo que se hace para algunas personas termina sirviendo a todas</h2><div class="prose"><p>Imagina la entrada de un edificio con cuatro peldaños. Alguien propone agregar una rampa «para las personas en silla de ruedas». Cuando la rampa existe, la usan también quien empuja un coche de bebé, quien arrastra una maleta, quien tiene una pierna enyesada, el repartidor con cajas y, al final, casi todo el mundo. Lo hecho para unos pocos terminó siendo la entrada de todos.</p></div><div class="analogia"><b>Imagínalo así</b><p>La rampa de una entrada. Nadie la considera un favor especial: es parte de una entrada bien hecha. Con una página web pasa igual. El contraste suficiente, el texto alternativo, el teclado y las letras ajustables nacieron para personas ciegas, con baja visión, daltónicas o con movilidad reducida, y hoy los usa quien mira el celular al sol, quien tiene una mano ocupada, quien está en un bus lleno o quien tiene 55 años y ya no lee letra pequeña.</p></div><div class="prose"><p>La <b>accesibilidad</b> (<i>accessibility</i>, a veces escrita «a11y») es la propiedad de que una página pueda ser percibida, entendida y usada por la mayor cantidad posible de personas, con sus capacidades y sus dispositivos distintos. No es una función aparte que se agrega al final: es una forma de construir. Y para Alimentos Ejemplo es también un asunto de negocio: cada cliente que no puede leer el precio o llegar al botón «Agregar al carrito» es una venta perdida.</p></div><figure class="fig fig-esquema" id="13-diagrama-1"><div class="lienzo"><svg viewBox="0 0 1000 440" style="min-width:720px" role="img" aria-label="La rampa y la escalera. A la izquierda, una entrada con escalera: solo la usa bien quien sube peldaños. A la derecha, la misma entrada con rampa: la usan una persona en silla de ruedas, quien lleva un coche de bebé, quien arrastra una maleta, quien tiene una pierna enyesada y quien carga cajas. Debajo, la traducción a la web: contraste suficiente, texto alternativo, teclado con foco visible y lector de pantalla, que se hacen para algunas personas y terminan sirviendo a todas."><defs><marker id="g13-m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/></marker></defs>
+<text x="24" y="34" class="t t-b">LA ENTRADA CON ESCALERA</text><text x="24" y="52" class="t t-s t-m">solo pasa quien puede subir peldaños</text>
+<path d="M40 250H100V226H160V202H220V178H280V154H340V250Z" class="caja"/>
+<rect x="340" y="110" width="110" height="140" rx="4" class="caja"/><text x="395" y="186" text-anchor="middle" class="t t-s">Puerta</text>
+<text x="190" y="290" text-anchor="middle" class="t t-s t-m">cuatro peldaños</text>
+<text x="190" y="330" text-anchor="middle" class="t t-s" style="fill:var(--warm)">Quedan afuera: silla de ruedas,</text><text x="190" y="346" text-anchor="middle" class="t t-s" style="fill:var(--warm)">coche de bebé, maleta, pierna enyesada</text>
+<line x1="500" y1="20" x2="500" y2="380" class="ln ln-d"/>
+<text x="524" y="34" class="t t-b">LA MISMA ENTRADA CON RAMPA</text><text x="524" y="52" class="t t-s t-m">la hicieron para pocas personas y la usan casi todas</text>
+<path d="M540 250L840 154V250Z" class="caja" style="fill:var(--accent-soft);stroke:var(--accent)"/>
+<rect x="840" y="110" width="110" height="140" rx="4" class="caja"/><text x="895" y="186" text-anchor="middle" class="t t-s">Puerta</text>
+<text x="690" y="290" text-anchor="middle" class="t t-s t-m">una pendiente suave</text>
+<text x="690" y="330" text-anchor="middle" class="t t-s" style="fill:var(--good)">Pasan todas: silla de ruedas, coche de bebé,</text><text x="690" y="346" text-anchor="middle" class="t t-s" style="fill:var(--good)">maleta, pierna enyesada, cajas y quien sube peldaños</text>
+<rect x="24" y="372" width="952" height="56" rx="10" class="caja" style="fill:var(--accent-soft);stroke:var(--accent)"/>
+<text x="500" y="394" text-anchor="middle" class="t t-b">En la web: contraste, texto alternativo, teclado con foco visible, lector de pantalla</text>
+<text x="500" y="414" text-anchor="middle" class="t t-s">Son la rampa de la página: nacieron para algunas personas y las usa todo el mundo, al sol, con prisa o con una mano ocupada.</text>
+</svg></div><figcaption><b>La rampa de la web.</b> A la izquierda, una entrada con escalera: pasa quien puede subir peldaños. A la derecha, la misma entrada con rampa: pasan además la silla de ruedas, el coche de bebé, la maleta, la pierna enyesada y las cajas. Abajo, la traducción a la web: contraste, texto alternativo, teclado con foco visible y lector de pantalla son la rampa de la página. Lo que nació para algunas personas lo usa todo el mundo.</figcaption></figure><div class="prose"><p>Hay una ayuda para el camino: las <b>pautas de accesibilidad para el contenido web</b> (<i>Web Content Accessibility Guidelines</i>, <b>WCAG</b>), publicadas por el <b>W3C</b> (<i>World Wide Web Consortium</i>, el consorcio que fija los estándares de la web). La versión vigente es la <b>WCAG 2.2</b> (2023). Cada requisito se llama <b>criterio</b> y tiene un nivel: <b>A</b> (lo mínimo), <b>AA</b> (el nivel que casi todas las leyes y contratos piden) y <b>AAA</b> (el más exigente). Nadie espera que memorices los criterios: basta con saber sus nombres para pedirlos. «Cumple el nivel AA de WCAG 2.2» es una frase que la IA entiende, y que en una licitación o un contrato se entiende igual. Esas pautas están ordenadas por cuatro principios (que la página se pueda percibir, operar, entender y que funcione con distintas herramientas), pero en este capítulo vamos directo a las cuatro prácticas que más se ven.</p></div></section>
+<section><h2>Contraste suficiente (<i>color contrast</i>): las razones 4,5 a 1 y 3 a 1 de las pautas WCAG</h2><div class="prose"><p>El <b>contraste</b> (<i>contrast</i>) es la diferencia de luminosidad entre el color del texto y el color del fondo. Un gris claro sobre blanco se ve elegante en el monitor de diseño y desaparece en un celular a pleno sol.</p><p>Las pautas lo miden con una <b>razón de contraste</b> (<i>contrast ratio</i>), un número entre 1 a 1 (el mismo color: invisible) y 21 a 1 (negro sobre blanco). Para el nivel AA, el criterio 1.4.3 pide:</p><ul><li><b>4,5 a 1</b> para el texto normal.</li><li><b>3 a 1</b> para el <b>texto grande</b> (<i>large text</i>): desde 24 <b>píxeles</b> (<i>pixels</i>, px), el punto más pequeño de la pantalla, o desde unos 18,7 px si va en negrita.</li></ul><p>El nivel AAA sube el texto normal a <b>7 a 1</b>. Lo que se mide es la combinación, no un color suelto: el mismo mostaza es un buen fondo para letras oscuras y un mal fondo para letras blancas. Con la paleta de Alimentos Ejemplo (cada color se escribe con su <b>código de color</b>, como <code>#2E6B3A</code>):</p><div class="tbl"><table><thead><tr><th>Combinación</th><th>Razón</th><th>Resultado</th></tr></thead><tbody><tr><td>Letras crema <code>#FFF8EC</code> sobre el verde <code>#2E6B3A</code></td><td>6,06 a 1</td><td>Pasa AA</td></tr><tr><td>Letras blancas sobre el mostaza <code>#E0A526</code></td><td>2,19 a 1</td><td>No pasa</td></tr><tr><td>Letras oscuras sobre el mostaza</td><td>7,19 a 1</td><td>Pasa AA y AAA</td></tr><tr><td>Gris de la marca sobre el crema de fondo</td><td>4,83 a 1</td><td>Pasa AA</td></tr></tbody></table></div><p>El primer pedido de Andrea, un botón mostaza con letras blancas, no pasa. Ese botón es el <b>botón principal</b> (<i>primary button</i>) «Ver productos», el de la acción más importante, y vive en el <b>hero</b> (<i>hero</i>), la sección grande bajo el encabezado. Hay un segundo contraste que se olvida: el de lo que no es texto, como el borde de un campo de texto o un icono sin palabras. El criterio 1.4.11 pide <b>3 a 1</b> para esas partes, para que se vean los límites de lo que se puede tocar.</p></div><figure class="fig fig-comparacion" id="13-diagrama-2"><div class="lienzo"><svg viewBox="0 0 1000 470" style="min-width:720px" role="img" aria-label="Contraste, así no y así sí, con las razones calculadas. Así no: texto blanco sobre el botón mostaza, razón 2,19 a 1, no pasa; texto gris claro sobre blanco, razón 2,03 a 1, no pasa. Así sí: texto crema sobre el botón verde, razón 6,06 a 1, pasa el nivel AA; texto oscuro sobre el botón mostaza, razón 7,19 a 1, pasa incluso el nivel AAA; texto gris de la marca sobre crema, razón 4,83 a 1, pasa AA. Abajo, la escala de la razón de contraste de 1 a 1 hasta 21 a 1 con los umbrales 3 a 1, 4,5 a 1 y 7 a 1."><defs><marker id="g13-m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="24" y="34" class="t t-b" style="fill:var(--warm)">ASÍ NO: se lee con esfuerzo, o no se lee</text>
+<text x="524" y="34" class="t t-b" style="fill:var(--good)">ASÍ SÍ: se lee sin esfuerzo</text>
+<line x1="500" y1="20" x2="500" y2="320" class="ln ln-d"/>
+<rect x="24" y="52" width="200" height="52" rx="8" style="fill:#E0A526"/><text x="124" y="84" text-anchor="middle" class="t t-b" style="fill:#fff;font-size:15px">Ver productos</text>
+<text x="240" y="76" class="t t-b">2,19 a 1</text><text x="240" y="94" class="t t-s" style="fill:var(--warm)">No pasa ni 3 a 1</text>
+<rect x="24" y="124" width="200" height="52" rx="8" style="fill:#fff;stroke:#ddd"/><text x="124" y="156" text-anchor="middle" class="t" style="fill:#B3B7B4;font-size:15px">Precio de la caja</text>
+<text x="240" y="148" class="t t-b">2,03 a 1</text><text x="240" y="166" class="t t-s" style="fill:var(--warm)">No pasa ni 3 a 1</text>
+<text x="24" y="206" class="t t-s t-m">Texto blanco sobre mostaza, y gris claro sobre blanco:</text><text x="24" y="222" class="t t-s t-m">dos errores comunes en páginas «bonitas».</text>
+<rect x="524" y="52" width="200" height="52" rx="8" style="fill:#2E6B3A"/><text x="624" y="84" text-anchor="middle" class="t t-b" style="fill:#FFF8EC;font-size:15px">Ver productos</text>
+<text x="740" y="76" class="t t-b">6,06 a 1</text><text x="740" y="94" class="t t-s" style="fill:var(--good)">Pasa AA</text>
+<rect x="524" y="124" width="200" height="52" rx="8" style="fill:#E0A526"/><text x="624" y="156" text-anchor="middle" class="t t-b" style="fill:#1F2421;font-size:15px">Ver productos</text>
+<text x="740" y="148" class="t t-b">7,19 a 1</text><text x="740" y="166" class="t t-s" style="fill:var(--good)">Pasa AA y AAA</text>
+<rect x="524" y="196" width="200" height="52" rx="8" style="fill:#FFF8EC;stroke:#ddd"/><text x="624" y="228" text-anchor="middle" class="t" style="fill:#6B6F6C;font-size:15px">Precio de la caja</text>
+<text x="740" y="220" class="t t-b">4,83 a 1</text><text x="740" y="238" class="t t-s" style="fill:var(--good)">Pasa AA</text>
+<text x="524" y="274" class="t t-s t-m">El acento mostaza sirve de fondo si el texto es oscuro.</text>
+<text x="24" y="352" class="t t-b">La escala de la razón de contraste</text>
+<rect x="24" y="366" width="952" height="22" rx="4" style="fill:var(--line)"/>
+<rect x="24" y="366" width="190" height="22" rx="4" style="fill:var(--warm);opacity:.55"/>
+<rect x="214" y="366" width="190" height="22" style="fill:var(--accent);opacity:.45"/>
+<rect x="404" y="366" width="572" height="22" rx="4" style="fill:var(--good);opacity:.55"/>
+<line x1="24" y1="360" x2="24" y2="396" class="ln"/><line x1="214" y1="360" x2="214" y2="396" class="ln"/><line x1="404" y1="360" x2="404" y2="396" class="ln"/><line x1="976" y1="360" x2="976" y2="396" class="ln"/>
+<text x="24" y="414" text-anchor="start" class="t t-s">1 a 1</text><text x="214" y="414" text-anchor="middle" class="t t-s">3 a 1</text><text x="404" y="414" text-anchor="middle" class="t t-s">4,5 a 1</text><text x="976" y="414" text-anchor="end" class="t t-s">21 a 1</text>
+<text x="119" y="382" text-anchor="middle" class="t t-s">no pasa</text><text x="309" y="382" text-anchor="middle" class="t t-s">texto grande</text><text x="690" y="382" text-anchor="middle" class="t t-s">texto normal (AA); desde 7 a 1, AAA</text>
+<text x="500" y="448" text-anchor="middle" class="t t-s t-m">1 a 1 es el mismo color; 21 a 1, negro sobre blanco. Texto grande: desde 24 px, o 18,7 px en negrita.</text>
+</svg></div><figcaption><b>Contraste, así no y así sí.</b> A la izquierda, dos errores comunes: letras blancas sobre mostaza (2,19 a 1) y gris claro sobre blanco (2,03 a 1); ninguno pasa ni siquiera el mínimo de 3 a 1. A la derecha, tres combinaciones que sí pasan: crema sobre verde (6,06 a 1), oscuro sobre mostaza (7,19 a 1) y gris de la marca sobre crema (4,83 a 1). Abajo, la escala de 1 a 1 hasta 21 a 1, con los umbrales de 3, 4,5 y 7.</figcaption></figure><div class="prose"><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que el botón resalte más»</td><td>«Cambia el botón principal del hero a un fondo mostaza con letras oscuras, con razón de contraste de al menos 4,5 a 1, y no cambies su tamaño ni su texto»</td></tr></tbody></table></div><p>El primer laboratorio te deja probar tus propias combinaciones.</p></div><div class="lab" id="13-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Medidor de contraste</h3></div><p class="hint">Elige el color del texto y el del fondo del botón «Ver productos», o parte de una de las cuatro combinaciones de ejemplo. Mira la razón de contraste, si pasa el nivel AA para texto normal, el AA para texto grande y el AAA. Cuando no pasa, el laboratorio propone una alternativa del mismo tono que sí pasa: pruébala con el botón y lee el pedido preciso que sale. Cambia a texto grande y mira cuánto se relaja la exigencia.</p><style>
+[id="13-lab-1"] .a13l1-frame{width:100%;max-width:640px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);margin:0 auto 12px}
+[id="13-lab-1"] .a13l1-bar{display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line);background:var(--paper)}
+[id="13-lab-1"] .a13l1-bar i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
+[id="13-lab-1"] .a13l1-bar span{margin-left:8px;font:500 .72rem var(--f-mono);color:var(--muted);overflow-wrap:anywhere}
+[id="13-lab-1"] .a13l1-page{background:#FFF8EC;color:#1F2421;padding:48px 24px;display:grid;gap:12px;justify-items:start;font-family:system-ui,sans-serif}
+[id="13-lab-1"] .a13l1-page h4{margin:0;font:700 40px/1.15 system-ui,sans-serif;color:#1F2421}
+[id="13-lab-1"] .a13l1-page p{margin:0;font:400 18px/1.4 system-ui,sans-serif;color:#6B6F6C}
+[id="13-lab-1"] .a13l1-btn{border:0;border-radius:8px;padding:12px 22px;min-height:44px;font:600 1rem system-ui,sans-serif;cursor:default;max-width:100%}
+[id="13-lab-1"] .a13l1-btn.grande{font-size:1.5rem;padding:12px 26px}
+[id="13-lab-1"] .a13l1-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px;margin:10px 0}
+[id="13-lab-1"] .a13l1-ctl label{display:flex;align-items:center;gap:10px;font:600 .85rem var(--f-display);color:var(--ink)}
+[id="13-lab-1"] .a13l1-ctl input[type=color]{width:52px;height:40px;padding:0;border:1px solid var(--line);border-radius:6px;background:none}
+[id="13-lab-1"] .a13l1-tbl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+[id="13-lab-1"] .a13l1-c{border:1px solid var(--line);border-left-width:6px;border-radius:8px;padding:8px 10px;background:var(--card);font:600 .8rem var(--f-display);color:var(--ink)}
+[id="13-lab-1"] .a13l1-c small{display:block;font:500 .72rem var(--f-display);color:var(--muted)}
+[id="13-lab-1"] .a13l1-c b{font:700 .95rem var(--f-mono)}
+[id="13-lab-1"] .a13l1-c.si{border-left-color:var(--good)}
+[id="13-lab-1"] .a13l1-c.no{border-left-color:var(--warm)}
+[id="13-lab-1"] .a13l1-alt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+</style>
+<div class="btns" role="group" aria-label="Combinaciones de ejemplo">
+  <button type="button" data-p="0">Crema sobre verde</button>
+  <button type="button" data-p="1">Blanco sobre mostaza</button>
+  <button type="button" data-p="2">Oscuro sobre mostaza</button>
+  <button type="button" data-p="3">Gris claro sobre blanco</button>
+</div>
+<div class="a13l1-ctl">
+  <label>Color del texto <input type="color" id="a13l1-t" value="#fff8ec"></label>
+  <label>Color del fondo del botón <input type="color" id="a13l1-f" value="#2e6b3a"></label>
+</div>
+<div class="btns" role="group" aria-label="Tamaño del texto">
+  <button type="button" data-s="n" aria-pressed="true">Texto normal (16 px)</button>
+  <button type="button" data-s="g" aria-pressed="false">Texto grande (24 px)</button>
+</div>
+<div class="a13l1-frame" style="margin-top:12px">
+  <div class="a13l1-bar"><i></i><i></i><i></i><span>alimentos-ejemplo.test</span></div>
+  <div class="a13l1-page">
+    <h4>Del campo a tu mesa, sin atajos</h4>
+    <p>Avena, harinas y conservas hechas en la región desde 1987</p>
+    <button type="button" class="a13l1-btn" id="a13l1-b" tabindex="-1">Ver productos</button>
+  </div>
+</div>
+<div class="a13l1-tbl" id="a13l1-tbl"></div>
+<div class="a13l1-alt" id="a13l1-alt"></div>
+<div class="readout texto" aria-live="polite" id="a13l1-out"></div>
+<p class="hint">El botón del laboratorio es solo un dibujo: sirve para mirar el contraste. Fórmula de las pautas WCAG 2.2 (criterio 1.4.3): se compara la luminancia relativa del texto y del fondo. Las cifras son las mismas que da el verificador de WebAIM.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mide el contraste de tu propia página con el verificador de WebAIM</h3></div><p>Abre el verificador de contraste de WebAIM, que es público, gratuito y no pide registro. Los valores que escribirás los sacas de mirar tu página: no copies datos de tu empresa a ningún otro sitio.</p><ol class="steps"><li><span>Abre <code>https://webaim.org/resources/contrastchecker/</code>.</span></li><li><span>En «Foreground Color» escribe el color del texto y en «Background Color» el del fondo. Si no los conoces, usa los de Alimentos Ejemplo: <code>2E6B3A</code> de fondo y <code>FFF8EC</code> de texto.</span></li><li><span>Anota la razón (<i>contrast ratio</i>) y mira los avisos «Pass» o «Fail» de cada fila.</span></li><li><span>Cambia el color del texto poco a poco hasta que pase el nivel AA de texto normal.</span></li><li><span>Prueba el mostaza <code>E0A526</code> con texto blanco y luego con texto <code>1F2421</code>.</span></li></ol><p><b>Qué observar:</b> qué razón da cada combinación, si pasa el nivel AA para texto normal y para texto grande, y qué color de texto lo arregla sin cambiar el fondo. Fíjate en que el verificador separa «Normal Text» de «Large Text» y que una combinación puede pasar una y fallar la otra.</p></div></section>
+<section><h2>Texto alternativo (<i>alt text</i>): describir la imagen para quien no la ve y cómo se pide</h2><div class="prose"><p>Una persona ciega no ve la imagen del tazón de avena de la <b>tarjeta</b> (<i>card</i>) de cada producto. Un cliente con un plan de datos limitado la tiene desactivada. Un motor de búsqueda tampoco la «ve». Para todos ellos existe el <b>texto alternativo</b> (<i>alt text</i>), una descripción corta que acompaña a la imagen y que el lector de pantalla pronuncia en su lugar.</p><p>Reglas para pedirlo bien:</p><ul><li><b>Describe lo que importa</b>, no todo lo que se ve: «Tazón de avena en hojuelas con fruta» es suficiente.</li><li><b>Corto</b>, una frase. Sin empezar con «imagen de» ni «foto de»: el lector de pantalla ya anuncia que es una imagen.</li><li><b>Si la imagen es un enlace o un botón de icono</b> (<i>icon button</i>, el que lleva un dibujo en lugar de palabras), el texto describe lo que pasa al activarla («Ir al carrito», no «carrito»).</li><li><b>Si solo decora</b>, una guarda de adorno o una sombra, se pide que sea <b>decorativa</b> (<i>decorative</i>) y el lector de pantalla la salta.</li><li><b>Un gráfico del tablero</b> necesita el texto alternativo de la conclusión, y los datos en una tabla cerca: «Las ventas bajan de 11,2 millones en diciembre a 8,3 en noviembre, después de un pico de fin de año».</li></ul></div><figure class="fig fig-comparacion" id="13-diagrama-3"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:720px" role="img" aria-label="Texto alternativo, así no y así sí, sobre la imagen del tazón de avena de la tarjeta de producto. Sin texto alternativo, el lector de pantalla dice solo «imagen» o lee el nombre del archivo. Con un texto vago, «foto», dice poco. Con un buen texto alternativo, dice «Tazón de avena en hojuelas con fruta, sobre una mesa de madera». Si la imagen solo decora, se marca como decorativa y el lector de pantalla la salta."><defs><marker id="g13-m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/></marker></defs>
+<rect x="24" y="30" width="190" height="190" rx="10" style="fill:#FFF8EC;stroke:#ddd"/>
+<ellipse cx="119" cy="140" rx="62" ry="16" style="fill:#fff;stroke:#bbb"/><path d="M57 128A62 44 0 0 0 181 128Z" style="fill:#E8D3A8;stroke:#bbb"/><ellipse cx="119" cy="128" rx="62" ry="14" style="fill:#F3E3BE;stroke:#bbb"/><circle cx="98" cy="126" r="7" style="fill:#B3263E"/><circle cx="122" cy="123" r="6" style="fill:#2E6B3A"/><circle cx="142" cy="128" r="7" style="fill:#B3263E"/>
+<text x="119" y="204" text-anchor="middle" class="t t-s" style="fill:#6B6F6C">La imagen de la tarjeta</text>
+<text x="119" y="246" text-anchor="middle" class="t t-s t-b">Avena en hojuelas</text>
+<path d="M214 125H262" class="ln" style="marker-end:url(#g13-m3)"/>
+<text x="290" y="34" class="t t-b">Qué escucha quien usa un lector de pantalla</text>
+<rect x="290" y="50" width="330" height="62" rx="9" class="caja"/><text x="304" y="72" class="t t-s t-b" style="fill:var(--warm)">ASÍ NO · sin texto alternativo</text><text x="304" y="94" class="t t-s">«imagen, avena-hojuelas-final-2.jpg»</text>
+<rect x="290" y="124" width="330" height="62" rx="9" class="caja"/><text x="304" y="146" class="t t-s t-b" style="fill:var(--warm)">ASÍ NO · texto vago</text><text x="304" y="168" class="t t-s">«foto»  o  «imagen de producto»</text>
+<rect x="290" y="198" width="330" height="62" rx="9" class="caja" style="fill:var(--accent-soft);stroke:var(--good)"/><text x="304" y="220" class="t t-s t-b" style="fill:var(--good)">ASÍ SÍ · describe lo que importa</text><text x="304" y="242" class="t t-s">«Tazón de avena en hojuelas con fruta»</text>
+<text x="650" y="34" class="t t-b">Cuándo se pide</text>
+<rect x="650" y="50" width="326" height="100" rx="9" class="caja"/><text x="664" y="72" class="t t-s t-b">Si la imagen informa</text><text x="664" y="92" class="t t-s">Producto, gráfico, logo con enlace:</text><text x="664" y="110" class="t t-s">se describe en una frase corta,</text><text x="664" y="128" class="t t-s">sin empezar por «imagen de».</text>
+<rect x="650" y="162" width="326" height="98" rx="9" class="caja"/><text x="664" y="184" class="t t-s t-b">Si la imagen solo decora</text><text x="664" y="204" class="t t-s">Una guarda de adorno, un fondo:</text><text x="664" y="222" class="t t-s">se pide «imagen decorativa» y el</text><text x="664" y="240" class="t t-s">lector de pantalla la salta.</text>
+<rect x="24" y="290" width="952" height="92" rx="10" class="caja" style="fill:var(--accent-soft);stroke:var(--accent)"/>
+<text x="40" y="314" class="t t-b">Pedido a la IA</text>
+<text x="40" y="336" class="t t-s">Pedido vago: «Pon descripciones a las imágenes».</text>
+<text x="40" y="356" class="t t-s">Pedido preciso: «En cada tarjeta de producto, agrega un texto alternativo que diga qué producto es y cómo se ve;</text><text x="40" y="372" class="t t-s">las guardas de adorno, márcalas como decorativas».</text>
+</svg></div><figcaption><b>Texto alternativo, así no y así sí.</b> La imagen del tazón de avena de la tarjeta de producto, y tres lecturas posibles del lector de pantalla: sin texto alternativo («imagen» y el nombre del archivo), con un texto vago («foto») y con uno bueno («Tazón de avena en hojuelas con fruta»). A la derecha, cuándo se pide: si la imagen informa, una frase corta; si solo decora, se marca como decorativa. Abajo, el pedido vago y el preciso a la IA.</figcaption></figure><div class="prose"><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Ponle descripciones a las imágenes»</td><td>«En cada tarjeta de producto, agrega un texto alternativo con el nombre y cómo se ve; las guardas de adorno, márcalas como decorativas, y no toques los textos visibles»</td></tr></tbody></table></div></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mira el texto alternativo de una imagen en una página pública</h3></div><p>Solo mirar: no vas a editar nada en la página. Usarás las herramientas del navegador sobre un artículo de Wikipedia.</p><ol class="steps"><li><span>Abre <code>https://es.wikipedia.org/wiki/Avena</code> en tu navegador.</span></li><li><span>Haz clic derecho sobre una imagen del artículo y elige «Inspeccionar» (también con F12 en Windows y Linux, o Cmd + Opción + I en macOS).</span></li><li><span>En el panel de las herramientas busca, entre lo que está escrito de la imagen, el texto alternativo: aparece después de la palabra «alt».</span></li><li><span>Prueba con otras tres imágenes del artículo: una foto, un gráfico y un icono pequeño.</span></li></ol><p><b>Qué observar:</b> si cada imagen tiene su descripción, cuáles son cortas y útiles, y cuáles están vacías (una imagen decorativa bien marcada tiene el texto alternativo vacío, no ausente). Pregúntate si podrías entender el artículo oyendo solo esos textos.</p></div></section>
+<section><h2>Teclado (<i>keyboard navigation</i>) y foco visible (<i>focus indicator</i>): usar la página sin ratón</h2><div class="prose"><p>Muchas personas no usan ratón: quien tiene un temblor, una lesión en la mano, quien usa un lector de pantalla, quien prefiere ir rápido con el teclado. Para ellas, la <b>navegación con teclado</b> (<i>keyboard navigation</i>) es la única forma de moverse: <b>Tab</b> avanza al siguiente elemento que se puede usar, <b>Mayús + Tab</b> retrocede, <b>Enter</b> activa un botón o un enlace y la <b>barra espaciadora</b> marca una casilla o también activa un botón.</p><p>El <b>foco</b> (<i>focus</i>) es el elemento que el teclado tiene en este momento, el que recibirá el Enter. Para que se note, la página debe dibujar el <b>indicador de foco</b> (<i>focus indicator</i>), normalmente un contorno grueso alrededor. Sin él, pulsas Tab y no sabes dónde estás; es como caminar por un edificio con las luces apagadas.</p><p>Dos cosas se pueden comprobar sin ser técnico:</p><ol class="steps"><li><span><b>Todo lo que se puede usar con el ratón se alcanza con Tab</b>: los enlaces de la barra de navegación, el buscador, el botón de icono del carrito, los botones del hero y «Agregar al carrito» en cada tarjeta.</span></li><li><span><b>El orden de Tab sigue el orden de lectura</b>: de arriba abajo y de izquierda a derecha. Si el foco salta del encabezado al pie de página y después vuelve al hero, algo está mal.</span></li></ol></div><figure class="fig fig-flujo" id="13-diagrama-4"><div class="lienzo"><svg viewBox="0 0 1000 440" style="min-width:720px" role="img" aria-label="Navegación con teclado. Arriba, el encabezado de Alimentos Ejemplo con los diez puntos por donde pasa la tecla Tab, en orden de izquierda a derecha y de arriba abajo: logo, Productos, Recetas, Nosotros, Contacto, buscador, carrito, Ingresar, y en el hero los botones Ver productos y Conoce nuestras recetas. Abajo, dos botones: así no, el foco no se ve y no se sabe dónde está el teclado; así sí, el foco se ve como un contorno grueso y contrastado alrededor del botón."><defs><marker id="g13-m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/></marker></defs>
+<text x="24" y="30" class="t t-b">El recorrido de la tecla Tab: cada parada es algo que se puede usar</text>
+<rect x="24" y="44" width="952" height="196" rx="10" style="fill:#FFF8EC;stroke:#ddd"/>
+<rect x="24" y="44" width="952" height="64" rx="10" style="fill:#fff;stroke:#ddd"/>
+<text x="56" y="82" class="t t-b" style="fill:#2E6B3A">Alimentos Ejemplo</text>
+<text x="290" y="82" class="t" style="fill:#1F2421">Productos</text><text x="378" y="82" class="t" style="fill:#1F2421">Recetas</text><text x="450" y="82" class="t" style="fill:#1F2421">Nosotros</text><text x="530" y="82" class="t" style="fill:#1F2421">Contacto</text>
+<rect x="622" y="64" width="130" height="30" rx="15" style="fill:#fff;stroke:#bbb"/><text x="687" y="84" text-anchor="middle" class="t t-s" style="fill:#6B6F6C">Buscar</text>
+<rect x="760" y="64" width="60" height="30" rx="8" style="fill:#fff;stroke:#bbb"/><text x="790" y="84" text-anchor="middle" class="t t-s" style="fill:#1F2421">Carrito</text>
+<text x="880" y="84" class="t" style="fill:#2E6B3A">Ingresar</text>
+<text x="70" y="150" class="t t-b" style="fill:#1F2421;font-size:20px">Del campo a tu mesa, sin atajos</text>
+<rect x="70" y="170" width="140" height="40" rx="8" style="fill:#2E6B3A"/><text x="140" y="195" text-anchor="middle" class="t t-s t-b" style="fill:#fff">Ver productos</text>
+<rect x="226" y="170" width="190" height="40" rx="8" style="fill:#fff;stroke:#2E6B3A"/><text x="321" y="195" text-anchor="middle" class="t t-s t-b" style="fill:#2E6B3A">Conoce nuestras recetas</text>
+<g class="t t-b" text-anchor="middle" style="fill:#fff;font-size:12px">
+<circle cx="50" cy="96" r="11" style="fill:#1F4FD8"/><text x="50" y="100">1</text>
+<circle cx="316" cy="98" r="11" style="fill:#1F4FD8"/><text x="316" y="102">2</text>
+<circle cx="402" cy="98" r="11" style="fill:#1F4FD8"/><text x="402" y="102">3</text>
+<circle cx="482" cy="98" r="11" style="fill:#1F4FD8"/><text x="482" y="102">4</text>
+<circle cx="560" cy="98" r="11" style="fill:#1F4FD8"/><text x="560" y="102">5</text>
+<circle cx="687" cy="104" r="11" style="fill:#1F4FD8"/><text x="687" y="108">6</text>
+<circle cx="790" cy="104" r="11" style="fill:#1F4FD8"/><text x="790" y="108">7</text>
+<circle cx="905" cy="98" r="11" style="fill:#1F4FD8"/><text x="905" y="102">8</text>
+<circle cx="140" cy="216" r="11" style="fill:#1F4FD8"/><text x="140" y="220">9</text>
+<circle cx="321" cy="216" r="11" style="fill:#1F4FD8"/><text x="321" y="220">10</text></g>
+<text x="520" y="190" class="t t-s" style="fill:#6B6F6C">Tab avanza, Mayús + Tab retrocede, Enter y</text><text x="520" y="208" class="t t-s" style="fill:#6B6F6C">Espacio activan. El orden sigue el de lectura.</text>
+<text x="24" y="274" class="t t-b" style="fill:var(--warm)">ASÍ NO: el foco no se ve</text>
+<rect x="24" y="290" width="150" height="46" rx="8" style="fill:#2E6B3A"/><text x="99" y="318" text-anchor="middle" class="t t-s t-b" style="fill:#fff">Ver productos</text>
+<text x="24" y="362" class="t t-s">Estás en el botón, pero nada lo dice: quien usa teclado</text><text x="24" y="378" class="t t-s">no sabe dónde está y se pierde.</text>
+<text x="524" y="274" class="t t-b" style="fill:var(--good)">ASÍ SÍ: el foco se ve</text>
+<rect x="524" y="290" width="150" height="46" rx="8" style="fill:#2E6B3A;stroke:#fff;stroke-width:2"/><rect x="518" y="284" width="162" height="58" rx="11" style="fill:none;stroke:#1F4FD8;stroke-width:3.5"/><text x="599" y="318" text-anchor="middle" class="t t-s t-b" style="fill:#fff">Ver productos</text>
+<text x="524" y="362" class="t t-s">Un contorno grueso y contrastado rodea el botón activo.</text><text x="524" y="378" class="t t-s">Pedido: «muestra siempre un indicador de foco visible».</text>
+<text x="500" y="420" text-anchor="middle" class="t t-s t-m">Los números muestran el orden de Tab en la página de inicio. Si el carrito no tuviera número, no se podría usar sin ratón.</text>
+</svg></div><figcaption><b>El recorrido de Tab en la página de inicio.</b> Diez paradas numeradas sobre el encabezado y el hero de Alimentos Ejemplo: logo, los cuatro enlaces, el buscador, el carrito, Ingresar y los dos botones del hero. Abajo, el contraste que importa: el botón «Ver productos» sin indicador de foco (así no) y con un contorno grueso y contrastado (así sí).</figcaption></figure><div class="prose"><p>Las pautas WCAG exigen que todo se pueda operar con teclado (criterio 2.1.1) y que el foco sea visible (criterio 2.4.7). La versión 2.2 añadió además un criterio sobre el tamaño del <b>área táctil</b> (<i>touch target</i>), la zona donde un dedo o un puntero acierta: al menos <b>24 por 24 píxeles</b> (criterio 2.5.8, nivel AA). Tiene excepciones: puede ser más chica si a su alrededor queda espacio libre (un círculo de 24 px centrado en ella no toca otra área táctil), si el mismo control existe en otra parte con el tamaño suficiente, si es un enlace dentro de una frase, si el tamaño lo fija el navegador o si el tamaño chico es esencial. Una versión más exigente (2.5.5, nivel AAA) pide 44 por 44. Cuando el cap. <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/14-buenas-practicas.html" target="_blank" rel="noopener">14</a> hable del espaciado, volverá a esta medida.</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que se pueda usar con el teclado»</td><td>«Haz que todos los enlaces y botones del encabezado y del hero se alcancen con Tab en orden de lectura y se activen con Enter; muestra un contorno de foco de 3 px con alto contraste; no cambies el diseño»</td></tr></tbody></table></div></div><div class="lab" id="13-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Solo con el teclado</h3></div><p class="hint">Recorre la página de inicio de Alimentos Ejemplo con los botones Tab, Mayús + Tab y Enter. Cada parada se numera y el laboratorio dice dónde está el foco. Activa tres defectos, uno por uno: sin foco visible, un carrito que el teclado no alcanza y un orden de Tab desordenado, y mira cómo se pierde quien usa teclado. Cada defecto trae el pedido preciso para arreglarlo.</p><style>
+[id="13-lab-2"] .a13l2-frame{width:100%;max-width:640px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);margin:0 auto 12px}
+[id="13-lab-2"] .a13l2-bar{display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--line);background:var(--paper)}
+[id="13-lab-2"] .a13l2-bar i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
+[id="13-lab-2"] .a13l2-bar span{margin-left:8px;font:500 .72rem var(--f-mono);color:var(--muted)}
+[id="13-lab-2"] .a13l2-page{background:#FFF8EC;color:#1F2421;font-family:system-ui,sans-serif;font-size:14px}
+[id="13-lab-2"] .a13l2-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:10px 14px;background:#fff;border-bottom:1px solid #e6dfd0}
+[id="13-lab-2"] .a13l2-hero{padding:24px 14px;display:grid;gap:10px;justify-items:start}
+[id="13-lab-2"] .a13l2-hero b{font:700 1.25rem/1.2 system-ui,sans-serif}
+[id="13-lab-2"] .a13l2-row{display:flex;flex-wrap:wrap;gap:8px}
+[id="13-lab-2"] .a13l2-card{margin:0 14px 16px;padding:10px 12px;background:#fff;border:1px solid #e6dfd0;border-radius:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:space-between}
+[id="13-lab-2"] .a13l2-it{font:600 13px system-ui,sans-serif;padding:8px 10px;min-height:36px;border-radius:7px;border:1px solid transparent;background:transparent;color:#2E6B3A;position:relative;display:inline-flex;align-items:center}
+[id="13-lab-2"] .a13l2-it.p{background:#2E6B3A;color:#FFF8EC}
+[id="13-lab-2"] .a13l2-it.s{border-color:#2E6B3A}
+[id="13-lab-2"] .a13l2-it.bus{border-color:#bbb;background:#fff;color:#6B6F6C;font-weight:500;min-width:96px}
+[id="13-lab-2"] .a13l2-it.foco{outline:3px solid #1F4FD8;outline-offset:2px}
+[id="13-lab-2"] .a13l2-it.sinaro.foco{outline:none}
+[id="13-lab-2"] .a13l2-it .n{position:absolute;top:-9px;left:-6px;min-width:18px;height:18px;border-radius:9px;background:#1F4FD8;color:#fff;font:700 11px/18px system-ui,sans-serif;text-align:center}
+[id="13-lab-2"] .a13l2-it.perdido{box-shadow:inset 0 0 0 2px #C62828;opacity:.8}
+[id="13-lab-2"] .a13l2-cart{display:inline-block;margin-left:4px;background:#E0A526;color:#1F2421;border-radius:9px;padding:0 6px;font-size:11px}
+[id="13-lab-2"] .a13l2-ctl{display:flex;flex-wrap:wrap;gap:8px 20px;margin:10px 0}
+[id="13-lab-2"] .a13l2-ctl label{display:flex;align-items:center;gap:8px;font:600 .85rem var(--f-display);color:var(--ink);min-height:36px}
+</style>
+<div class="a13l2-ctl" role="group" aria-label="Defectos que puedes activar">
+  <label><input type="checkbox" id="a13l2-d1"> Sin indicador de foco visible</label>
+  <label><input type="checkbox" id="a13l2-d2"> El carrito no se alcanza con el teclado</label>
+  <label><input type="checkbox" id="a13l2-d3"> Orden de Tab desordenado</label>
+</div>
+<div class="btns" role="group" aria-label="Teclas de la prueba">
+  <button type="button" data-k="s">Tab (avanzar)</button>
+  <button type="button" data-k="b">Mayús + Tab (retroceder)</button>
+  <button type="button" data-k="e">Enter (activar)</button>
+  <button type="button" data-k="r">Volver al inicio</button>
+</div>
+<div class="a13l2-frame" style="margin-top:12px">
+  <div class="a13l2-bar"><i></i><i></i><i></i><span>alimentos-ejemplo.test</span></div>
+  <div class="a13l2-page" id="a13l2-pg"></div>
+</div>
+<div class="readout texto" aria-live="polite" id="a13l2-out"></div>
+<p class="hint">El laboratorio simula la tecla Tab con botones para que no te quedes atrapado: en una página real, Tab y Mayús + Tab hacen lo mismo. Los números azules marcan el orden en que el teclado visita cada elemento; el contorno rojo, un elemento que el teclado no alcanza.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Recorre una página pública usando solo la tecla Tab</h3></div><p>Abre <code>https://www.gov.uk/</code>, un sitio del gobierno del Reino Unido conocido por su cuidado de la accesibilidad, y no uses el ratón.</p><ol class="steps"><li><span>Pulsa Tab una vez y mira qué aparece: muchos sitios muestran primero un enlace «Skip to main content» (saltar al contenido principal).</span></li><li><span>Sigue pulsando Tab diez veces y anota qué elemento se enfoca en cada una.</span></li><li><span>Pulsa Mayús + Tab para volver atrás y Enter sobre un enlace para entrar.</span></li><li><span>Repite en un sitio comercial cualquiera, sin escribir ni comprar nada.</span></li></ol><p><b>Qué observar:</b> si siempre sabes dónde está el foco, si el orden sigue el de lectura, si alguna parte (un menú, un carrusel) te atrapa o no se alcanza, y qué sitio lo hace mejor.</p></div></section>
+<section><h2>Lector de pantalla (<i>screen reader</i>), etiquetas y orden de lectura: cómo escucha la página una persona ciega</h2><div class="prose"><p>Un <b>lector de pantalla</b> (<i>screen reader</i>) es un programa que lee en voz alta lo que hay en la pantalla y deja moverse con el teclado. Ejemplos del mercado: <b>NVDA</b> (<i>Non Visual Desktop Access</i>) y <b>JAWS</b> (<i>Job Access With Speech</i>) en Windows, VoiceOver en los equipos de Apple y TalkBack en Android. La persona no ve la maqueta: oye una lista, de arriba abajo, de lo que cada elemento <i>dice de sí mismo</i>.</p><p>De ahí salen tres requisitos que cualquiera puede pedir:</p><ul><li><b>Cada cosa que se puede usar tiene un nombre.</b> Un botón de icono del carrito sin nombre se oye como «botón». Con nombre se oye «Carrito, 2 productos, botón».</li><li><b>Cada campo tiene su etiqueta del campo</b> (<i>label</i>) visible y asociada: «Tu correo» y no solo un marcador de posición (<i>placeholder</i>) que desaparece al escribir. El formulario del boletín (cap. <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/07-formularios.html" target="_blank" rel="noopener">7</a>) lo explica a fondo.</li><li><b>El orden de lectura sigue el orden visual</b> y los títulos están bien jerarquizados, para que la persona pueda saltar de sección en sección, como quien hojea un libro por los capítulos.</li></ul></div><figure class="fig fig-comparacion" id="13-diagrama-5"><div class="lienzo"><svg viewBox="0 0 1000 420" style="min-width:720px" role="img" aria-label="Cómo escucha la página una persona ciega con un lector de pantalla. A la izquierda, la tarjeta de Avena en hojuelas con imagen, nombre, presentación, precio y el botón Agregar al carrito. En el centro, lo que dice el lector de pantalla cuando la página está bien hecha: imagen con su texto alternativo, título, presentación, precio y botón con su nombre completo. A la derecha, lo que dice cuando está mal hecha: imagen sin nombre, botón sin nombre, y un icono del carrito que se lee solo como botón."><defs><marker id="g13-m5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--accent)"/></marker></defs>
+<text x="24" y="30" class="t t-b">Lo que se ve</text>
+<rect x="24" y="44" width="230" height="300" rx="10" style="fill:#fff;stroke:#ddd"/>
+<rect x="40" y="58" width="198" height="110" rx="8" style="fill:#FFF8EC"/><ellipse cx="139" cy="126" rx="46" ry="12" style="fill:#fff;stroke:#bbb"/><path d="M93 116A46 34 0 0 0 185 116Z" style="fill:#E8D3A8;stroke:#bbb"/><ellipse cx="139" cy="116" rx="46" ry="10" style="fill:#F3E3BE;stroke:#bbb"/>
+<text x="40" y="196" class="t t-b" style="fill:#1F2421">Avena en hojuelas</text><text x="40" y="216" class="t t-s" style="fill:#6B6F6C">Caja de 24 × 500 g</text><text x="40" y="244" class="t t-b" style="fill:#1F2421;font-size:18px">US$48,00</text>
+<rect x="40" y="272" width="198" height="42" rx="8" style="fill:#2E6B3A"/><text x="139" y="298" text-anchor="middle" class="t t-s t-b" style="fill:#fff">Agregar al carrito</text>
+<text x="139" y="334" text-anchor="middle" class="t t-s" style="fill:#6B6F6C">la tarjeta de producto</text>
+<path d="M258 190H296" class="ln" style="marker-end:url(#g13-m5)"/>
+<text x="310" y="30" class="t t-b" style="fill:var(--good)">ASÍ SÍ: se entiende todo</text>
+<rect x="310" y="44" width="320" height="300" rx="10" class="caja" style="fill:var(--accent-soft);stroke:var(--good)"/>
+<text x="326" y="76" class="t t-s">1.  «Imagen: tazón de avena con fruta»</text>
+<text x="326" y="112" class="t t-s">2.  «Título: Avena en hojuelas»</text>
+<text x="326" y="148" class="t t-s">3.  «Caja de 24 por 500 gramos»</text>
+<text x="326" y="184" class="t t-s">4.  «48 dólares»</text>
+<text x="326" y="220" class="t t-s">5.  «Botón: Agregar al carrito, Avena</text><text x="326" y="236" class="t t-s">     en hojuelas»</text>
+<text x="326" y="290" class="t t-s t-m">Cada parada es un dato y un botón que dice</text><text x="326" y="306" class="t t-s t-m">qué hace y sobre qué producto.</text>
+<text x="660" y="30" class="t t-b" style="fill:var(--warm)">ASÍ NO: no se entiende</text>
+<rect x="660" y="44" width="316" height="300" rx="10" class="caja" style="stroke:var(--warm)"/>
+<text x="676" y="76" class="t t-s">1.  «Imagen»</text>
+<text x="676" y="112" class="t t-s">2.  «Avena en hojuelas»</text>
+<text x="676" y="148" class="t t-s">3.  «Caja de 24 × 500 g»</text>
+<text x="676" y="184" class="t t-s">4.  «US$48,00»</text>
+<text x="676" y="220" class="t t-s">5.  «Botón»</text>
+<text x="676" y="256" class="t t-s">6.  «Botón»  (el del carrito, sin nombre)</text>
+<text x="676" y="290" class="t t-s t-m">Cuatro tarjetas con cuatro «Botón» iguales:</text><text x="676" y="306" class="t t-s t-m">no se sabe cuál agrega qué.</text>
+<text x="500" y="384" text-anchor="middle" class="t t-s t-m">El lector de pantalla (screen reader) lee en el orden de la página, de arriba abajo, y solo lo que tiene nombre.</text>
+<text x="500" y="404" text-anchor="middle" class="t t-s t-m">Ejemplos del mercado: NVDA y JAWS en Windows, VoiceOver en Apple, TalkBack en Android.</text>
+</svg></div><figcaption><b>Cómo escucha la página una persona ciega.</b> A la izquierda, la tarjeta de «Avena en hojuelas». En el centro, lo que dice el lector de pantalla cuando está bien hecha: imagen con su texto alternativo, título, presentación, precio y un botón con nombre completo. A la derecha, la versión mal hecha: «Imagen», cuatro «Botón» idénticos y un carrito sin nombre. Cuatro tarjetas con cuatro botones que dicen lo mismo no se pueden usar.</figcaption></figure><div class="prose"><p>El mejor ejemplo de un mal nombre son los botones iguales: cuatro tarjetas con cuatro «Agregar al carrito» se oyen idénticos si no dicen a qué producto pertenecen. Por eso se pide que cada botón se identifique: «Agregar al carrito, Avena en hojuelas».</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que lo pueda leer un lector de pantalla»</td><td>«Dale nombre al botón de icono del carrito con el número de productos, haz que cada botón “Agregar al carrito” diga a qué producto pertenece, y deja el aspecto visual igual»</td></tr></tbody></table></div></div></section>
+<section><h2>No depender solo del color, subtítulos y tamaños de letra ajustables</h2><div class="prose"><p>Tres últimos hábitos, de los que más se olvidan:</p><p><b>El color no puede ser la única pista.</b> Quien no distingue el rojo del verde, o ve la página en un celular con el brillo al mínimo, pierde la información. La regla de las pautas (criterio 1.4.1): si algo se comunica con color, también debe comunicarse de otra forma. Un campo con error: borde rojo, un icono de advertencia y un mensaje que lo dice con palabras. Un gráfico del tablero: color, un trazo o una marca distinta en cada línea y el nombre escrito junto a ella.</p></div><figure class="fig fig-comparacion" id="13-diagrama-6"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:720px" role="img" aria-label="No depender solo del color. Así no: un campo de texto con el borde rojo como único aviso de error, que una persona con daltonismo rojo y verde no distingue del borde de un campo correcto. Así sí: el campo con borde rojo, un icono de advertencia y el mensaje «Escribe un correo con arroba, por ejemplo ana@correo.test». Abajo, otro caso: un gráfico con tres regiones solo por color frente a un gráfico con color, marca distinta en cada línea y nombre escrito al final de la línea."><defs><marker id="g13-m6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="24" y="30" class="t t-b" style="fill:var(--warm)">ASÍ NO: el error es solo un color</text>
+<text x="524" y="30" class="t t-b" style="fill:var(--good)">ASÍ SÍ: color, icono y palabras</text>
+<line x1="500" y1="16" x2="500" y2="372" class="ln ln-d"/>
+<text x="24" y="62" class="t t-s" style="fill:var(--ink)">Tu correo</text>
+<rect x="24" y="70" width="300" height="38" rx="6" style="fill:#fff;stroke:#C62828;stroke-width:2"/><text x="38" y="94" class="t t-s" style="fill:#6B6F6C">ana.correo</text>
+<text x="24" y="128" class="t t-s t-m">¿Hay error? Si no distingues rojo de verde, no se sabe.</text>
+<text x="524" y="62" class="t t-s" style="fill:var(--ink)">Tu correo</text>
+<rect x="524" y="70" width="300" height="38" rx="6" style="fill:#fff;stroke:#C62828;stroke-width:2"/><text x="538" y="94" class="t t-s" style="fill:#6B6F6C">ana.correo</text>
+<circle cx="800" cy="89" r="10" style="fill:#C62828"/><text x="800" y="94" text-anchor="middle" class="t t-s t-b" style="fill:#fff">!</text>
+<text x="524" y="128" class="t t-s t-b" style="fill:#C62828">Escribe un correo con arroba, por ejemplo ana@correo.test</text>
+<text x="24" y="176" class="t t-s t-b">Gráfico de líneas, solo con color</text>
+<rect x="24" y="186" width="440" height="150" rx="8" style="fill:#fff;stroke:#ddd"/>
+<polyline points="44,290 154,270 264,250 374,226 444,208" style="fill:none;stroke:#C0392B;stroke-width:3"/>
+<polyline points="44,300 154,282 264,262 374,244 444,230" style="fill:none;stroke:#3B8B3B;stroke-width:3"/>
+<polyline points="44,312 154,306 264,298 374,286 444,276" style="fill:none;stroke:#D9A21B;stroke-width:3"/>
+<text x="244" y="356" text-anchor="middle" class="t t-s t-m">Leyenda aparte: rojo, verde y ámbar. Con daltonismo se confunden.</text>
+<text x="524" y="176" class="t t-s t-b">Gráfico de líneas, con apoyo</text>
+<rect x="524" y="186" width="452" height="150" rx="8" style="fill:#fff;stroke:#ddd"/>
+<polyline points="544,290 644,270 744,250 844,226 904,208" style="fill:none;stroke:#C0392B;stroke-width:3"/>
+<polyline points="544,300 644,282 744,262 844,244 904,230" style="fill:none;stroke:#3B8B3B;stroke-width:3;stroke-dasharray:8 5"/>
+<polyline points="544,312 644,306 744,298 844,286 904,276" style="fill:none;stroke:#D9A21B;stroke-width:3;stroke-dasharray:2 5"/>
+<circle cx="904" cy="208" r="5" style="fill:#C0392B"/><rect x="899" y="225" width="10" height="10" style="fill:#3B8B3B"/><path d="M904 270l6 11h-12z" style="fill:#D9A21B"/>
+<text x="916" y="212" class="t t-s" style="fill:#1F2421">Norte</text><text x="916" y="241" class="t t-s" style="fill:#1F2421">Centro</text><text x="916" y="282" class="t t-s" style="fill:#1F2421">Sur</text>
+<text x="750" y="356" text-anchor="middle" class="t t-s t-m">Trazo distinto, marca distinta y el nombre junto a la línea.</text>
+<text x="500" y="388" text-anchor="middle" class="t t-s t-m">Regla: ninguna información puede estar solo en el color.</text>
+</svg></div><figcaption><b>No depender solo del color.</b> Arriba, un campo de texto con error: solo el borde rojo (así no) frente a borde rojo, icono de advertencia y el mensaje «Escribe un correo con arroba, por ejemplo ana@correo.test» (así sí). Abajo, el gráfico de líneas de ventas por región: tres colores con leyenda aparte frente a tres colores con trazos distintos, una marca en cada línea y su nombre al final.</figcaption></figure><div class="prose"><p><b>Los videos y el audio llevan subtítulos.</b> Un video de la fábrica sin subtítulos no sirve para una persona sorda, ni para alguien que lo mira en el transporte con el sonido apagado, ni para quien no domina el idioma. También se pide una transcripción cuando el contenido es solo audio.</p><p><b>El tamaño del texto se puede ajustar.</b> Quien usa el zoom del navegador o aumenta la letra del celular debe poder leer hasta el doble de tamaño sin que el contenido se corte ni aparezca desplazamiento horizontal (criterio 1.4.4). Una página adaptable (cap. <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/10-pagina-adaptable.html" target="_blank" rel="noopener">10</a>) ya lo hace casi sola; las letras diminutas fijas con píxeles de más lo rompen.</p></div><div class="lab" id="13-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Cómo la ve una persona daltónica</h3></div><p class="hint">Aplica filtros de daltonismo (sin rojo, sin verde, sin azul) o de escala de grises al gráfico de ventas por región del tablero de Tomás Quintero. Mira qué colores se confunden y cuál es la pareja problemática. Después activa «Añadir trazos, marcas y nombres» y comprueba cómo desaparece la confusión: el gráfico se lee igual con cualquier filtro.</p><style>
+[id="13-lab-3"] .a13l3-card{background:#fff;color:#1F2421;border:1px solid var(--line);border-radius:10px;padding:12px;max-width:640px;margin:10px auto;font-family:system-ui,sans-serif}
+[id="13-lab-3"] .a13l3-card h4{margin:0 0 6px;font:700 .95rem system-ui,sans-serif;color:#1F2421}
+[id="13-lab-3"] .a13l3-card svg{width:100%;height:auto;display:block}
+[id="13-lab-3"] .a13l3-leyenda{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:6px;font:500 13px system-ui,sans-serif;color:#1F2421}
+[id="13-lab-3"] .a13l3-leyenda span{display:inline-flex;align-items:center;gap:6px}
+[id="13-lab-3"] .a13l3-leyenda i{width:14px;height:14px;display:inline-block}
+[id="13-lab-3"] .a13l3-chk{display:flex;align-items:center;gap:8px;margin:8px 0;font:600 .85rem var(--f-display);color:var(--ink);min-height:36px}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="a13l3-pro" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.152 1.053 -0.205 0 0  0.115 0.786 0.099 0 0  -0.004 -0.048 1.052 0 0  0 0 0 1 0"/></filter>
+<filter id="a13l3-deu" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.367 0.861 -0.228 0 0  0.280 0.673 0.047 0 0  -0.012 0.043 0.969 0 0  0 0 0 1 0"/></filter>
+<filter id="a13l3-tri" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.256 -0.077 -0.179 0 0  -0.078 0.931 0.148 0 0  0.005 0.691 0.304 0 0  0 0 0 1 0"/></filter>
+<filter id="a13l3-gris" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/></filter>
+</defs></svg>
+<div class="btns" role="group" aria-label="Cómo se ve">
+  <button type="button" data-f="n" aria-pressed="true">Visión normal</button>
+  <button type="button" data-f="pro" aria-pressed="false">Sin rojo (protanopía)</button>
+  <button type="button" data-f="deu" aria-pressed="false">Sin verde (deuteranopía)</button>
+  <button type="button" data-f="tri" aria-pressed="false">Sin azul (tritanopía)</button>
+  <button type="button" data-f="gris" aria-pressed="false">Escala de grises</button>
+</div>
+<label class="a13l3-chk"><input type="checkbox" id="a13l3-ap"> Añadir trazos, marcas y nombres junto a la línea</label>
+<div class="a13l3-card" id="a13l3-vista">
+  <h4>Ventas por región · noviembre 2026 (US$ millones por mes, cifras de ejemplo)</h4>
+  <svg viewBox="0 0 600 230" role="img" aria-label="Gráfico de líneas de ventas mensuales de las regiones Norte, Centro y Sur de Alimentos Ejemplo, de diciembre a noviembre. Las tres bajan desde el pico de diciembre y luego se estabilizan; en noviembre suman 8,3 millones de dólares: Norte 3,1, Centro 3,0 y Sur 2,2." id="a13l3-g"></svg>
+  <div class="a13l3-leyenda" id="a13l3-ley"></div>
+</div>
+<div class="readout texto" aria-live="polite" id="a13l3-out"></div>
+<p class="hint">Los filtros son una simulación aproximada (matrices de Machado y otros, 2009) de cómo se ven los colores con tres tipos de daltonismo (color blindness) y sin color. Para quien ve sin daltonismo sirven para comprobar el gráfico; no reemplazan una prueba con personas. La forma más común de daltonismo dificulta distinguir el rojo del verde.</p></div><div class="caso"><b>Un caso real</b><p>Un operador de internet por fibra hasta la casa (<i>Fiber To The Home</i>, FTTH) de la región rediseñó su portal de atención (caso ilustrativo, no un cliente concreto) con un botón de pago verde claro con letras blancas, muy de moda, y recibió reclamos de clientes que no encontraban dónde pagar. La revisión mostró una razón de contraste de poco más de 2 a 1. Cambiar el color del texto a un tono oscuro, sin tocar el diseño, resolvió el caso en una tarde. La lección es la misma de Alimentos Ejemplo: una página puede estar terminada y bonita, y seguir siendo inutilizable para una parte de los clientes.</p></div></section>
+<section><h2>Pedirle a la IA que revise la accesibilidad de lo que generó y qué no puede comprobar por sí sola</h2><div class="prose"><p>Una IA que genera páginas puede cumplir casi todo lo anterior si se lo pides, y también puede revisar lo que acaba de generar. Dos usos:</p><ol class="steps"><li><span><b>Pedirlo desde el principio</b>, como una regla más que se suma a las ocho reglas de la casa del cap. <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/14-buenas-practicas.html" target="_blank" rel="noopener">14</a>: «Cumple el nivel AA de WCAG 2.2: contraste, texto alternativo, teclado con foco visible y no depender solo del color».</span></li><li><span><b>Pedir una revisión por criterios</b>: «Revisa esta página contra el nivel AA de WCAG 2.2. Lista cada problema con su lugar, su criterio y el cambio mínimo que lo arregla; no cambies nada todavía».</span></li></ol><p>Pero hay cosas que ninguna IA comprueba sola y que debes mirar tú:</p><ul><li><b>Si el texto alternativo dice lo correcto.</b> La IA puede escribir «imagen de producto» y darlo por cumplido.</li><li><b>El orden real de Tab y el foco visible</b>: se prueban pulsando Tab, como en el laboratorio.</li><li><b>Cómo suena con un lector de pantalla de verdad.</b> Es una prueba que requiere un lector o, mejor, una persona que lo use.</li><li><b>El contraste sobre imágenes y degradados</b>, donde el fondo cambia de un lugar a otro.</li><li><b>La comprensión</b>: si los mensajes de error y los textos se entienden. Eso lo prueban personas.</li></ul><p>Un revisor automático detecta a lo sumo una parte de los problemas: lo demás es trabajo humano. Por eso se revisa antes de publicar y no después, cuando ya hay clientes afuera. La teoría de cómo se evalúa una interfaz con personas está en el curso <a href="https://aaramirez.github.io/interaccion-humano-computador/" target="_blank" rel="noopener">«Interacción humano-computador»</a>; el HTML que hay detrás de todo esto, en <a href="https://aaramirez.github.io/paginas-web/" target="_blank" rel="noopener">«Páginas web»</a>. Los pedidos completos se arman en el cap. <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/16-pedirle-cambios-a-la-ia.html" target="_blank" rel="noopener">16</a>.</p><p>La idea clave: <b>La accesibilidad se pide y se verifica con cuatro cosas concretas, contraste, texto alternativo, teclado y foco visible, y se revisa antes de publicar, no después.</b></p></div><div class="quiz"><h3>Pruébate</h3><details><summary>Un botón tiene letras blancas sobre fondo mostaza y da una razón de 2,19 a 1. ¿Pasa el nivel AA? ¿Qué cambiarías?</summary><p>No pasa: el texto normal pide 4,5 a 1 y el grande, 3 a 1. Se cambia el color del texto a uno oscuro (7,19 a 1) o el fondo a uno más oscuro, sin tocar nada más.</p></details><details><summary>¿Qué se pide como texto alternativo para una imagen que solo es una guarda de adorno?</summary><p>Que se marque como decorativa, con texto vacío, para que el lector de pantalla la salte; no se escribe una descripción.</p></details><details><summary>Pulsas Tab diez veces en una página y no ves dónde está el foco. ¿Qué falla y cómo se pide?</summary><p>Falta el indicador de foco visible. Se pide un contorno grueso y contrastado en todo lo que se puede usar con teclado.</p></details><details><summary>¿Por qué un campo de texto con el borde rojo como único aviso de error no cumple?</summary><p>Porque depende solo del color: quien no distingue el rojo, o ve con poca luz, no se entera. Se añade un icono y un mensaje con palabras.</p></details><details><summary>¿Qué no puede comprobar por sí sola una IA al revisar la accesibilidad?</summary><p>Si el texto alternativo es el correcto, el orden real del teclado, cómo suena con un lector de pantalla, el contraste sobre imágenes y si los textos se entienden: eso lo revisan personas.</p></details></div><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es un enlace de salto al contenido (<i>skip link</i>) y por qué muchas páginas lo esconden hasta que se pulsa Tab?<small>Pista: busca «skip to main content» y «skip link accesibilidad».</small></li><li>¿Qué diferencia hay entre baja visión, ceguera y daltonismo, y qué necesita cada grupo de una página?<small>Pista: busca «tipos de discapacidad visual y la web» en el sitio de la iniciativa de accesibilidad del W3C (<i>Web Accessibility Initiative</i>, WAI).</small></li><li>¿Qué leyes de accesibilidad digital existen en tu país o región, y a quién obligan?<small>Pista: busca «ley de accesibilidad web» y el nombre de tu país.</small></li><li>¿Qué es el modo de contraste alto del sistema operativo y cómo cambia el aspecto de una página?<small>Pista: busca «modo de contraste alto Windows» y «forced colors».</small></li><li>¿Qué cambió entre WCAG 2.1 y WCAG 2.2, y qué criterios nuevos te tocan a ti además del tamaño del área táctil?<small>Pista: busca «What's new in WCAG 2.2» en el sitio del W3C.</small></li></ol></div><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">WCAG 2.2, la norma completa del W3C (inglés) <small>referencia</small></a><a class="vid" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" target="_blank" rel="noopener">Contraste (mínimo), criterio 1.4.3 explicado (inglés) <small>referencia</small></a><a class="vid" href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html" target="_blank" rel="noopener">Tamaño del objetivo (mínimo), criterio 2.5.8 (inglés) <small>referencia</small></a><a class="vid" href="https://www.w3.org/WAI/tutorials/images/" target="_blank" rel="noopener">Tutorial de imágenes y texto alternativo del W3C (inglés) <small>lectura</small></a><a class="vid" href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener">Verificador de contraste de WebAIM <small>herramienta</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const R=document.querySelector('[id="13-lab-1"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const P=[['#fff8ec','#2e6b3a'],['#ffffff','#e0a526'],['#1f2421','#e0a526'],['#b3b7b4','#ffffff']];
+  let grande=false;
+  function lum(h){const c=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(x=>x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4));return .2126*c[0]+.7152*c[1]+.0722*c[2];}
+  function ratio(a,b){const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);}
+  function f2(n){return n.toFixed(2).replace('.',',');}
+  function hex(c){return '#'+c.map(v=>Math.round(v).toString(16).padStart(2,'0')).join('');}
+  function mezcla(h,t,k){const c=[1,3,5].map(i=>parseInt(h.substr(i,2),16));return hex(c.map(v=>v+(t-v)*k));}
+  function alternativa(t,f,meta){
+    // acerca el texto a negro o a blanco, el que más contraste dé con el fondo
+    const hacia=ratio('#000000',f)>=ratio('#ffffff',f)?0:255;
+    for(let k=0;k<=1.0001;k+=.02){const c=mezcla(t,hacia,k);if(ratio(c,f)>=meta)return c;}
+    return null;
+  }
+  function pintar(){
+    const t=q('#a13l1-t').value,f=q('#a13l1-f').value,r=ratio(t,f);
+    const b=q('#a13l1-b');b.style.color=t;b.style.background=f;b.className='a13l1-btn'+(grande?' grande':'');
+    qa('[data-s]').forEach(x=>x.setAttribute('aria-pressed',String((x.dataset.s==='g')===grande)));
+    const ok=(m)=>r>=m;
+    const meta=grande?3:4.5;
+    const fila=[['AA texto normal',4.5],['AA texto grande',3],['AAA texto normal',7]];
+    q('#a13l1-tbl').innerHTML='<div class="a13l1-c '+(r>=meta?'si':'no')+'"><small>Razón de contraste</small><b>'+f2(r)+' a 1</b></div>'+fila.map(x=>'<div class="a13l1-c '+(ok(x[1])?'si':'no')+'"><small>'+x[0]+' (mínimo '+f2(x[1]).replace(',00','').replace(',50',',5')+' a 1)</small>'+(ok(x[1])?'Pasa':'No pasa')+'</div>').join('');
+    const alt=r>=meta?null:alternativa(t,f,meta);
+    const al=q('#a13l1-alt');al.textContent='';
+    let msg='';
+    if(r>=meta){msg='Con '+(grande?'texto grande':'texto normal')+' la razón es '+f2(r)+' a 1 y pasa el nivel AA: se lee bien. ';
+      if(r<7)msg+='No llega al nivel AAA (7 a 1), que es una meta más exigente y no obligatoria en toda la página. ';}
+    else{msg='La razón es '+f2(r)+' a 1 y el mínimo para '+(grande?'texto grande es 3':'texto normal es 4,5')+' a 1: no pasa. ';
+      if(alt){const bt=document.createElement('button');bt.type='button';bt.className='a13l1-btn';bt.textContent='Usar esta alternativa';bt.style.color=alt;bt.style.background=f;bt.style.border='1px solid var(--line)';
+        bt.addEventListener('click',()=>{q('#a13l1-t').value=alt;pintar();});al.appendChild(bt);
+        msg+='Un texto de color '+alt.toUpperCase()+' sobre el mismo fondo da '+f2(ratio(alt,f))+' a 1 y sí pasa. ';}
+      else msg+='Con este fondo no hay un texto del mismo tono que pase: cambia también el fondo. ';
+      msg+='Pedido preciso: «Cambia el color del texto del botón principal del hero a un color con razón de contraste de al menos '+(grande?'3':'4,5')+' a 1 sobre su fondo, y no cambies el fondo ni el tamaño».';}
+    q('#a13l1-out').innerHTML='<span>'+msg+'</span>';
+  }
+  qa('[data-p]').forEach(x=>x.addEventListener('click',()=>{const p=P[+x.dataset.p];q('#a13l1-t').value=p[0];q('#a13l1-f').value=p[1];pintar();}));
+  qa('[data-s]').forEach(x=>x.addEventListener('click',()=>{grande=x.dataset.s==='g';pintar();}));
+  q('#a13l1-t').addEventListener('input',pintar);q('#a13l1-f').addEventListener('input',pintar);
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="13-lab-2"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const ITEMS=[
+    {id:'logo',t:'Alimentos Ejemplo',z:'cab',c:'',n:'el logo, que lleva al inicio'},
+    {id:'prod',t:'Productos',z:'cab',n:'el enlace Productos'},
+    {id:'rec',t:'Recetas',z:'cab',n:'el enlace Recetas'},
+    {id:'nos',t:'Nosotros',z:'cab',n:'el enlace Nosotros'},
+    {id:'con',t:'Contacto',z:'cab',n:'el enlace Contacto'},
+    {id:'bus',t:'Buscar',z:'cab',c:'bus',n:'el buscador'},
+    {id:'car',t:'Carrito',z:'cab',n:'el botón de icono del carrito'},
+    {id:'ing',t:'Ingresar',z:'cab',n:'el botón fantasma Ingresar'},
+    {id:'ver',t:'Ver productos',z:'hero',c:'p',n:'el botón principal Ver productos'},
+    {id:'rcs',t:'Conoce nuestras recetas',z:'hero',c:'s',n:'el botón secundario Conoce nuestras recetas'},
+    {id:'agr',t:'Agregar al carrito',z:'card',c:'s',n:'el botón secundario Agregar al carrito de la tarjeta Avena en hojuelas'}
+  ];
+  let pos=-1,cesta=2,msg='Pulsa «Tab» para empezar. Cada pulsación mueve el foco (focus) al siguiente elemento que se puede usar.';
+  function orden(){
+    const d2=q('#a13l2-d2').checked,d3=q('#a13l2-d3').checked;
+    let o=ITEMS.filter(i=>!(d2&&i.id==='car'));
+    if(d3){const hero=o.filter(i=>i.z==='hero'),resto=o.filter(i=>i.z!=='hero');o=hero.concat(resto);}
+    return o;
+  }
+  function el(i,o,foco){
+    const idx=o.indexOf(i),inacc=idx<0;
+    const cls=['a13l2-it',i.c||'',(foco&&foco===i)?'foco':'',q('#a13l2-d1').checked?'sinaro':'',inacc?'perdido':''].join(' ');
+    return '<span class="'+cls+'">'+(inacc?'':'<span class="n">'+(idx+1)+'</span>')+i.t+(i.id==='car'?'<span class="a13l2-cart">'+cesta+'</span>':'')+'</span>';
+  }
+  function pintar(){
+    const o=orden(),foco=pos>=0?o[pos]:null,g=id=>ITEMS.find(i=>i.id===id);
+    q('#a13l2-pg').innerHTML=
+      '<div class="a13l2-head">'+['logo','prod','rec','nos','con','bus','car','ing'].map(id=>el(g(id),o,foco)).join('')+'</div>'+
+      '<div class="a13l2-hero"><b>Del campo a tu mesa, sin atajos</b><div class="a13l2-row">'+el(g('ver'),o,foco)+el(g('rcs'),o,foco)+'</div></div>'+
+      '<div class="a13l2-card"><span><b>Avena en hojuelas</b><br>Caja de 24 × 500 g · US$48,00</span>'+el(g('agr'),o,foco)+'</div>';
+    q('#a13l2-out').innerHTML='<span>'+msg+'</span>';
+  }
+  function resumen(){
+    const o=orden(),d1=q('#a13l2-d1').checked,d2=q('#a13l2-d2').checked,d3=q('#a13l2-d3').checked;
+    let s='';
+    if(d2)s+=' El carrito quedó fuera del recorrido: quien no usa ratón no puede ver su pedido ni pagar. Pedido preciso: «Haz que el botón de icono del carrito se alcance con Tab y se active con Enter».';
+    if(d3)s+=' El teclado empieza por el hero y recién después llega al encabezado: el orden no sigue el de lectura. Pedido: «Haz que el orden de Tab siga el orden visual, de arriba abajo y de izquierda a derecha».';
+    if(d1)s+=' Sin foco visible no sabes dónde estás aunque Tab funcione. Pedido: «Muestra siempre un contorno de foco de 3 px con alto contraste en todo lo que se puede usar».';
+    return s;
+  }
+  function mover(d){
+    const o=orden();
+    pos=Math.max(0,Math.min(o.length-1,(pos<0&&d<0?o.length:pos)+d));
+    const i=o[pos];
+    msg='Foco en '+i.n+' (parada '+(pos+1)+' de '+o.length+').'+(q('#a13l2-d1').checked?' Pero no se ve ningún contorno: tendrías que adivinarlo.':'');
+    msg+=resumen();
+  }
+  function enter(){
+    const o=orden();if(pos<0){msg='Todavía no hay nada enfocado: pulsa Tab primero.';return;}
+    const i=o[pos];
+    if(i.id==='agr'){cesta++;msg='Enter sobre «Agregar al carrito»: el carrito pasa a '+cesta+' productos.';}
+    else if(i.id==='car')msg='Enter sobre el carrito: se abriría tu pedido de '+cesta+' productos.';
+    else msg='Enter sobre «'+i.t+'»: se activaría '+i.n+'.';
+  }
+  qa('[data-k]').forEach(b=>b.addEventListener('click',()=>{
+    const k=b.dataset.k;
+    if(k==='s')mover(1);else if(k==='b')mover(-1);else if(k==='e')enter();else{pos=-1;cesta=2;msg='Volvimos al inicio. Pulsa «Tab» para empezar.';}
+    pintar();
+  }));
+  ['#a13l2-d1','#a13l2-d2','#a13l2-d3'].forEach(s=>q(s).addEventListener('change',()=>{pos=-1;msg='Cambiaste un defecto. Pulsa «Tab» para recorrer la página otra vez.'+resumen();pintar();}));
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="13-lab-3"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const REG=[
+    {n:'Norte',c:'#C0392B',d:'',v:[3.9,2.6,2.5,2.9,3.0,3.1,3.1,3.1,3.2,3.1,3.1,3.1],m:'c'},
+    {n:'Centro',c:'#3B8B3B',d:'9 5',v:[4.3,2.9,2.6,3.0,2.9,3.0,3.0,3.0,3.1,3.0,3.0,3.0],m:'s'},
+    {n:'Sur',c:'#D9A21B',d:'2 5',v:[3.0,1.9,1.9,2.1,2.2,2.2,2.1,2.3,2.2,2.1,2.3,2.2],m:'t'}
+  ];
+  const TXT={
+    n:'Con visión normal las tres líneas se distinguen por el color: rojo, verde y ámbar.',
+    pro:'Sin rojo, el rojo del Norte se vuelve un marrón oscuro y el verde del Centro un ocre: las dos líneas quedan casi del mismo tono. Ya no sabes cuál es cuál mirando solo el color.',
+    deu:'Sin verde, Norte (rojo) y Centro (verde) se parecen mucho: son los dos tonos de ocre. Es la forma más común de daltonismo, y la causa de que «rojo y verde» sea la pareja que se evita.',
+    tri:'Sin azul, el rojo y el verde se mantienen distintos, pero el ámbar de la región Sur se vuelve un salmón cercano al rojo del Norte: el problema cambia de pareja.',
+    gris:'Sin color, rojo y verde quedan casi del mismo gris. Así se ve la página impresa en blanco y negro, o con poca luz y el brillo bajo.'
+  };
+  const TXT2={
+    n:'Con apoyo: cada región tiene además su trazo, su marca y su nombre al final de la línea.',
+    x:' Con trazos, marcas y nombres escritos junto a cada línea, las tres regiones se distinguen aunque dos colores se confundan: el color ya no es la única pista.'
+  };
+  let f='n';
+  function pt(i,v){return [40+i*(520/11),200-(v-1)*(170/3.5)];}
+  function pintar(){
+    const ap=q('#a13l3-ap').checked;
+    let s='';
+    [1,2,3,4].forEach(v=>{const y=200-(v-1)*(170/3.5);s+='<line x1="40" x2="560" y1="'+y+'" y2="'+y+'" stroke="#e6e6e6"/><text x="32" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="#6B6F6C">'+v+'</text>';});
+    ['dic','mar','jun','sep','nov'].forEach((m,i)=>{const x=[0,3,6,9,11][i];s+='<text x="'+(40+x*(520/11))+'" y="220" text-anchor="middle" font-size="11" fill="#6B6F6C">'+m+'</text>';});
+    REG.forEach(r=>{
+      const p=r.v.map((v,i)=>pt(i,v).join(',')).join(' ');
+      s+='<polyline fill="none" stroke="'+r.c+'" stroke-width="3.5"'+(ap&&r.d?' stroke-dasharray="'+r.d+'"':'')+' points="'+p+'"/>';
+      const e=pt(11,r.v[11]);
+      if(ap){
+        if(r.m==='c')s+='<circle cx="'+e[0]+'" cy="'+e[1]+'" r="5" fill="'+r.c+'"/>';
+        if(r.m==='s')s+='<rect x="'+(e[0]-5)+'" y="'+(e[1]-5)+'" width="10" height="10" fill="'+r.c+'"/>';
+        if(r.m==='t')s+='<path d="M'+e[0]+' '+(e[1]-6)+'l6 11h-12z" fill="'+r.c+'"/>';
+        s+='<text x="'+(e[0]+10)+'" y="'+(e[1]+4)+'" font-size="12" font-weight="700" fill="#1F2421">'+r.n+' '+String(r.v[11]).replace('.',',')+'</text>';
+      }
+    });
+    const g=q('#a13l3-g');g.innerHTML=s;
+    q('#a13l3-ley').innerHTML=ap?'<span>Cada línea lleva su nombre y su valor de noviembre al final.</span>':REG.map(r=>'<span><i style="background:'+r.c+'"></i>'+r.n+'</span>').join('');
+    const fl={n:'none',pro:'url(#a13l3-pro)',deu:'url(#a13l3-deu)',tri:'url(#a13l3-tri)',gris:'url(#a13l3-gris)'}[f];
+    q('#a13l3-vista').style.filter=fl;
+    qa('[data-f]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
+    q('#a13l3-out').innerHTML='<span>'+TXT[f]+(ap?TXT2.x:' Activa «Añadir trazos, marcas y nombres» y mira si la confusión desaparece.')+' Pedido preciso: «En el gráfico de ventas por región, distingue cada línea además del color con un trazo y una marca distintos, y escribe el nombre de la región al final de la línea; no cambies los colores de la marca».</span>';
+  }
+  qa('[data-f]').forEach(b=>b.addEventListener('click',()=>{f=b.dataset.f;pintar();}));
+  q('#a13l3-ap').addEventListener('change',pintar);
+  pintar();
+})();
+</script>
+</body>
+</html>

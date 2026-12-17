@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La estructura · Anatomía de una página web: los nombres para pedirle cambios a la IA · Anatomía de una página web: los nombres para pedirle cambios a la IA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="La nomenclatura de las interfaces para quien no es de tecnología: las partes de una página (encabezado, hero, barra lateral, pie), los componentes (botones, tarjetas, pestañas, modales, avisos), los formularios, los estados (hover, foco, cargando, vacío, error), la disposición, la tipografía y el color, los sistemas de diseño, la accesibilidad, las buenas prácticas (jerarquía, un solo desplazamiento, espaciado, vocabulario sin ambigüedad), los patrones de página y cómo pedirle cambios precisos a la IA, con un laboratorio por cada término.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="estructura-de-la-pagina">
+<header class="topbar"><a class="brand" href="index.html">Anatomía de una <b>página web</b>: los nombres para pedirle cambios a la IA</a><span class="eyebrow">Curso visual e interactivo · Datos e inteligencia artificial</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 02 DE 16</span><h1>La estructura de la página: de arriba abajo y de lado a lado</h1><p class="lede">Andrea quiere que el teléfono de la empresa «se vea más» en la web, pero no sabe en qué zona pedirlo: ¿el encabezado, el hero, el pie? Este capítulo recorre las grandes zonas de una página (barra de anuncio, encabezado, barra de navegación, hero, secciones, barra lateral, pie de página y migas de pan), explica el pliegue y enseña a mirar el nombre real de cada parte con las herramientas del navegador.</p><p class="descargas"><a href="02-estructura-de-la-pagina.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<section><div class="prose"><p><b>Andrea Salas</b> quiere que el teléfono de <b>Alimentos Ejemplo</b> se vea más en la web. Le escribe a una inteligencia artificial (<i>artificial intelligence</i>, IA): «Pon el teléfono en la página». La IA lo pone en cuatro lugares distintos, uno por intento, y en ninguno donde ella quería. Faltó decir <b>en qué zona</b>. Este capítulo es el plano de la casa: cuáles son las zonas de una página, cómo se llaman y cuántas veces se repiten. Recorreremos la web de Alimentos Ejemplo (<a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/01-por-que-los-nombres.html" target="_blank" rel="noopener">capítulo 1</a>) de arriba abajo.</p></div></section>
+<section><h2>El plano de una casa: las zonas fijas que casi toda página repite</h2><div class="prose"><p>Cuando alguien te explica cómo es su casa, no empieza por los cuadros: empieza por el plano. Hay una entrada, una sala, una cocina y un baño, y se dice dónde está cada uno. Las páginas web también tienen un plano, y es casi el mismo de un sitio a otro: arriba la identidad y los caminos, en el medio el mensaje y el contenido, abajo los datos de apoyo.</p></div><div class="analogia"><b>Imagínalo así</b><p>Una casa de dos pisos. La entrada es el encabezado (por ahí pasas y ves dónde estás), la sala es el hero (lo primero que te muestran), las habitaciones son las secciones (cada una tiene su tema) y el sótano es el pie de página (allí está lo que se necesita pero no se exhibe: papeles, llaves, herramientas). Cuando le pides a un arquitecto «agranda una habitación», le dices cuál; con una IA es igual.</p></div><div class="prose"><p>Estas son las zonas de la página de inicio de Alimentos Ejemplo, de arriba abajo, con su nombre en inglés:</p><div class="tbl"><table><thead><tr><th>Zona</th><th>Inglés</th><th>Qué hace</th></tr></thead><tbody><tr><td>Barra de anuncio</td><td><i>announcement bar</i></td><td>un mensaje corto para todos, sobre el encabezado</td></tr><tr><td>Encabezado</td><td><i>header</i></td><td>identifica el sitio y da los caminos principales</td></tr><tr><td>Hero</td><td><i>hero</i></td><td>la primera zona grande: el mensaje y el llamado a la acción</td></tr><tr><td>Sección</td><td><i>section</i></td><td>un bloque con un solo tema (productos, razones, boletín)</td></tr><tr><td>Contenido principal</td><td><i>main content</i></td><td>todo lo que cambia de una página a otra</td></tr><tr><td>Barra lateral</td><td><i>sidebar</i></td><td>una columna al lado: filtros, índice o accesos</td></tr><tr><td>Pie de página</td><td><i>footer</i></td><td>contacto, ayuda y datos legales</td></tr></tbody></table></div><p>Fíjate en una palabra: <b>contenido principal</b>. Es lo que cambia de una página a otra, y el encabezado y el pie son lo que se repite. En las páginas internas del sitio el encabezado y el pie son los mismos y el contenido principal es distinto. Si pides un cambio en «el encabezado», cambia en todas las páginas; si lo pides en «la sección de productos de la página de inicio», cambia en una sola.</p></div><figure class="fig fig-esquema" id="02-diagrama-1"><div class="lienzo"><svg viewBox="0 0 960 490" style="min-width:760px" role="img" aria-label="El plano de la página de inicio de Alimentos Ejemplo, de arriba abajo: barra de anuncio, encabezado, hero, sección Productos destacados, sección Por qué elegirnos, sección de boletín y pie de página. Una llave abarca desde el hero hasta el boletín con el rótulo contenido principal. La barra de anuncio, el encabezado y el pie de página se repiten en todas las páginas."><defs></defs><rect x="250.0" y="20.0" width="340.0" height="432.9" rx="6" fill="#fff" stroke="#b9b3a6" stroke-width="1.2" /><clipPath id="g021-clip250"><rect x="250" y="20" width="340" height="432.93333333333334" rx="6"/></clipPath><g clip-path="url(#g021-clip250)"><rect x="250.0" y="20.0" width="340.0" height="13.6" rx="0" fill="#2E6B3A" /><rect x="335.0" y="25.1" width="170.0" height="3.4" rx="1.5" fill="#FFF8EC" /><rect x="250.0" y="33.6" width="340.0" height="29.5" rx="0" fill="#FFF8EC" /><rect x="250.0" y="62.1" width="340.0" height="1.0" rx="0" fill="#E6DDCB" /><circle cx="265.9" cy="48.3" r="5.7" fill="#E0A526"/><rect x="274.9" y="45.5" width="38.5" height="5.7" rx="2" fill="#2E6B3A" /><rect x="338.4" y="46.1" width="22.7" height="4.5" rx="2" fill="#2E6B3A" /><rect x="367.9" y="46.1" width="22.7" height="4.5" rx="2" fill="#1F2421" /><rect x="397.3" y="46.1" width="22.7" height="4.5" rx="2" fill="#1F2421" /><rect x="426.8" y="46.1" width="22.7" height="4.5" rx="2" fill="#1F2421" /><rect x="338.4" y="54.0" width="22.7" height="1.8" rx="0" fill="#E0A526" /><rect x="472.1" y="41.5" width="47.6" height="13.6" rx="6.8" fill="#fff" stroke="#cfc6b2" stroke-width="1" /><rect x="481.2" y="46.6" width="20.4" height="3.4" rx="1.5" fill="#b9b3a6" /><circle cx="536.7" cy="48.3" r="6.8" fill="#fff" stroke="#1F2421" stroke-width="1.2"/><circle cx="543.5" cy="41.5" r="4.1" fill="#E0A526"/><rect x="551.5" y="45.8" width="27.2" height="5.0" rx="2" fill="#2E6B3A" /><rect x="250.0" y="63.1" width="340.0" height="104.3" rx="0" fill="#FFF8EC" /><rect x="268.1" y="85.7" width="136.0" height="10.2" rx="3" fill="#1F2421" /><rect x="268.1" y="100.5" width="102.0" height="10.2" rx="3" fill="#1F2421" /><rect x="268.1" y="118.6" width="136.0" height="4.0" rx="2" fill="#9aa09b" /><rect x="268.1" y="126.5" width="108.8" height="4.0" rx="2" fill="#9aa09b" /><rect x="268.1" y="140.1" width="52.1" height="14.7" rx="4.533333333333333" fill="#2E6B3A" /><rect x="327.1" y="140.1" width="70.3" height="14.7" rx="4.533333333333333" fill="none" stroke="#2E6B3A" stroke-width="1.5" /><rect x="451.7" y="76.7" width="113.3" height="77.1" rx="11.333333333333332" fill="#F6E3B0" /><circle cx="508.4" cy="115.2" r="28.3" fill="#FFF8EC"/><path d="M489.1 112.9h38.5c0 18.1 -9.1 27.2 -19.3 27.2s-19.3 -9.1 -19.3 -27.2z" fill="#2E6B3A"/><rect x="250.0" y="167.3" width="340.0" height="117.9" rx="0" fill="#fff" /><rect x="265.9" y="178.7" width="72.5" height="9.1" rx="3" fill="#1F2421" /><rect x="265.9" y="196.8" width="70.3" height="79.3" rx="5.666666666666666" fill="#fff" stroke="#E6DDCB" stroke-width="1.2" /><rect x="271.5" y="202.5" width="58.9" height="31.7" rx="3.4" fill="#FFF8EC" /><circle cx="301.0" cy="218.3" r="9.1" fill="#C9A66B"/><rect x="271.5" y="239.9" width="49.2" height="4.1" rx="2" fill="#1F2421" /><rect x="271.5" y="246.7" width="35.1" height="3.4" rx="2" fill="#9aa09b" /><rect x="271.5" y="253.5" width="24.9" height="4.5" rx="2" fill="#2E6B3A" /><rect x="271.5" y="261.4" width="58.9" height="9.1" rx="3.4" fill="none" stroke="#2E6B3A" stroke-width="1.1" /><rect x="343.5" y="196.8" width="70.3" height="79.3" rx="5.666666666666666" fill="#fff" stroke="#E6DDCB" stroke-width="1.2" /><rect x="349.2" y="202.5" width="58.9" height="31.7" rx="3.4" fill="#FFF8EC" /><circle cx="378.6" cy="218.3" r="9.1" fill="#E8D9B5"/><rect x="349.2" y="239.9" width="49.2" height="4.1" rx="2" fill="#1F2421" /><rect x="349.2" y="246.7" width="35.1" height="3.4" rx="2" fill="#9aa09b" /><rect x="349.2" y="253.5" width="24.9" height="4.5" rx="2" fill="#2E6B3A" /><rect x="349.2" y="261.4" width="58.9" height="9.1" rx="3.4" fill="none" stroke="#2E6B3A" stroke-width="1.1" /><rect x="421.1" y="196.8" width="70.3" height="79.3" rx="5.666666666666666" fill="#fff" stroke="#E6DDCB" stroke-width="1.2" /><rect x="426.8" y="202.5" width="58.9" height="31.7" rx="3.4" fill="#FFF8EC" /><circle cx="456.3" cy="218.3" r="9.1" fill="#8DB86B"/><rect x="430.2" y="205.9" width="18.1" height="6.8" rx="3.4" fill="#E0A526" /><rect x="426.8" y="239.9" width="49.2" height="4.1" rx="2" fill="#1F2421" /><rect x="426.8" y="246.7" width="35.1" height="3.4" rx="2" fill="#9aa09b" /><rect x="426.8" y="253.5" width="24.9" height="4.5" rx="2" fill="#2E6B3A" /><rect x="426.8" y="261.4" width="58.9" height="9.1" rx="3.4" fill="none" stroke="#2E6B3A" stroke-width="1.1" /><rect x="498.8" y="196.8" width="70.3" height="79.3" rx="5.666666666666666" fill="#fff" stroke="#E6DDCB" stroke-width="1.2" /><rect x="504.4" y="202.5" width="58.9" height="31.7" rx="3.4" fill="#FFF8EC" /><circle cx="533.9" cy="218.3" r="9.1" fill="#7A2E5A"/><rect x="507.8" y="205.9" width="18.1" height="6.8" rx="3.4" fill="#E0A526" /><rect x="504.4" y="239.9" width="49.2" height="4.1" rx="2" fill="#1F2421" /><rect x="504.4" y="246.7" width="35.1" height="3.4" rx="2" fill="#9aa09b" /><rect x="504.4" y="253.5" width="24.9" height="4.5" rx="2" fill="#2E6B3A" /><rect x="504.4" y="261.4" width="58.9" height="9.1" rx="3.4" fill="none" stroke="#2E6B3A" stroke-width="1.1" /><rect x="250.0" y="285.2" width="340.0" height="58.9" rx="0" fill="#FFF8EC" /><circle cx="306.7" cy="305.6" r="10.2" fill="#E8F1E9"/><circle cx="306.7" cy="305.6" r="4.0" fill="#2E6B3A"/><rect x="277.2" y="323.7" width="58.9" height="4.1" rx="2" fill="#1F2421" /><circle cx="420.0" cy="305.6" r="10.2" fill="#E8F1E9"/><circle cx="420.0" cy="305.6" r="4.0" fill="#2E6B3A"/><rect x="390.5" y="323.7" width="58.9" height="4.1" rx="2" fill="#1F2421" /><circle cx="533.3" cy="305.6" r="10.2" fill="#E8F1E9"/><circle cx="533.3" cy="305.6" r="4.0" fill="#2E6B3A"/><rect x="503.9" y="323.7" width="58.9" height="4.1" rx="2" fill="#1F2421" /><rect x="250.0" y="344.1" width="340.0" height="47.6" rx="0" fill="#E8F1E9" /><rect x="268.1" y="360.0" width="79.3" height="7.9" rx="3" fill="#1F2421" /><rect x="268.1" y="373.6" width="56.7" height="4.0" rx="2" fill="#9aa09b" /><rect x="397.3" y="354.3" width="102.0" height="15.9" rx="4.533333333333333" fill="#fff" stroke="#9aa39b" stroke-width="1.2" /><rect x="506.1" y="354.3" width="65.7" height="15.9" rx="4.533333333333333" fill="#2E6B3A" /><rect x="397.3" y="377.0" width="7.9" height="7.9" rx="1.5" fill="#fff" stroke="#6B6F6C" stroke-width="1.2" /><rect x="409.8" y="378.7" width="79.3" height="4.1" rx="2" fill="#9aa09b" /><rect x="250.0" y="391.7" width="340.0" height="61.2" rx="0" fill="#1F2421" /><rect x="268.1" y="403.1" width="34.0" height="4.5" rx="2" fill="#FFF8EC" /><rect x="268.1" y="414.4" width="49.9" height="3.4" rx="2" fill="#BDBFB9" /><rect x="268.1" y="422.3" width="43.1" height="3.4" rx="2" fill="#BDBFB9" /><rect x="347.5" y="403.1" width="34.0" height="4.5" rx="2" fill="#FFF8EC" /><rect x="347.5" y="414.4" width="49.9" height="3.4" rx="2" fill="#BDBFB9" /><rect x="347.5" y="422.3" width="43.1" height="3.4" rx="2" fill="#BDBFB9" /><rect x="426.8" y="403.1" width="34.0" height="4.5" rx="2" fill="#FFF8EC" /><rect x="426.8" y="414.4" width="49.9" height="3.4" rx="2" fill="#BDBFB9" /><rect x="426.8" y="422.3" width="43.1" height="3.4" rx="2" fill="#BDBFB9" /><circle cx="517.5" cy="411.0" r="6.8" fill="none" stroke="#BDBFB9" stroke-width="1.2"/><circle cx="536.7" cy="411.0" r="6.8" fill="none" stroke="#BDBFB9" stroke-width="1.2"/><circle cx="556.0" cy="411.0" r="6.8" fill="none" stroke="#BDBFB9" stroke-width="1.2"/><rect x="268.1" y="441.6" width="79.3" height="3.4" rx="2" fill="#BDBFB9" /></g><path d="M598 26.8 L 640 22.8" class="ln ln-d"/><text x="648.0" y="26.8" text-anchor="start" class="t t-b" >barra de anuncio</text><text x="648.0" y="41.8" text-anchor="start" class="t t-s t-m" >announcement bar</text><text x="648.0" y="56.8" text-anchor="start" class="t t-s t-b k-red" >se repite en todas las páginas</text><path d="M598 48.3 L 640 74.8" class="ln ln-d"/><text x="648.0" y="78.8" text-anchor="start" class="t t-b" >encabezado</text><text x="648.0" y="93.8" text-anchor="start" class="t t-s t-m" >header</text><text x="648.0" y="108.8" text-anchor="start" class="t t-s t-b k-red" >se repite en todas las páginas</text><path d="M598 115.2 L 640 126.8" class="ln ln-d"/><text x="648.0" y="130.8" text-anchor="start" class="t t-b" >hero</text><text x="648.0" y="145.8" text-anchor="start" class="t t-s t-m" >hero</text><path d="M598 226.3 L 640 222.3" class="ln ln-d"/><text x="648.0" y="226.3" text-anchor="start" class="t t-b" >sección «Productos destacados»</text><text x="648.0" y="241.3" text-anchor="start" class="t t-s t-m" >section</text><path d="M598 314.7 L 640 310.7" class="ln ln-d"/><text x="648.0" y="314.7" text-anchor="start" class="t t-b" >sección «Por qué elegirnos»</text><text x="648.0" y="329.7" text-anchor="start" class="t t-s t-m" >section</text><path d="M598 367.9 L 640 363.9" class="ln ln-d"/><text x="648.0" y="367.9" text-anchor="start" class="t t-b" >sección de boletín</text><text x="648.0" y="382.9" text-anchor="start" class="t t-s t-m" >section</text><path d="M598 422.3 L 640 418.3" class="ln ln-d"/><text x="648.0" y="422.3" text-anchor="start" class="t t-b" >pie de página</text><text x="648.0" y="437.3" text-anchor="start" class="t t-s t-m" >footer</text><text x="648.0" y="452.3" text-anchor="start" class="t t-s t-b k-red" >se repite en todas las páginas</text><path d="M240 63.1 Q 224 63.1 224 77.1 V 217.4 Q 224 227.4 210 227.4 Q 224 227.4 224 237.4 V 377.7 Q 224 391.7 240 391.7" class="ln s-fis" style="stroke-width:2.2"/><text x="202.0" y="221.4" text-anchor="end" class="t t-b k-fis" >contenido principal</text><text x="202.0" y="237.4" text-anchor="end" class="t t-s t-m" >main content</text><text x="202.0" y="255.4" text-anchor="end" class="t t-s" >lo que cambia de</text><text x="202.0" y="269.4" text-anchor="end" class="t t-s" >una página a otra</text></svg></div><figcaption><b>El plano de la página de inicio.</b> La página de Alimentos Ejemplo dibujada como cajas apiladas, de arriba abajo, con un nombre a la derecha de cada zona en español y en inglés: barra de anuncio (<i>announcement bar</i>), encabezado (<i>header</i>), hero (<i>hero</i>), sección «Productos destacados» (<i>section</i>), sección «Por qué elegirnos», sección de boletín y pie de página (<i>footer</i>). Una llave a la izquierda abarca desde el hero hasta el boletín con el rótulo «contenido principal (<i>main content</i>)». Las zonas que se repiten en todas las páginas (anuncio, encabezado, pie) llevan una marca de repetición.</figcaption></figure></section>
+<section><h2>Encabezado y barra de navegación: el logo, los enlaces y la acción principal</h2><div class="prose"><p>El <b>encabezado</b> (<i>header</i>) es la franja de arriba. Casi siempre tiene tres cosas: el <b>logo</b> a la izquierda, la <b>barra de navegación</b> (<i>navigation bar</i>, <i>navbar</i>) en el centro y, a la derecha, las acciones del usuario: el buscador, el carrito y el botón «Ingresar». La barra de navegación es la lista de <b>enlaces</b> principales del sitio: en Alimentos Ejemplo, Productos, Recetas, Nosotros y Contacto.</p><p>El orden no es casual. Los estudios de seguimiento de la mirada de Nielsen Norman Group, con 232 personas, encontraron en 2006 que la gente lee muchas páginas con una forma de <b>F</b>: primero una barra horizontal en la parte de arriba, luego otra más corta un poco más abajo y después recorre el lado izquierdo hacia abajo. Ojo con la salvedad que el propio estudio hace: la F aparece sobre todo cuando el contenido está mal estructurado, sin títulos ni párrafos que guíen la mirada; no es una ley de la lectura. Aun así, de ahí sale la buena práctica que verás repetida en todo el curso: <b>lo que se lee primero va arriba a la izquierda</b>. Por eso el logo está ahí, y las acciones secundarias, como el carrito o el menú del usuario, arriba a la derecha.</p><p>Los diseñadores usan además la <b>Z</b> como regla práctica, sin cifras detrás: en una página con poco texto, como una portada, la mirada va de arriba a la izquierda a arriba a la derecha, baja en diagonal y termina abajo a la derecha, donde se pone la acción.</p></div><figure class="fig fig-esquema" id="02-diagrama-2"><div class="lienzo"><svg viewBox="0 0 960 330" style="min-width:800px" role="img" aria-label="El encabezado de Alimentos Ejemplo ampliado, con sus partes señaladas: logo a la izquierda, barra de navegación con Productos marcado como la página actual, buscador, botón de icono del carrito con su insignia con el número 2 y botón fantasma Ingresar. Encima, una flecha de izquierda a derecha indica el recorrido de la mirada: lo que se lee primero va arriba a la izquierda y las acciones arriba a la derecha."><defs><marker id="g022-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--good)"/></marker></defs><rect x="30.0" y="120.0" width="900.0" height="84.0" rx="6" fill="#FFF8EC" stroke="#E6DDCB" stroke-width="1.5" /><circle cx="66.0" cy="162.0" r="16.0" fill="#E0A526"/><text x="92.0" y="169.0" text-anchor="start" font-size="20" font-weight="800" fill="#2E6B3A">Alimentos Ejemplo</text><text x="320.0" y="168.0" text-anchor="start" font-size="16" font-weight="700" fill="#2E6B3A">Productos</text><text x="420.0" y="168.0" text-anchor="start" font-size="16" font-weight="400" fill="#1F2421">Recetas</text><text x="520.0" y="168.0" text-anchor="start" font-size="16" font-weight="400" fill="#1F2421">Nosotros</text><text x="620.0" y="168.0" text-anchor="start" font-size="16" font-weight="400" fill="#1F2421">Contacto</text><rect x="320.0" y="176.0" width="78.0" height="3.0" rx="0" fill="#E0A526" /><rect x="730.0" y="145.0" width="80.0" height="34.0" rx="17" fill="#fff" stroke="#cfc6b2" stroke-width="1" /><text x="770.0" y="168.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6B6F6C">Buscar</text><circle cx="840.0" cy="162.0" r="20.0" fill="#fff" stroke="#1F2421" stroke-width="1.5"/><circle cx="856.0" cy="147.0" r="10.0" fill="#E0A526"/><text x="856.0" y="151.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1F2421">2</text><text x="898.0" y="168.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2E6B3A">Ingresar</text><path d="M40 84 H 500" class="ln s-enl" marker-end="url(#g022-g)" style="stroke-width:3"/><text x="40.0" y="70.0" text-anchor="start" class="t t-b k-enl" >Se lee primero: arriba a la izquierda</text><text x="920.0" y="70.0" text-anchor="end" class="t t-b k-red" >Acciones: arriba a la derecha</text><line x1="920.0" y1="84.0" x2="540.0" y2="84.0" class="ln ln-d s-red" /><line x1="66.0" y1="180.0" x2="70.0" y2="228.0" class="ln" /><circle cx="66.0" cy="180.0" r="3.0" fill="var(--accent)"/><text x="70.0" y="244.0" text-anchor="middle" class="t t-b" >logo</text><text x="70.0" y="259.0" text-anchor="middle" class="t t-s t-m" >logo</text><line x1="370.0" y1="182.0" x2="330.0" y2="228.0" class="ln" /><circle cx="370.0" cy="182.0" r="3.0" fill="var(--accent)"/><text x="330.0" y="244.0" text-anchor="middle" class="t t-b" >barra de navegación</text><text x="330.0" y="259.0" text-anchor="middle" class="t t-s t-m" >navigation bar</text><line x1="770.0" y1="179.0" x2="600.0" y2="228.0" class="ln" /><circle cx="770.0" cy="179.0" r="3.0" fill="var(--accent)"/><text x="600.0" y="244.0" text-anchor="middle" class="t t-b" >buscador</text><text x="600.0" y="259.0" text-anchor="middle" class="t t-s t-m" >search bar</text><line x1="840.0" y1="182.0" x2="760.0" y2="228.0" class="ln" /><circle cx="840.0" cy="182.0" r="3.0" fill="var(--accent)"/><text x="760.0" y="244.0" text-anchor="middle" class="t t-b" >botón de icono</text><text x="760.0" y="259.0" text-anchor="middle" class="t t-s t-m" >icon button</text><line x1="898.0" y1="174.0" x2="880.0" y2="228.0" class="ln" /><circle cx="898.0" cy="174.0" r="3.0" fill="var(--accent)"/><text x="920.0" y="244.0" text-anchor="end" class="t t-b" >botón fantasma</text><text x="920.0" y="259.0" text-anchor="end" class="t t-s t-m" >ghost button</text><line x1="856.0" y1="140.0" x2="876.0" y2="114.0" class="ln" /><circle cx="856.0" cy="147.0" r="3.0" fill="var(--accent)"/><text x="876.0" y="110.0" text-anchor="middle" class="t t-s t-b" >insignia (badge)</text><line x1="356.0" y1="148.0" x2="356.0" y2="114.0" class="ln" /><circle cx="356.0" cy="148.0" r="3.0" fill="var(--accent)"/><text x="356.0" y="110.0" text-anchor="middle" class="t t-s t-b" >enlace de la página actual (current link)</text></svg></div><figcaption><b>El encabezado por dentro.</b> El encabezado de Alimentos Ejemplo ampliado, con seis partes señaladas con líneas: logo (<i>logo</i>), barra de navegación (<i>navigation bar</i>) con «Productos» marcado como la página actual, buscador (<i>search bar</i>), botón de icono (<i>icon button</i>) del carrito con su insignia «2» (<i>badge</i>) y botón fantasma «Ingresar» (<i>ghost button</i>). Encima, dos flechas finas muestran el recorrido de la mirada: de izquierda a derecha, empezando por el logo. Debajo, una nota: «arriba a la izquierda: lo que se lee primero; arriba a la derecha: las acciones».</figcaption></figure><div class="prose"><p>Las medidas van en px (píxeles, <i>pixel</i>: el punto más pequeño de la pantalla).</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Arregla lo de arriba»</td><td>«Reduce la altura del encabezado de 72 a 56 px y deja el logo y los enlaces donde están»</td></tr><tr><td>«Agrega otra página al menú»</td><td>«Agrega a la barra de navegación el enlace “Distribuidores” después de “Contacto” y no cambies el orden de los demás»</td></tr></tbody></table></div></div></section>
+<section><h2>Menú hamburguesa: el icono de tres rayas que esconde el menú en el celular</h2><div class="prose"><p>En una pantalla de computador hay espacio para cuatro enlaces uno al lado del otro. En un celular no. Por eso, cuando la pantalla es angosta, la barra de navegación se esconde detrás de un icono de tres rayas horizontales. Ese icono se llama <b>menú hamburguesa</b> (<i>hamburger menu</i>) por el parecido con un pan con carne entre dos rebanadas. Al tocarlo, el menú aparece.</p><p>Es una solución práctica, pero tiene un costo: lo que está escondido se ve menos. Por eso la buena práctica es dejar visibles en el celular las dos o tres acciones más usadas (aquí, el buscador y el carrito) y esconder solo el resto. En el <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/10-pagina-adaptable.html" target="_blank" rel="noopener">capítulo 10</a> verás cómo una página cambia entre computador y celular. Por ahora basta saber que el menú hamburguesa es el mismo encabezado en otra forma, y que se pide por su nombre.</p></div><figure class="fig fig-comparacion" id="02-diagrama-3"><div class="lienzo"><svg viewBox="0 0 960 440" style="min-width:800px" role="img" aria-label="El mismo encabezado en dos pantallas. A la izquierda, el de computador: logo, cuatro enlaces, buscador, carrito e Ingresar. A la derecha, el de celular: menú hamburguesa, logo, icono de buscador y carrito, y debajo el menú abierto con los cuatro enlaces e Ingresar. Una flecha indica que los cuatro enlaces y el botón Ingresar pasaron dentro del menú hamburguesa."><defs><marker id="g023-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--warm)"/></marker><marker id="g023-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/></marker></defs><text x="30.0" y="34.0" text-anchor="start" class="t t-b" >Pantalla de computador</text><rect x="30.0" y="50.0" width="520.0" height="56.0" rx="6" fill="#FFF8EC" stroke="#E6DDCB" stroke-width="1.5" /><circle cx="50.0" cy="78.0" r="9.0" fill="#E0A526"/><text x="64.0" y="83.0" text-anchor="start" font-size="12" font-weight="800" fill="#2E6B3A">Alimentos Ejemplo</text><text x="186.0" y="83.0" text-anchor="start" font-size="11" font-weight="400" fill="#1F2421">Productos</text><text x="238.0" y="83.0" text-anchor="start" font-size="11" font-weight="400" fill="#1F2421">Recetas</text><text x="290.0" y="83.0" text-anchor="start" font-size="11" font-weight="400" fill="#1F2421">Nosotros</text><text x="342.0" y="83.0" text-anchor="start" font-size="11" font-weight="400" fill="#1F2421">Contacto</text><rect x="410.0" y="66.0" width="50.0" height="24.0" rx="12" fill="#fff" stroke="#cfc6b2" stroke-width="1" /><text x="435.0" y="82.0" text-anchor="middle" font-size="10" font-weight="400" fill="#6B6F6C">Buscar</text><circle cx="478.0" cy="78.0" r="11.0" fill="#fff" stroke="#1F2421" stroke-width="1.2"/><text x="520.0" y="83.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2E6B3A">Ingresar</text><text x="30.0" y="134.0" text-anchor="start" class="t t-s" >Todo a la vista: caben cuatro</text><text x="30.0" y="149.0" text-anchor="start" class="t t-s" >enlaces, el buscador, el carrito e</text><text x="30.0" y="164.0" text-anchor="start" class="t t-s" >«Ingresar» en una sola franja.</text><text x="30.0" y="184.0" text-anchor="start" class="t t-s t-m" >En una pantalla angosta no caben.</text><text x="705.0" y="34.0" text-anchor="middle" class="t t-b" >Pantalla de celular</text><rect x="590.0" y="48.0" width="230.0" height="372.0" rx="22" fill="#fff" stroke="#b9b3a6" stroke-width="2" /><rect x="600.0" y="62.0" width="210.0" height="48.0" rx="4" fill="#FFF8EC" stroke="#E6DDCB" stroke-width="1" /><path d="M612 78h22M612 86h22M612 94h22" stroke="#1F2421" stroke-width="3" stroke-linecap="round"/><circle cx="658.0" cy="86.0" r="8.0" fill="#E0A526"/><text x="670.0" y="91.0" text-anchor="start" font-size="11" font-weight="800" fill="#2E6B3A">Alimentos</text><circle cx="766.0" cy="86.0" r="10.0" fill="#fff" stroke="#1F2421" stroke-width="1.2"/><circle cx="790.0" cy="86.0" r="10.0" fill="#fff" stroke="#1F2421" stroke-width="1.2"/><rect x="600.0" y="118.0" width="210.0" height="170.0" rx="4" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><text x="616.0" y="146.0" text-anchor="start" font-size="14" font-weight="400" fill="#1F2421">Productos</text><rect x="610.0" y="154.0" width="190.0" height="1.0" rx="0" fill="#E6DDCB" /><text x="616.0" y="176.0" text-anchor="start" font-size="14" font-weight="400" fill="#1F2421">Recetas</text><rect x="610.0" y="184.0" width="190.0" height="1.0" rx="0" fill="#E6DDCB" /><text x="616.0" y="206.0" text-anchor="start" font-size="14" font-weight="400" fill="#1F2421">Nosotros</text><rect x="610.0" y="214.0" width="190.0" height="1.0" rx="0" fill="#E6DDCB" /><text x="616.0" y="236.0" text-anchor="start" font-size="14" font-weight="400" fill="#1F2421">Contacto</text><rect x="610.0" y="244.0" width="190.0" height="1.0" rx="0" fill="#E6DDCB" /><text x="616.0" y="266.0" text-anchor="start" font-size="14" font-weight="700" fill="#2E6B3A">Ingresar</text><rect x="610.0" y="274.0" width="190.0" height="1.0" rx="0" fill="#E6DDCB" /><text x="705.0" y="306.0" text-anchor="middle" class="t t-s t-m" >menú abierto</text><rect x="600.0" y="322.0" width="210.0" height="80.0" rx="8" class="c-enl" /><text x="610.0" y="342.0" text-anchor="start" class="t t-s t-b" >Sigue a la vista:</text><text x="610.0" y="358.0" text-anchor="start" class="t t-s" >menú hamburguesa, logo,</text><text x="610.0" y="374.0" text-anchor="start" class="t t-s" >buscador (icono) y carrito.</text><path d="M 270 112 V 222 H 578" class="ln s-warm" marker-end="url(#g023-w)" style="stroke-width:2.2"/><text x="284.0" y="212.0" text-anchor="start" class="t t-s t-b k-warm" >los cuatro enlaces y «Ingresar»</text><text x="284.0" y="240.0" text-anchor="start" class="t t-s t-b k-warm" >pasan al menú</text><text x="840.0" y="70.0" text-anchor="start" class="t t-b" >menú</text><text x="840.0" y="85.0" text-anchor="start" class="t t-b" >hamburguesa</text><text x="840.0" y="100.0" text-anchor="start" class="t t-s t-m" >hamburger menu</text><line x1="836.0" y1="78.0" x2="638.0" y2="80.0" class="ln" marker-end="url(#g023-m)" /></svg></div><figcaption><b>El mismo encabezado en dos pantallas.</b> A la izquierda, el encabezado de computador: logo, cuatro enlaces, buscador, carrito e «Ingresar». A la derecha, el de celular: menú hamburguesa, logo, icono de buscador y carrito. Flechas entre las dos versiones indican a dónde fue cada pieza: los cuatro enlaces y «Ingresar» pasaron dentro del menú hamburguesa; el buscador quedó como icono. Una nota dice qué se esconde y qué sigue visible.</figcaption></figure><div class="prose"><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que el menú del celular sea más fácil»</td><td>«En la vista de celular, agranda el menú hamburguesa a 48 × 48 px y déjalo arriba a la izquierda»</td></tr></tbody></table></div></div></section>
+<section><h2>Portada o hero: la primera zona grande, con el titular, la frase de apoyo y el botón de llamada a la acción</h2><div class="prose"><p>Debajo del encabezado viene la zona más grande de la página. En inglés se le llama <b>hero</b> y en este curso escribimos «el hero». Su trabajo es decir, en cinco segundos, qué ofrece la página y qué debes hacer. Tiene cuatro piezas que casi siempre vienen juntas:</p><ul><li>el <b>titular</b> (<i>headline</i>): «Del campo a tu mesa, sin atajos»;</li><li>el <b>subtítulo</b> (<i>subheading</i>): «Avena, harinas y conservas hechas en la región desde 1987»;</li><li>el <b>llamado a la acción</b> (<i>call to action</i>, CTA), que es el <b>botón principal</b> «Ver productos» y a su lado el botón secundario «Conoce nuestras recetas»;</li><li>una <b>imagen</b>: un tazón de avena.</li></ul><p>Al decir «hero» a la IA le estás señalando esa zona entera y no el titular suelto, la imagen o el encabezado. Es la distinción más útil del capítulo: «agranda el hero» y «agranda el titular del hero» dan resultados distintos. En los capítulos <a href="https://aaramirez.github.io/anatomia-de-una-pagina-web/03-botones-y-enlaces.html" target="_blank" rel="noopener">3</a> y 11 verás los botones y la tipografía del hero con detalle.</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Pon eso de arriba más grande»</td><td>«Aumenta el titular del hero de 40 a 48 px y deja el subtítulo igual»</td></tr><tr><td>«Que el hero se vea más moderno»</td><td>«Cambia el fondo del hero de crema a verde #2E6B3A (un código de color: seis cifras que dicen cuánto rojo, verde y azul lleva), con el titular en crema, y deja el encabezado y las secciones de abajo igual»</td></tr></tbody></table></div></div></section>
+<section><h2>Secciones y barra lateral: el cuerpo de la página y lo que lo acompaña</h2><div class="prose"><p>Después del hero, la página se divide en <b>secciones</b> (<i>sections</i>): bloques con un solo tema y su propio título. En la página de inicio de Alimentos Ejemplo hay tres: «Productos destacados», «Por qué elegirnos» y el boletín. Cada sección es una zona que se puede pedir por su título: «en la sección “Productos destacados”, muestra solo dos tarjetas».</p><p>Algunas páginas tienen además una <b>barra lateral</b> (<i>sidebar</i>): una columna angosta al costado del contenido principal. En una tienda sirve para los filtros (categoría, precio). En el tablero (<i>dashboard</i>) de ventas de Tomás Quintero sirve para la navegación (Resumen, Ventas, Productos, Clientes). La barra lateral está casi siempre a la izquierda, porque ahí empieza la lectura; cuando se pone a la derecha, es para lo secundario. En celular suele esconderse, como el menú.</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que los productos se vean mejor»</td><td>«En la sección “Productos destacados”, muestra solo las dos primeras tarjetas y deja las demás secciones igual»</td></tr><tr><td>«Pon los filtros a un lado»</td><td>«En la página de productos, agrega una barra lateral a la izquierda con el filtro de categoría y deja el contenido principal igual»</td></tr></tbody></table></div></div></section>
+<section><h2>Pie de página: contacto, enlaces legales y mapa del sitio</h2><div class="prose"><p>El <b>pie de página</b> (<i>footer</i>) es la franja del final y se repite en todas las páginas. Es el sótano de la casa: ahí está lo que casi nadie mira todos los días pero todos necesitan alguna vez. En Alimentos Ejemplo tiene tres columnas (Empresa, Ayuda y Legal), los iconos de las redes sociales y el aviso «© 2026 Alimentos Ejemplo». Suele incluir el contacto, los enlaces legales (términos y privacidad) y un <b>mapa del sitio</b> (<i>site map</i>), que es una lista de todas las secciones.</p><p>Por eso el teléfono de Andrea merece estar en el pie, aunque quizá no solo ahí. Un buen pedido separa las dos cosas: «agrega el teléfono en la columna “Ayuda” del pie de página» es distinto de «agrega el teléfono en el encabezado».</p><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Arregla lo de abajo»</td><td>«Agrega al pie de página una cuarta columna “Contacto” con teléfono y correo, y deja las otras tres igual»</td></tr></tbody></table></div></div></section>
+<section><h2>Migas de pan: Inicio › Productos › Avena en hojuelas, para saber dónde estás</h2><div class="prose"><p>En el cuento, Hansel deja migas de pan para encontrar el camino de regreso. Las <b>migas de pan</b> (<i>breadcrumbs</i>) hacen lo mismo en una página: muestran el camino desde el inicio hasta donde estás, con cada paso como enlace. En la página de la avena de Alimentos Ejemplo se ven así: <b>Inicio › Productos › Avena en hojuelas</b>. Se ponen arriba del contenido principal, abajo del encabezado, y sirven para volver un nivel con un clic sin tener que usar el botón «atrás» del navegador.</p><p>Solo hacen falta cuando el sitio tiene varios niveles. En la página de inicio no hay migas, porque ya estás en la raíz. Se piden con su nombre: «agrega migas de pan sobre el título del producto».</p></div><figure class="fig fig-esquema" id="02-diagrama-4"><div class="lienzo"><svg viewBox="0 0 960 520" style="min-width:800px" role="img" aria-label="Dos páginas con su plano. A la izquierda, la página de productos: barra de anuncio, encabezado, migas de pan con Inicio y Productos, una barra lateral con filtros a la izquierda, el contenido principal con tarjetas y el pie de página. A la derecha, la página de un producto: barra de anuncio, encabezado, migas de pan con Inicio, Productos y Avena en hojuelas, imagen a un lado y datos al otro, y pie de página. Las zonas que se repiten van en azul y las que cambian en naranja."><defs></defs><text x="245.0" y="28.0" text-anchor="middle" class="t t-b" >Página de productos</text><rect x="30.0" y="40.0" width="430.0" height="28.0" rx="8" class="c-red" /><text x="42.0" y="59.0" text-anchor="start" class="t t-s" >barra de anuncio</text><rect x="30.0" y="72.0" width="430.0" height="40.0" rx="8" class="c-red" /><text x="42.0" y="96.0" text-anchor="start" class="t t-s" >encabezado (header)</text><rect x="30.0" y="116.0" width="430.0" height="26.0" rx="8" class="c-fis" /><text x="42.0" y="133.0" text-anchor="start" class="t t-s" >migas de pan: Inicio › Productos</text><rect x="30.0" y="146.0" width="112.0" height="290.0" rx="8" class="c-fis" /><text x="40.0" y="168.0" text-anchor="start" class="t t-s t-b" >barra lateral</text><text x="40.0" y="182.0" text-anchor="start" class="t t-s t-m" >(sidebar)</text><rect x="42.0" y="202.0" width="12.0" height="12.0" rx="2" fill="#fff" stroke="#6B6F6C" stroke-width="1" /><rect x="60.0" y="206.0" width="60.0" height="5.0" rx="2" fill="#6B6F6C" /><rect x="42.0" y="232.0" width="12.0" height="12.0" rx="2" fill="#fff" stroke="#6B6F6C" stroke-width="1" /><rect x="60.0" y="236.0" width="60.0" height="5.0" rx="2" fill="#6B6F6C" /><rect x="42.0" y="262.0" width="12.0" height="12.0" rx="2" fill="#fff" stroke="#6B6F6C" stroke-width="1" /><rect x="60.0" y="266.0" width="60.0" height="5.0" rx="2" fill="#6B6F6C" /><rect x="42.0" y="292.0" width="12.0" height="12.0" rx="2" fill="#fff" stroke="#6B6F6C" stroke-width="1" /><rect x="60.0" y="296.0" width="60.0" height="5.0" rx="2" fill="#6B6F6C" /><rect x="150.0" y="146.0" width="310.0" height="290.0" rx="8" class="c-fis" /><text x="162.0" y="168.0" text-anchor="start" class="t t-s t-b" >contenido principal (main content)</text><rect x="162.0" y="186.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="168.0" y="192.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="168.0" y="250.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="168.0" y="262.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="262.0" y="186.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="268.0" y="192.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="268.0" y="250.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="268.0" y="262.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="362.0" y="186.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="368.0" y="192.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="368.0" y="250.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="368.0" y="262.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="162.0" y="306.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="168.0" y="312.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="168.0" y="370.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="168.0" y="382.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="262.0" y="306.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="268.0" y="312.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="268.0" y="370.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="268.0" y="382.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="362.0" y="306.0" width="88.0" height="108.0" rx="5" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><rect x="368.0" y="312.0" width="76.0" height="50.0" rx="3" fill="#FFF8EC" /><rect x="368.0" y="370.0" width="56.0" height="5.0" rx="2" fill="#1F2421" /><rect x="368.0" y="382.0" width="30.0" height="4.0" rx="2" fill="#2E6B3A" /><rect x="30.0" y="440.0" width="430.0" height="52.0" rx="8" class="c-red" /><text x="42.0" y="470.0" text-anchor="start" class="t t-s" >pie de página (footer)</text><text x="715.0" y="28.0" text-anchor="middle" class="t t-b" >Página de un producto</text><rect x="500.0" y="40.0" width="430.0" height="28.0" rx="8" class="c-red" /><text x="512.0" y="59.0" text-anchor="start" class="t t-s" >barra de anuncio</text><rect x="500.0" y="72.0" width="430.0" height="40.0" rx="8" class="c-red" /><text x="512.0" y="96.0" text-anchor="start" class="t t-s" >encabezado (header)</text><rect x="500.0" y="116.0" width="430.0" height="26.0" rx="8" class="c-fis" /><text x="512.0" y="133.0" text-anchor="start" class="t t-s" >migas de pan: Inicio › Productos › Avena en hojuelas</text><rect x="500.0" y="146.0" width="430.0" height="290.0" rx="8" class="c-fis" /><text x="512.0" y="168.0" text-anchor="start" class="t t-s t-b" >contenido principal (main content)</text><rect x="516.0" y="186.0" width="190.0" height="190.0" rx="8" fill="#fff" stroke="#E6DDCB" stroke-width="1" /><circle cx="611.0" cy="281.0" r="56.0" fill="#F1DDB0"/><text x="611.0" y="396.0" text-anchor="middle" class="t t-s" >imagen del producto</text><rect x="732.0" y="190.0" width="150.0" height="12.0" rx="3" fill="#1F2421" /><rect x="732.0" y="212.0" width="110.0" height="6.0" rx="3" fill="#6B6F6C" /><rect x="732.0" y="244.0" width="70.0" height="12.0" rx="3" fill="#2E6B3A" /><rect x="732.0" y="276.0" width="100.0" height="28.0" rx="6" fill="#2E6B3A" /><rect x="732.0" y="322.0" width="160.0" height="5.0" rx="2" fill="#6B6F6C" /><rect x="732.0" y="336.0" width="140.0" height="5.0" rx="2" fill="#6B6F6C" /><text x="732.0" y="370.0" text-anchor="start" class="t t-s" >nombre, precio y botón</text><rect x="500.0" y="440.0" width="430.0" height="52.0" rx="8" class="c-red" /><text x="512.0" y="470.0" text-anchor="start" class="t t-s" >pie de página (footer)</text><rect x="30.0" y="500.0" width="255.6" height="20.0" rx="10.0" class="c-red" /><text x="157.8" y="514.0" text-anchor="middle" class="t t-s" >azul: se repite en todas las páginas</text><rect x="300.0" y="500.0" width="255.6" height="20.0" rx="10.0" class="c-fis" /><text x="427.8" y="514.0" text-anchor="middle" class="t t-s" >naranja: cambia de una página a otra</text></svg></div><figcaption><b>Dos páginas, dos planos.</b> A la izquierda, la página de productos de Alimentos Ejemplo: barra de anuncio, encabezado, migas de pan («Inicio › Productos»), una barra lateral con filtros a la izquierda, el contenido principal con tarjetas y el pie de página. A la derecha, la página de un producto: encabezado, migas de pan («Inicio › Productos › Avena en hojuelas»), imagen a un lado y datos al otro, y pie. Las zonas que se repiten están en un mismo color y las que cambian en otro.</figcaption></figure><div class="prose"><p>Antes de seguir con el pliegue, desarma una página: es la mejor manera de ver para qué sirve cada zona.</p></div><div class="lab" id="02-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Desarma la página</h3></div><p class="hint">Activa y desactiva cada zona de la página de productos de Alimentos Ejemplo (barra de anuncio, encabezado, migas de pan, barra lateral, contenido principal y pie de página) y mira cómo se llama cada hueco que queda. Prueba a quitar el encabezado, y luego a quitar el contenido principal: no todas las zonas pesan igual.</p><style>
+[id="02-lab-1"] .a2l1-fila{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+[id="02-lab-1"] .a2l1-fila>b{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+[id="02-lab-1"] .a2l1-fila label{display:flex;gap:7px;align-items:center;font:600 .88rem var(--f-display);min-height:34px}
+[id="02-lab-1"] .a2l1-fila input[type=checkbox]{width:18px;height:18px}
+[id="02-lab-1"] .a2l1-ancla{width:100%;max-width:640px;margin:0 auto}
+[id="02-lab-1"] .a2l1-marco{border:1px solid #b9b3a6;border-radius:10px;overflow:hidden;background:#fff;container-type:inline-size;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+[id="02-lab-1"] .a2l1-barra{display:flex;align-items:center;gap:6px;background:#e9e5dc;padding:7px 10px}
+[id="02-lab-1"] .a2l1-barra i{width:9px;height:9px;border-radius:50%;display:block}
+[id="02-lab-1"] .a2l1-barra i:nth-child(1){background:#e2766b}
+[id="02-lab-1"] .a2l1-barra i:nth-child(2){background:#e5b95a}
+[id="02-lab-1"] .a2l1-barra i:nth-child(3){background:#7fbf7a}
+[id="02-lab-1"] .a2l1-dir{flex:1;min-width:0;background:#fff;color:#4a4e4b;border-radius:12px;padding:2px 10px;font:500 .74rem var(--f-mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+[id="02-lab-1"] .a2l1-pg{font:400 calc(100cqw/40)/1.35 system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#FFF8EC;color:#1F2421;display:grid;grid-template-columns:minmax(0,1fr);gap:.4em;padding:.5em;text-align:left}
+[id="02-lab-1"] .a2l1-pg *{box-sizing:border-box;margin:0}
+[id="02-lab-1"] .a2l1-z{border-radius:.5em;padding:.6em .8em;display:flex;flex-direction:column;justify-content:center;min-width:0}
+[id="02-lab-1"] .a2l1-z small{font-size:.8em;opacity:.8}
+[id="02-lab-1"] .z-anun{background:#2E6B3A;color:#FFF8EC;text-align:center;min-height:2em}
+[id="02-lab-1"] .z-enc{background:#fff;border:1px solid #E6DDCB;min-height:3.4em}
+[id="02-lab-1"] .z-enc .r{display:flex;gap:.8em;align-items:center}
+[id="02-lab-1"] .z-enc .lg{font-weight:800;color:#2E6B3A}
+[id="02-lab-1"] .z-enc .nv{display:flex;gap:.8em;flex:1;font-size:.9em}
+[id="02-lab-1"] .z-mig{background:#fff;border:1px solid #E6DDCB;font-size:.85em;color:#6B6F6C;min-height:1.9em}
+[id="02-lab-1"] .a2l1-cuerpo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,3fr);gap:.4em}
+[id="02-lab-1"] .a2l1-cuerpo.sin{grid-template-columns:minmax(0,1fr)}
+[id="02-lab-1"] .z-lat{background:#E8F1E9;border:1px solid #cfe1d1;justify-content:flex-start;gap:.5em;min-height:14em}
+[id="02-lab-1"] .z-lat .ck{display:flex;gap:.4em;align-items:center;font-size:.85em}
+[id="02-lab-1"] .z-lat .ck i{width:.9em;height:.9em;border:1.5px solid #6B6F6C;border-radius:.2em;background:#fff;display:block}
+[id="02-lab-1"] .z-main{background:#fff;border:1px solid #E6DDCB;min-height:14em;justify-content:flex-start;gap:.6em}
+[id="02-lab-1"] .z-main .g{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}
+[id="02-lab-1"] .z-main .t{border:1px solid #E6DDCB;border-radius:.5em;padding:.4em;display:grid;gap:.3em}
+[id="02-lab-1"] .z-main .t i{display:block;height:4em;background:#FFF8EC;border-radius:.3em}
+[id="02-lab-1"] .z-main .t b{font-size:.8em}
+[id="02-lab-1"] .z-main .t span{font-size:.8em;color:#2E6B3A;font-weight:700}
+[id="02-lab-1"] .z-pie{background:#1F2421;color:#E9E4D8;min-height:3.2em}
+[id="02-lab-1"] .hueco{background:transparent!important;border:2px dashed #b9b3a6!important;color:#6B6F6C!important;text-align:center;align-items:center}
+[id="02-lab-1"] .hueco *{display:none}
+[id="02-lab-1"] .hueco::before{content:attr(data-h);font-weight:700;font-size:.9em}
+[id="02-lab-1"] .a2l1-ayuda{font-size:.88rem;color:var(--muted);margin:0}
+</style>
+
+<div class="a2l1-fila"><b>Zonas de la página</b>
+  <label><input type="checkbox" data-z="anun" checked> Barra de anuncio</label>
+  <label><input type="checkbox" data-z="enc" checked> Encabezado</label>
+  <label><input type="checkbox" data-z="mig" checked> Migas de pan</label>
+  <label><input type="checkbox" data-z="lat" checked> Barra lateral</label>
+  <label><input type="checkbox" data-z="main" checked> Contenido principal</label>
+  <label><input type="checkbox" data-z="pie" checked> Pie de página</label>
+</div>
+<div class="btns"><button type="button" id="a2l1-todo">Poner todo</button><button type="button" id="a2l1-nada">Quitar todo</button></div>
+
+<div class="a2l1-ancla"><div class="a2l1-marco">
+  <div class="a2l1-barra" aria-hidden="true"><i></i><i></i><i></i><span class="a2l1-dir">alimentos-ejemplo.test/productos</span></div>
+  <div class="a2l1-pg" aria-hidden="true">
+    <div class="a2l1-z z-anun" data-z="anun" data-h="Aquí iba la barra de anuncio"><span>Envío gratis en pedidos desde US$100</span></div>
+    <div class="a2l1-z z-enc" data-z="enc" data-h="Aquí iba el encabezado"><div class="r"><span class="lg">Alimentos Ejemplo</span><span class="nv"><span>Productos</span><span>Recetas</span><span>Nosotros</span><span>Contacto</span></span><span>Carrito (2)</span></div></div>
+    <div class="a2l1-z z-mig" data-z="mig" data-h="Aquí iban las migas de pan"><span>Inicio › Productos</span></div>
+    <div class="a2l1-cuerpo" id="a2l1-cuerpo">
+      <div class="a2l1-z z-lat" data-z="lat" data-h="Aquí iba la barra lateral"><b>Filtros</b><span class="ck"><i></i>Avena</span><span class="ck"><i></i>Harinas</span><span class="ck"><i></i>Conservas</span><span class="ck"><i></i>Mermeladas</span></div>
+      <div class="a2l1-z z-main" data-z="main" data-h="Aquí iba el contenido principal"><b>Productos</b><div class="g"><div class="t"><i></i><b>Avena en hojuelas</b><span>US$48,00</span></div><div class="t"><i></i><b>Harina de maíz</b><span>US$42,00</span></div><div class="t"><i></i><b>Arvejas en conserva</b><span>US$52,80</span></div></div></div>
+    </div>
+    <div class="a2l1-z z-pie" data-z="pie" data-h="Aquí iba el pie de página"><span>Empresa · Ayuda · Legal · © 2026 Alimentos Ejemplo</span></div>
+  </div>
+</div></div>
+
+<div class="readout texto" aria-live="polite" id="a2l1-out"><span></span></div>
+<p class="a2l1-ayuda">Es la página de productos de Alimentos Ejemplo (empresa inventada), dibujada con formas simples. En la página de inicio no hay barra lateral ni migas de pan: aparecen en páginas internas como esta.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Encuentra las zonas que se repiten</h3></div><p>Abre la <a href="https://es.wikipedia.org/wiki/Wikipedia:Portada" target="_blank" rel="noopener">portada de Wikipedia en español</a>, sin iniciar sesión. Sin inspeccionar, solo mirando, señala el encabezado, la barra de navegación, la barra lateral y el pie (una enciclopedia no suele tener hero). Después entra a dos artículos y vuelve a señalar las mismas zonas.</p><p><b>Qué observar:</b> qué zonas se repiten en las páginas internas (casi siempre el encabezado y el pie) y cuáles cambian (el contenido principal). Anota si encontraste migas de pan o una barra lateral y en qué páginas aparecen.</p></div></section>
+<section><h2>El pliegue: lo que se ve antes de bajar, y por qué lo más importante va ahí</h2><div class="prose"><p>Los diarios se doblan por la mitad, y lo que se ve en la portada del periódico doblado es lo que vende. En inglés es <b><i>above the fold</b></i> y en español el <b>pliegue</b>: en una página web es lo que se ve <b>sin desplazarse</b> (<i>scroll</i>). Lo que queda debajo hay que bajar para verlo, y bajar cuesta un gesto.</p><p>El pliegue no es una línea fija: depende del aparato y del tamaño de la ventana. En un celular entra poco; en un monitor grande, bastante. Lo que sí es estable es la regla: Nielsen Norman Group analizó 57.453 fijaciones de la mirada y encontró que los 100 píxeles justo encima del pliegue se miraron un 102 % más que los 100 píxeles justo debajo. La gente sí se desplaza hoy más que antes, pero lo que está arriba se ve más. Por eso lo más importante (el mensaje, el botón principal, el buscador) va antes del pliegue.</p><p>En Alimentos Ejemplo, el botón principal «Ver productos» está dentro del hero. Si el hero fuera tan alto que el botón quedara debajo del pliegue de un celular, la acción principal de la página no se vería sin bajar. El segundo laboratorio te deja mover ese pliegue.</p></div><figure class="fig fig-esquema" id="02-diagrama-5"><div class="lienzo"><svg viewBox="0 0 960 520" style="min-width:760px" role="img" aria-label="La página de inicio como una tira vertical con tres líneas de pliegue de ejemplo, a 480, 720 y 960 píxeles de altura de ventana. A 480 (celular) el botón principal del hero queda debajo del pliegue; a 720 se ve el hero completo y el comienzo de la sección de productos; a 960 se ven también las tarjetas. Las alturas son valores de ejemplo: cambian según el aparato y el navegador."><defs><marker id="g025-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" style="fill:var(--muted)"/></marker></defs><rect x="70.0" y="20.0" width="250.0" height="14.4" rx="3" class="c-red" /><text x="80.0" y="31.2" text-anchor="start" class="t t-s" >barra de anuncio</text><rect x="70.0" y="34.4" width="250.0" height="28.8" rx="3" class="c-red" /><text x="80.0" y="52.8" text-anchor="start" class="t t-s" >encabezado</text><rect x="70.0" y="63.2" width="250.0" height="192.0" rx="3" class="c-fis" /><text x="80.0" y="163.2" text-anchor="start" class="t t-s" >hero</text><rect x="70.0" y="255.2" width="250.0" height="208.0" rx="3" class="c-fis" /><text x="80.0" y="363.2" text-anchor="start" class="t t-s" >sección «Productos destacados»</text><path d="M70 463.2 l 20 -8 l 20 8 l 20 -8 l 20 8 l 20 -8 l 20 8 l 20 -8 l 20 8 l 20 -8 l 20 8 l 20 -8 l 20 8 l 20 -8" class="ln" fill="none"/><text x="195.0" y="485.2" text-anchor="middle" class="t t-s t-m" >…y debajo siguen «Por qué elegirnos», el boletín y el pie</text><rect x="220.0" y="216.5" width="84.0" height="16.0" rx="4" fill="#2E6B3A" /><text x="262.0" y="228.5" text-anchor="middle" font-size="10" font-weight="700" fill="#FFF8EC">Ver productos</text><line x1="40" y1="212.0" x2="340" y2="212.0" class="ln ln-d s-warm" style="stroke-width:2.4"/><text x="360.0" y="200.0" text-anchor="start" class="t t-b k-warm" >Pliegue a 480 px · celular</text><text x="360.0" y="218.0" text-anchor="start" class="t t-s" >Se ve: el anuncio, el encabezado y casi todo el hero. El botón principal</text><text x="360.0" y="234.0" text-anchor="start" class="t t-s" >«Ver productos» queda debajo del pliegue: hay que bajar.</text><line x1="40" y1="308.0" x2="340" y2="308.0" class="ln ln-d s-fis" style="stroke-width:2.4"/><text x="360.0" y="296.0" text-anchor="start" class="t t-b k-fis" >Pliegue a 720 px · portátil</text><text x="360.0" y="314.0" text-anchor="start" class="t t-s" >Se ve: el hero completo, con su botón, y el título de «Productos</text><text x="360.0" y="330.0" text-anchor="start" class="t t-s" >destacados».</text><line x1="40" y1="404.0" x2="340" y2="404.0" class="ln ln-d s-enl" style="stroke-width:2.4"/><text x="360.0" y="392.0" text-anchor="start" class="t t-b k-enl" >Pliegue a 960 px · monitor grande</text><text x="360.0" y="410.0" text-anchor="start" class="t t-s" >Se ve: además, las cuatro tarjetas de producto casi enteras.</text><text x="360.0" y="38.0" text-anchor="start" class="t t-b" >Una sola página, tres alturas de ventana</text><text x="360.0" y="56.0" text-anchor="start" class="t t-s t-m" >Lo que está arriba de cada línea se ve sin desplazarse.</text><path d="M26 20 V 404.0" class="ln" marker-end="url(#g025-m)"/></svg></div><figcaption><b>Una página, tres pliegues.</b> La página de inicio de Alimentos Ejemplo como una tira vertical larga, y a su lado tres marcos de pantalla de distinta altura, cada uno con su línea de pliegue: celular, computador portátil y monitor grande. Lo que queda arriba de cada línea está en color pleno y lo que queda abajo, atenuado. En el celular, el botón principal «Ver productos» queda justo en el borde; en el monitor, además del hero se ven las tarjetas de productos.</figcaption></figure><div class="lab" id="02-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>¿Dónde está el pliegue?</h3></div><p class="hint">Elige un aparato (celular, portátil o monitor) o mueve el deslizador de altura de la pantalla y mira qué zonas de la página de Alimentos Ejemplo quedan arriba del pliegue y cuáles se pierden. Después sube o baja el botón principal «Ver productos» dentro del hero con el segundo deslizador, hasta que se vea sin bajar. Las alturas de los aparatos son valores de ejemplo: cambian con el navegador y la configuración.</p><style>
+[id="02-lab-2"] .a2l2-fila{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+[id="02-lab-2"] .a2l2-fila>b{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+[id="02-lab-2"] .a2l2-fila .btns button{min-height:36px}
+[id="02-lab-2"] .a2l2-esc{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:560px){[id="02-lab-2"] .a2l2-esc{grid-template-columns:1fr}}
+[id="02-lab-2"] .a2l2-tira{position:relative;width:100%;max-width:230px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+[id="02-lab-2"] .a2l2-bl{position:absolute;left:0;right:0;display:flex;align-items:center;padding:0 8px;font:600 .72rem var(--f-display);border-bottom:1px solid rgba(0,0,0,.12);overflow:hidden;white-space:nowrap}
+[id="02-lab-2"] .a2l2-bl.e{background:var(--accent-soft);color:var(--ink)}
+[id="02-lab-2"] .a2l2-bl.c{background:#FFF0D4;color:#3a2a12}
+[id="02-lab-2"] .a2l2-bl.fuera{filter:grayscale(.6);opacity:.4}
+[id="02-lab-2"] .a2l2-bt{position:absolute;right:8px;background:#2E6B3A;color:#FFF8EC;font:700 .62rem system-ui,sans-serif;padding:2px 6px;border-radius:4px;transform:translateY(-50%)}
+[id="02-lab-2"] .a2l2-bt.fuera{background:#C9302C}
+[id="02-lab-2"] .a2l2-fold{position:absolute;left:-1px;right:-1px;height:0;border-top:3px dashed var(--warm);z-index:2}
+[id="02-lab-2"] .a2l2-fold span{position:absolute;right:4px;top:3px;font:700 .62rem var(--f-mono);color:var(--warm);background:var(--card);padding:1px 4px;border-radius:3px}
+[id="02-lab-2"] .a2l2-der{display:grid;gap:12px;min-width:0}
+[id="02-lab-2"] .a2l2-der .ctl{grid-template-columns:1fr auto}
+[id="02-lab-2"] .a2l2-ayuda{font-size:.88rem;color:var(--muted);margin:0}
+</style>
+
+<div class="a2l2-fila"><b>Aparato</b>
+  <div class="btns" role="group" aria-label="Aparato" id="a2l2-dev">
+    <button type="button" data-d="cel" aria-pressed="true">Celular</button>
+    <button type="button" data-d="por" aria-pressed="false">Portátil</button>
+    <button type="button" data-d="mon" aria-pressed="false">Monitor grande</button>
+  </div>
+</div>
+<div class="a2l2-esc">
+  <div class="a2l2-tira" id="a2l2-tira" role="img" aria-label="La página de inicio como una tira vertical con la línea del pliegue"></div>
+  <div class="a2l2-der">
+    <label class="ctl">Altura de la pantalla (lo que se ve sin bajar)
+      <input type="range" id="a2l2-alto" min="400" max="1100" step="10" value="480"><output id="a2l2-altov">480 px</output></label>
+    <label class="ctl">Altura del hero
+      <input type="range" id="a2l2-hero" min="300" max="700" step="10" value="480"><output id="a2l2-herov">480 px</output></label>
+    <label class="ctl">Posición del botón principal dentro del hero (0 % = arriba)
+      <input type="range" id="a2l2-pos" min="10" max="95" step="1" value="84"><output id="a2l2-posv">84 %</output></label>
+    <div class="readout texto" aria-live="polite" id="a2l2-out"><span></span></div>
+  </div>
+</div>
+<p class="a2l2-ayuda">Las alturas de los aparatos son valores de ejemplo: cambian con el navegador, las barras del teléfono y la configuración. En el celular real la disposición cambia (el hero queda más alto porque todo se apila); eso se estudia en el capítulo 10.</p></div><div class="prose"><div class="tbl"><table><thead><tr><th>Pedido vago</th><th>Pedido preciso</th></tr></thead><tbody><tr><td>«Que se vea el botón sin bajar»</td><td>«En la vista de celular, reduce la altura del hero de 480 a 370 px para que el botón principal quede sobre el pliegue, y deja el titular igual»</td></tr></tbody></table></div><p>Un cambio de estructura se pide mejor con la zona. Elige uno y compara el pedido vago con el preciso.</p></div><div class="lab" id="02-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Vago o preciso, estructura</h3></div><p class="hint">Elige un cambio (que se note el teléfono, que se note el envío gratis, que el contacto sea fácil de encontrar) y una zona (barra de anuncio, encabezado, hero o pie de página). Verás el pedido vago, las decisiones que la IA tendría que tomar sola y el pedido preciso para esa zona, con la zona resaltada en la página.</p><style>
+[id="02-lab-3"] .a2l3-fila{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+[id="02-lab-3"] .a2l3-fila>b{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+[id="02-lab-3"] .a2l3-fila .btns button{min-height:36px}
+[id="02-lab-3"] .a2l3-vago,[id="02-lab-3"] .a2l3-prec{margin:0;padding:10px 14px;border-radius:0 8px 8px 0;font:600 1rem var(--f-display);color:var(--ink)}
+[id="02-lab-3"] .a2l3-vago{border-left:4px solid var(--warm);background:var(--warm-soft)}
+[id="02-lab-3"] .a2l3-prec{border-left:4px solid var(--good);background:var(--good-soft)}
+[id="02-lab-3"] .a2l3-prec small,[id="02-lab-3"] .a2l3-vago small{display:block;font:700 .7rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+[id="02-lab-3"] .a2l3-ancla{width:100%;max-width:640px;margin:0 auto}
+[id="02-lab-3"] .a2l3-marco{border:1px solid #b9b3a6;border-radius:10px;overflow:hidden;background:#fff;container-type:inline-size}
+[id="02-lab-3"] .a2l3-barra{display:flex;align-items:center;gap:6px;background:#e9e5dc;padding:7px 10px}
+[id="02-lab-3"] .a2l3-barra i{width:9px;height:9px;border-radius:50%;display:block}
+[id="02-lab-3"] .a2l3-barra i:nth-child(1){background:#e2766b}
+[id="02-lab-3"] .a2l3-barra i:nth-child(2){background:#e5b95a}
+[id="02-lab-3"] .a2l3-barra i:nth-child(3){background:#7fbf7a}
+[id="02-lab-3"] .a2l3-dir{flex:1;min-width:0;background:#fff;color:#4a4e4b;border-radius:12px;padding:2px 10px;font:500 .74rem var(--f-mono);white-space:nowrap;overflow:hidden}
+[id="02-lab-3"] .a2l3-pg{font:400 calc(100cqw/40)/1.35 system-ui,"Segoe UI",Roboto,sans-serif;background:#FFF8EC;color:#1F2421;display:grid;gap:.35em;padding:.5em;text-align:left}
+[id="02-lab-3"] .a2l3-pg *{box-sizing:border-box;margin:0}
+[id="02-lab-3"] .a2l3-z{border:2px solid transparent;border-radius:.5em;padding:.6em .8em;transition:none}
+[id="02-lab-3"] .a2l3-z.on{border-color:#d4492f;box-shadow:0 0 0 .3em rgba(212,73,47,.25)}
+[id="02-lab-3"] .a2l3-z .nm{display:none;font-size:.7em;font-weight:800;color:#d4492f;text-transform:uppercase;letter-spacing:.06em}
+[id="02-lab-3"] .a2l3-z.on .nm{display:block}
+[id="02-lab-3"] .za{background:#2E6B3A;color:#FFF8EC;text-align:center;font-weight:600;font-size:.9em}
+[id="02-lab-3"] .ze{background:#fff;display:flex;gap:.8em;align-items:center;flex-wrap:wrap;min-height:3em}
+[id="02-lab-3"] .ze b{color:#2E6B3A}
+[id="02-lab-3"] .zh{background:#fff;min-height:10em}
+[id="02-lab-3"] .zh .tt{font-size:1.5em;font-weight:700;line-height:1.15}
+[id="02-lab-3"] .zh .bs{display:flex;gap:.6em;margin-top:.7em}
+[id="02-lab-3"] .zh .bs span{padding:.4em .9em;border-radius:.4em;font-size:.85em;font-weight:700}
+[id="02-lab-3"] .zh .bs .p{background:#2E6B3A;color:#FFF8EC}
+[id="02-lab-3"] .zh .bs .s{border:2px solid #2E6B3A;color:#2E6B3A}
+[id="02-lab-3"] .zp{background:#1F2421;color:#E9E4D8;font-size:.85em}
+[id="02-lab-3"] .a2l3-lista{margin:0;padding-left:1.2em;display:grid;gap:3px}
+[id="02-lab-3"] .a2l3-ayuda{font-size:.88rem;color:var(--muted);margin:0}
+</style>
+
+<div class="a2l3-fila"><b>Cambio que quieres</b>
+  <div class="btns" role="group" aria-label="Cambio" id="a2l3-cam">
+    <button type="button" data-c="0" aria-pressed="true">Que el teléfono se vea más</button>
+    <button type="button" data-c="1" aria-pressed="false">Que se note el envío gratis</button>
+    <button type="button" data-c="2" aria-pressed="false">Que el contacto sea fácil de encontrar</button>
+  </div>
+</div>
+<div class="a2l3-fila"><b>Zona</b>
+  <div class="btns" role="group" aria-label="Zona" id="a2l3-zon">
+    <button type="button" data-z="0" aria-pressed="true">Barra de anuncio</button>
+    <button type="button" data-z="1" aria-pressed="false">Encabezado</button>
+    <button type="button" data-z="2" aria-pressed="false">Hero</button>
+    <button type="button" data-z="3" aria-pressed="false">Pie de página</button>
+  </div>
+</div>
+<p class="a2l3-vago" id="a2l3-v"></p>
+<div class="a2l3-ancla"><div class="a2l3-marco">
+  <div class="a2l3-barra" aria-hidden="true"><i></i><i></i><i></i><span class="a2l3-dir">alimentos-ejemplo.test</span></div>
+  <div class="a2l3-pg" aria-hidden="true">
+    <div class="a2l3-z za" data-z="0"><span class="nm">barra de anuncio · announcement bar</span>Envío gratis en pedidos desde US$100</div>
+    <div class="a2l3-z ze" data-z="1"><span class="nm" style="width:100%">encabezado · header</span><b>Alimentos Ejemplo</b><span>Productos</span><span>Recetas</span><span>Nosotros</span><span>Contacto</span></div>
+    <div class="a2l3-z zh" data-z="2"><span class="nm">hero</span><div class="tt">Del campo a tu mesa, sin atajos</div><div style="color:#6B6F6C;font-size:.9em">Avena, harinas y conservas hechas en la región desde 1987</div><div class="bs"><span class="p">Ver productos</span><span class="s">Conoce nuestras recetas</span></div></div>
+    <div class="a2l3-z zp" data-z="3"><span class="nm">pie de página · footer</span>Empresa · Ayuda · Legal · © 2026 Alimentos Ejemplo</div>
+  </div>
+</div></div>
+<p class="a2l3-prec" id="a2l3-p"></p>
+<div class="readout texto" aria-live="polite" id="a2l3-out"><span></span></div>
+<p class="a2l3-ayuda">Los pedidos precisos usan datos ficticios (el teléfono «(000) 000-0000» no existe) y nombran el componente, la zona, qué cambia y qué no se toca.</p></div></section>
+<section><h2>Inspeccionar elemento: la radiografía de la página para ver cómo se llama cada parte</h2><div class="prose"><p>Todo navegador trae una herramienta que no se anuncia: la de <b>inspeccionar elemento</b> (<i>inspect element</i>), parte de las <b>herramientas del navegador</b> (<i>DevTools</i>). Funciona como una radiografía de la página: muestra, sin alterar nada de verdad, de qué partes está hecha, cómo se llama cada una, cuánto mide y de qué color y tipo de letra es.</p><p>Se abre con la tecla <b>F12</b> en Windows y Linux, o con <b>Cmd + Opción + I</b> en macOS, o con clic derecho sobre un elemento y la opción «Inspeccionar». Al pasar el puntero sobre una línea del panel, la parte correspondiente de la página se ilumina. Para este curso solo hace falta <b>mirar</b>: tú no vas a escribir ni a cambiar nada.</p><p>Lo que verás escrito en el panel son los nombres técnicos de cada parte, y algunos ya son tus conocidos en inglés: lo que en este curso se llama encabezado aparece como <code>header</code>, la barra de navegación como <code>nav</code>, un botón como <code>button</code> y el pie de página como <code>footer</code>. Es la misma anatomía con otro idioma. También verás nombres propios que el equipo de la página inventó (como «boton-principal»): se llaman <b>clases</b> (<i>class</i>), y sirven para que el equipo agrupe piezas. Cada sitio las llama como quiere, pero las palabras <code>header</code>, <code>nav</code>, <code>button</code> y <code>footer</code> son casi universales. Así, si Andrea dice «el botón de “Ingresar” del encabezado», la persona que lo busque en el panel encontrará un <code>button</code> dentro de un <code>header</code>.</p></div><figure class="fig fig-esquema" id="02-diagrama-6"><div class="lienzo"><svg viewBox="0 0 960 450" style="min-width:800px" role="img" aria-label="El panel de inspección, dibujado de forma ilustrativa. A la izquierda, una ventana de navegador con una tarjeta de producto y su botón Agregar al carrito resaltado con una etiqueta flotante que dice button, 214 por 44. A la derecha, el panel de herramientas con tres bloques numerados: uno, el árbol de partes con los nombres header, nav, main, section, article, button y footer anidados; dos, el tamaño de la pieza; tres, su color y su tipografía. El panel real cambia entre navegadores y versiones."><defs></defs><text x="30.0" y="30.0" text-anchor="start" class="t t-b" >La página</text><rect x="30.0" y="44.0" width="400.0" height="380.0" rx="8" fill="#fff" stroke="#b9b3a6" stroke-width="1.5" /><rect x="30.0" y="44.0" width="400.0" height="24.0" rx="0" fill="#e9e5dc" /><circle cx="46.0" cy="56.0" r="4.0" fill="#e2766b"/><circle cx="60.0" cy="56.0" r="4.0" fill="#e5b95a"/><circle cx="74.0" cy="56.0" r="4.0" fill="#7fbf7a"/><rect x="30.0" y="68.0" width="400.0" height="30.0" rx="0" fill="#FFF8EC" /><rect x="44.0" y="78.0" width="90.0" height="10.0" rx="3" fill="#2E6B3A" /><rect x="30.0" y="98.0" width="400.0" height="90.0" rx="0" fill="#FFF8EC" /><rect x="44.0" y="112.0" width="150.0" height="12.0" rx="3" fill="#1F2421" /><rect x="44.0" y="130.0" width="110.0" height="12.0" rx="3" fill="#1F2421" /><rect x="44.0" y="156.0" width="70.0" height="18.0" rx="5" fill="#2E6B3A" /><rect x="250.0" y="108.0" width="160.0" height="70.0" rx="8" fill="#F6E3B0" /><rect x="60.0" y="210.0" width="190.0" height="200.0" rx="8" fill="#fff" stroke="#E6DDCB" stroke-width="1.5" /><rect x="72.0" y="222.0" width="166.0" height="70.0" rx="5" fill="#FFF8EC" /><circle cx="155.0" cy="257.0" r="22.0" fill="#C9A66B"/><rect x="72.0" y="304.0" width="110.0" height="8.0" rx="3" fill="#1F2421" /><rect x="72.0" y="320.0" width="70.0" height="6.0" rx="3" fill="#6B6F6C" /><rect x="72.0" y="338.0" width="50.0" height="10.0" rx="3" fill="#2E6B3A" /><rect x="72.0" y="360.0" width="166.0" height="38.0" rx="6" fill="#CFE3D1" stroke="#2a4fd6" stroke-width="2" /><text x="155.0" y="384.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2E6B3A">Agregar al carrito</text><rect x="120.0" y="340.0" width="120.0" height="20.0" rx="4" class="c-red" /><text x="180.0" y="354.0" text-anchor="middle" class="t t-s t-b" >button · 214 × 44</text><text x="470.0" y="30.0" text-anchor="start" class="t t-b" >El panel de las herramientas del navegador</text><rect x="470.0" y="44.0" width="460.0" height="380.0" rx="8" fill="#f3f4f7" stroke="#b9b3a6" stroke-width="1.5" /><rect x="470.0" y="44.0" width="460.0" height="380.0" rx="8" class="caja" /><text x="486.0" y="70.0" text-anchor="start" class="t t-s t-b" >1  Árbol de partes (lo que verás escrito)</text><text x="496.0" y="92.0" text-anchor="start" class="t t-mono t-b" >body</text><text x="900.0" y="92.0" text-anchor="end" class="t t-s t-m" >la página entera</text><text x="514.0" y="116.0" text-anchor="start" class="t t-mono t-b" >header</text><text x="900.0" y="116.0" text-anchor="end" class="t t-s t-m" >encabezado</text><text x="532.0" y="140.0" text-anchor="start" class="t t-mono t-b" >nav</text><text x="900.0" y="140.0" text-anchor="end" class="t t-s t-m" >barra de navegación</text><text x="514.0" y="164.0" text-anchor="start" class="t t-mono t-b" >main</text><text x="900.0" y="164.0" text-anchor="end" class="t t-s t-m" >contenido principal</text><text x="532.0" y="188.0" text-anchor="start" class="t t-mono t-b" >section</text><text x="900.0" y="188.0" text-anchor="end" class="t t-s t-m" >sección</text><text x="550.0" y="212.0" text-anchor="start" class="t t-mono t-b" >article</text><text x="900.0" y="212.0" text-anchor="end" class="t t-s t-m" >tarjeta</text><rect x="480.0" y="221.0" width="440.0" height="22.0" rx="4" class="c-red" /><text x="568.0" y="236.0" text-anchor="start" class="t t-mono t-b" >button</text><text x="900.0" y="236.0" text-anchor="end" class="t t-s t-m" >botón  ← seleccionado</text><text x="514.0" y="260.0" text-anchor="start" class="t t-mono t-b" >footer</text><text x="900.0" y="260.0" text-anchor="end" class="t t-s t-m" >pie de página</text><line x1="480.0" y1="290.0" x2="920.0" y2="290.0" class="ln ln-d" /><text x="486.0" y="312.0" text-anchor="start" class="t t-s t-b" >2  Tamaño de la pieza</text><text x="496.0" y="332.0" text-anchor="start" class="t" >ancho 214 px · alto 44 px</text><text x="486.0" y="360.0" text-anchor="start" class="t t-s t-b" >3  Color y tipografía</text><circle cx="504.0" cy="380.0" r="8.0" fill="#2E6B3A"/><text x="520.0" y="384.0" text-anchor="start" class="t" >texto verde de la marca · tamaño 16 px · peso 700</text><text x="496.0" y="408.0" text-anchor="start" class="t t-s t-m" >Se mira, no se edita.</text><path d="M238 382 C 330 400, 400 270, 470 237" class="ln s-red" stroke-width="1.6" stroke-dasharray="4 4"/></svg></div><figcaption><b>El panel de inspección, dibujado.</b> Una ventana de navegador a la izquierda con un botón resaltado con un rótulo flotante («button · 214 × 44», el del botón «Agregar al carrito»). A la derecha, el panel de herramientas con tres bloques: el árbol de partes (con los nombres <code>header</code>, <code>nav</code>, <code>button</code> y <code>footer</code> anidados y sangrados), el tamaño de la pieza seleccionada y su color y tipografía. Líneas con numeración unen cada parte del panel con lo que muestra en la página. Es una figura ilustrativa: el panel real cambia entre navegadores y versiones.</figcaption></figure><div class="lab" id="02-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Inspector de juguete</h3></div><p class="hint">Pasa el puntero sobre la página de Alimentos Ejemplo y haz clic en una parte: debajo de la página verás lo que mostraría el panel de inspección de un navegador (el nombre de la parte, la ruta de partes que la contienen, su tamaño y, si es texto, su tipografía), pero en español y sin tocar nada de verdad. Los tamaños son los de la página a escala real, no los del dibujo.</p><style>
+[id="02-lab-4"] .a2l4-fila{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+[id="02-lab-4"] .a2l4-fila>b{font:700 .74rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+[id="02-lab-4"] .a2l4-fila .btns button{min-height:36px}
+[id="02-lab-4"] .a2l4-fila select{width:auto;max-width:100%;min-width:0}
+[id="02-lab-4"] .a2l4-fila label{display:flex;flex-wrap:wrap;gap:6px;align-items:center;max-width:100%;min-width:0}
+[id="02-lab-4"] .a2l4-ayuda{font-size:.88rem;color:var(--muted);margin:0}
+[id="02-lab-4"] .a2l4-et{position:absolute;z-index:5;pointer-events:none;background:#1d4ed8;color:#fff;font:600 11px/1.3 var(--f-mono);padding:3px 7px;border-radius:4px;white-space:nowrap;transform:translateY(-100%)}
+[id="02-lab-4"] .a2l4-ancla{position:relative}
+[id="02-lab-4"] .a2l4-dt{border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
+[id="02-lab-4"] .a2l4-dt h4{margin:0;padding:7px 12px;font:700 .72rem var(--f-display);letter-spacing:.1em;text-transform:uppercase;background:var(--paper);color:var(--muted);border-bottom:1px solid var(--line)}
+[id="02-lab-4"] .a2l4-dt .bl{padding:8px 12px;border-bottom:1px solid var(--line);display:grid;gap:3px;font-size:.9rem}
+[id="02-lab-4"] .a2l4-dt .bl:last-child{border-bottom:0}
+[id="02-lab-4"] .a2l4-dt .rt{display:flex;flex-wrap:wrap;gap:4px 2px;font:600 .85rem var(--f-mono)}
+[id="02-lab-4"] .a2l4-dt .rt span{padding:2px 6px;border-radius:4px;background:var(--paper)}
+[id="02-lab-4"] .a2l4-dt .rt span.s{background:var(--accent);color:var(--card)}
+[id="02-lab-4"] .a2l4-dt .rt i{font-style:normal;color:var(--muted);padding:0 2px}
+[id="02-lab-4"] .a2l4-dt .sw{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid var(--ink);vertical-align:-1px;margin-right:6px}
+[id="02-lab-4"] .a2l4-dt .k{color:var(--muted)}
+/* Marco de navegador */
+[id="02-lab-4"] .a2l4-ancla{width:100%;max-width:640px;margin:0 auto}
+[id="02-lab-4"] .a2l4-ancla.cel{max-width:340px}
+[id="02-lab-4"] .a2l4-marco{border:1px solid #b9b3a6;border-radius:10px;overflow:hidden;background:#fff;container-type:inline-size;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+[id="02-lab-4"] .a2l4-barra{display:flex;align-items:center;gap:6px;background:#e9e5dc;padding:7px 10px}
+[id="02-lab-4"] .a2l4-barra i{width:9px;height:9px;border-radius:50%;background:#b9b3a6;display:block}
+[id="02-lab-4"] .a2l4-barra i:nth-child(1){background:#e2766b}
+[id="02-lab-4"] .a2l4-barra i:nth-child(2){background:#e5b95a}
+[id="02-lab-4"] .a2l4-barra i:nth-child(3){background:#7fbf7a}
+[id="02-lab-4"] .a2l4-dir{flex:1;min-width:0;background:#fff;color:#4a4e4b;border-radius:12px;padding:2px 10px;font:500 .74rem var(--f-mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* La maqueta: todo en em, así escala entera y siempre cabe */
+[id="02-lab-4"] .a2l4-pg{font:400 calc(100cqw/56.25)/1.4 system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#FFF8EC;color:#1F2421;text-align:left;user-select:none;-webkit-user-select:none}
+[id="02-lab-4"] .a2l4-pg.mv{font-size:calc(100cqw/22.5)}
+[id="02-lab-4"] .a2l4-pg *{box-sizing:border-box;margin:0}
+[id="02-lab-4"] .a2l4-pg [data-k]{cursor:pointer}
+[id="02-lab-4"] .a2l4-pg [data-k].hov{outline:2px dotted #111;outline-offset:1px}
+[id="02-lab-4"] .a2l4-pg [data-k].sel{outline:3px solid #111;outline-offset:2px;box-shadow:0 0 0 6px rgba(255,255,255,.85)}
+[id="02-lab-4"] .a2l4-pg.hl-estructura [data-c~="estructura"]{outline:3px dashed #2a4fd6;outline-offset:-3px}
+[id="02-lab-4"] .a2l4-pg.hl-componentes [data-c~="componentes"]{outline:3px dashed #c2185b;outline-offset:2px}
+[id="02-lab-4"] .a2l4-pg.hl-estados [data-c~="estados"]{outline:3px dashed #b86a00;outline-offset:2px}
+[id="02-lab-4"] .a2l4-pg.hl-disposicion [data-c~="disposicion"]{outline:3px dashed #13804f;outline-offset:-3px}
+[id="02-lab-4"] .a2l4-pg.hl-tipo [data-c~="tipo"]{outline:3px dashed #7a3fc4;outline-offset:1px}
+[id="02-lab-4"] .a2l4-pg [data-k].sel{outline:3px solid #111!important;outline-offset:2px!important}
+
+[id="02-lab-4"] .anun{background:#2E6B3A;color:#FFF8EC;text-align:center;font-size:.875em;padding:.5em 1em;font-weight:600}
+[id="02-lab-4"] .enc{display:flex;align-items:center;gap:1.1em;padding:0 1.6em;height:4.5em;background:#FFF8EC;border-bottom:1px solid #E6DDCB}
+[id="02-lab-4"] .logo{display:flex;align-items:center;gap:.5em;font-weight:800;font-size:1.05em;color:#2E6B3A;white-space:nowrap}
+[id="02-lab-4"] .logo svg{width:2em;height:2em;flex:none}
+[id="02-lab-4"] .nav{display:flex;gap:1.2em;margin-left:.3em;flex:1;font-size:.9em;white-space:nowrap}
+[id="02-lab-4"] .nav span{padding:.35em 0;border-bottom:.15em solid transparent;color:#1F2421}
+[id="02-lab-4"] .nav .act{color:#2E6B3A;font-weight:700;border-bottom-color:#E0A526}
+[id="02-lab-4"] .hamb{display:none;width:2.4em;height:2.4em;align-items:center;justify-content:center;border-radius:.5em}
+[id="02-lab-4"] .hamb svg,[id="02-lab-4"] .lupa svg,[id="02-lab-4"] .carr>svg{width:1.4em;height:1.4em;display:block}
+[id="02-lab-4"] .busc{display:flex;align-items:center;gap:.5em;border:1px solid #cfc6b2;border-radius:2em;padding:.45em 1em;color:#6B6F6C;font-size:.9em;width:8.5em;background:#fff;white-space:nowrap}
+[id="02-lab-4"] .busc svg{width:1.2em;height:1.2em;flex:none}
+[id="02-lab-4"] .carr{position:relative;width:2.5em;height:2.5em;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#1F2421;flex:none}
+[id="02-lab-4"] .ins-c{position:absolute;top:-.2em;right:-.3em;min-width:1.4em;height:1.4em;border-radius:1em;background:#E0A526;color:#1F2421;font-size:.72em;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 .3em}
+[id="02-lab-4"] .bt{display:inline-flex;align-items:center;justify-content:center;font-weight:700;border-radius:.6em;white-space:nowrap;transition:none}
+[id="02-lab-4"] .bt-p{background:#2E6B3A;color:#FFF8EC;padding:.8em 1.4em;border:2px solid #2E6B3A}
+[id="02-lab-4"] .bt-s{background:transparent;color:#2E6B3A;padding:.8em 1.4em;border:2px solid #2E6B3A}
+[id="02-lab-4"] .bt-g{background:transparent;color:#2E6B3A;padding:.5em .6em;border:2px solid transparent;font-size:.95em}
+
+[id="02-lab-4"] .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2em;align-items:center;padding:3em 2em;background:#FFF8EC}
+[id="02-lab-4"] .tit{font-size:2.5em;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+[id="02-lab-4"] .sub{font-size:1.125em;color:#6B6F6C;margin:.9em 0 1.4em}
+[id="02-lab-4"] .hbtn{display:flex;flex-wrap:wrap;gap:.9em}
+[id="02-lab-4"] .himg{aspect-ratio:1/1;border-radius:1.2em;background:#F6E3B0;display:flex;align-items:center;justify-content:center;max-width:100%}
+[id="02-lab-4"] .himg svg{width:84%;height:84%}
+
+[id="02-lab-4"] .sec{padding:2.5em 2em;background:#fff}
+[id="02-lab-4"] .sec.crema{background:#FFF8EC}
+[id="02-lab-4"] .h2{font-size:1.75em;font-weight:700;margin-bottom:1em}
+[id="02-lab-4"] .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5em}
+[id="02-lab-4"] .tarj{border:1px solid #E6DDCB;border-radius:.8em;padding:1em;background:#fff;display:flex;flex-direction:column;gap:.5em;min-width:0}
+[id="02-lab-4"] .pimg{position:relative;aspect-ratio:1/1;background:#FFF8EC;border-radius:.6em;display:flex;align-items:center;justify-content:center}
+[id="02-lab-4"] .pimg svg{width:62%;height:62%}
+[id="02-lab-4"] .ins{position:absolute;top:.5em;left:.5em;background:#E0A526;color:#1F2421;font-size:.75em;font-weight:800;padding:.25em .65em;border-radius:1em}
+[id="02-lab-4"] .tnom{font-weight:600;font-size:1.05em;line-height:1.25}
+[id="02-lab-4"] .tpre{font-size:.85em;color:#6B6F6C;font-weight:400;display:block;margin-top:.15em}
+[id="02-lab-4"] .pre{font-size:1.25em;font-weight:700;color:#2E6B3A}
+[id="02-lab-4"] .tarj .bt{width:100%;padding:.6em .5em;font-size:.9em}
+
+[id="02-lab-4"] .porq{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5em;text-align:center}
+[id="02-lab-4"] .porq>div{display:grid;justify-items:center;gap:.6em;font-weight:600}
+[id="02-lab-4"] .porq .ic{width:3.4em;height:3.4em;border-radius:50%;background:#E8F1E9;display:flex;align-items:center;justify-content:center;color:#2E6B3A}
+[id="02-lab-4"] .porq .ic svg{width:1.9em;height:1.9em}
+[id="02-lab-4"] .bol{display:grid;grid-template-columns:1fr auto;gap:1.5em;align-items:center;background:#E8F1E9}
+[id="02-lab-4"] .bol .h2{margin-bottom:.3em}
+[id="02-lab-4"] .bol p{color:#4a4e4b}
+[id="02-lab-4"] .form{display:grid;gap:.8em}
+[id="02-lab-4"] .frow{display:flex;gap:.8em;align-items:center}
+[id="02-lab-4"] .campo{border:1.5px solid #9aa39b;border-radius:.5em;background:#fff;color:#6B6F6C;padding:.7em 1em;width:16em;max-width:100%}
+[id="02-lab-4"] .casi{display:flex;align-items:center;gap:.6em;font-size:.9em;color:#1F2421}
+[id="02-lab-4"] .casi i{width:1.2em;height:1.2em;border:2px solid #6B6F6C;border-radius:.25em;background:#fff;display:block;flex:none}
+[id="02-lab-4"] .pie{background:#1F2421;color:#E9E4D8;padding:2em}
+[id="02-lab-4"] .pcol{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:2em;align-items:start}
+[id="02-lab-4"] .pcol h4{font-size:.95em;color:#FFF8EC;margin-bottom:.6em}
+[id="02-lab-4"] .pcol span.e{display:block;font-size:.85em;color:#BDBFB9;padding:.15em 0}
+[id="02-lab-4"] .redes{display:flex;gap:.6em}
+[id="02-lab-4"] .redes span{width:2.2em;height:2.2em;border-radius:50%;border:1.5px solid #BDBFB9;display:flex;align-items:center;justify-content:center;color:#E9E4D8}
+[id="02-lab-4"] .redes svg{width:1.1em;height:1.1em}
+[id="02-lab-4"] .der{margin-top:1.4em;padding-top:1em;border-top:1px solid #3d423f;font-size:.8em;color:#BDBFB9}
+
+/* Vista de celular */
+[id="02-lab-4"] .mv .anun{font-size:.8em}
+[id="02-lab-4"] .mv .enc{padding:0 .8em;gap:.5em;height:3.6em}
+[id="02-lab-4"] .mv .hamb{display:flex}
+[id="02-lab-4"] .mv .nav,[id="02-lab-4"] .mv .bt-g{display:none}
+[id="02-lab-4"] .mv .logo{flex:1;font-size:.95em;gap:.3em}
+[id="02-lab-4"] .mv .logo svg{width:1.7em;height:1.7em}
+[id="02-lab-4"] .mv .busc{width:2.4em;height:2.4em;padding:0;justify-content:center;border-radius:50%}
+[id="02-lab-4"] .mv .busc span{display:none}
+[id="02-lab-4"] .mv .hero{grid-template-columns:1fr;padding:1.6em 1.2em;gap:1.2em}
+[id="02-lab-4"] .mv .tit{font-size:2em}
+[id="02-lab-4"] .mv .himg{width:62%;margin:0 auto}
+[id="02-lab-4"] .mv .sec{padding:1.6em 1.2em}
+[id="02-lab-4"] .mv .grid{grid-template-columns:1fr 1fr;gap:.9em}
+[id="02-lab-4"] .mv .tarj{padding:.7em}
+[id="02-lab-4"] .mv .porq,[id="02-lab-4"] .mv .bol{grid-template-columns:1fr}
+[id="02-lab-4"] .mv .frow{flex-direction:column;align-items:stretch}
+[id="02-lab-4"] .mv .pcol{grid-template-columns:1fr 1fr;gap:1.2em}
+[id="02-lab-4"] .mv .pie{padding:1.4em 1.2em}
+
+
+</style>
+
+<div class="a2l4-fila"><b>Ver como</b>
+  <div class="btns" role="group" aria-label="Tamaño de pantalla" id="a2l4-vis">
+    <button type="button" data-v="auto" aria-pressed="true">Automático</button>
+    <button type="button" data-v="cel" aria-pressed="false">Celular</button>
+  </div>
+  <label>O elegir una parte con la lista <select id="a2l4-sel" aria-label="Elegir una parte"></select></label>
+</div>
+<div class="a2l4-ancla" id="a2l4-ancla">
+<div class="a2l4-marco" id="a2l4-marco">
+  <div class="a2l4-barra" aria-hidden="true"><i></i><i></i><i></i><span class="a2l4-dir">alimentos-ejemplo.test</span></div>
+  <div class="a2l4-pg" id="a2l4-pg" aria-hidden="true">
+    <div class="anun" data-k="anuncio">Envío gratis en pedidos desde US$100</div>
+    <div class="enc" data-k="encabezado">
+      <div class="hamb" data-k="hamburguesa"><svg viewBox="0 0 24 24" fill="none" stroke="#1F2421" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+      <div class="logo" data-k="logo">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#2E6B3A" stroke-width="2" stroke-linecap="round"><path d="M16 29V10"/><path d="M16 9c-3-1-4-4-4-6 3 1 4 3 4 6zM16 9c3-1 4-4 4-6-3 1-4 3-4 6z" fill="#E0A526" stroke="#E0A526"/><path d="M16 15c-3-1-5-3-5-6 3 1 5 3 5 6zM16 15c3-1 5-3 5-6-3 1-5 3-5 6z" fill="#2E6B3A"/><path d="M16 21c-3-1-5-3-5-6 3 1 5 3 5 6zM16 21c3-1 5-3 5-6-3 1-5 3-5 6z" fill="#2E6B3A"/></svg>
+        <span>Alimentos Ejemplo</span></div>
+      <div class="nav" data-k="nav"><span class="act" data-k="nav-activo">Productos</span><span data-k="nav-enlace">Recetas</span><span data-k="nav-enlace">Nosotros</span><span data-k="nav-enlace">Contacto</span></div>
+      <div class="busc" data-k="buscador"><svg viewBox="0 0 24 24" fill="none" stroke="#6B6F6C" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg><span>Buscar</span></div>
+      <div class="carr" data-k="carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h3l2.4 11h10l2-8H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17.5" cy="19.5" r="1.4"/></svg><span class="ins-c" data-k="insignia-carrito">2</span></div>
+      <span class="bt bt-g" data-k="ingresar">Ingresar</span>
+    </div>
+
+    <div class="hero" data-k="hero">
+      <div>
+        <div class="tit" data-k="titular">Del campo a tu mesa, sin atajos</div>
+        <div class="sub" data-k="subtitulo">Avena, harinas y conservas hechas en la región desde 1987</div>
+        <div class="hbtn"><span class="bt bt-p" data-k="btn-principal">Ver productos</span><span class="bt bt-s" data-k="btn-secundario">Conoce nuestras recetas</span></div>
+      </div>
+      <div class="himg" data-k="imagen-hero"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="#FFF8EC"/><path d="M62 70c0-12 10-14 14-22M92 66c0-12 10-14 14-22M122 70c0-12 10-14 14-22" fill="none" stroke="#C9C1AE" stroke-width="5" stroke-linecap="round"/><ellipse cx="100" cy="112" rx="62" ry="16" fill="#F1DDB0"/><path d="M38 112h124c0 38-26 62-62 62s-62-24-62-62z" fill="#2E6B3A"/><ellipse cx="100" cy="112" rx="62" ry="16" fill="#F1DDB0"/><circle cx="78" cy="108" r="6" fill="#E0A526"/><circle cx="104" cy="114" r="6" fill="#C9302C"/><circle cx="124" cy="106" r="5" fill="#7A2E5A"/><path d="M60 128c20 8 60 8 80 0" fill="none" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round" opacity=".6"/><rect x="72" y="174" width="56" height="6" rx="3" fill="#245a2f"/></svg></div>
+    </div>
+
+    <div class="sec" data-k="productos">
+      <div class="h2" data-k="h2">Productos destacados</div>
+      <div class="grid" data-k="cuadricula">
+        <div class="tarj" data-k="tarjeta">
+          <div class="pimg" data-k="imagen-prod"><svg viewBox="0 0 60 60"><ellipse cx="30" cy="27" rx="22" ry="6" fill="#F1DDB0"/><path d="M8 27h44c0 14-9 22-22 22S8 41 8 27z" fill="#C9A66B"/><ellipse cx="30" cy="27" rx="22" ry="6" fill="#F1DDB0"/></svg></div>
+          <div class="tnom" data-k="titulo-tarjeta">Avena en hojuelas<span class="tpre">Caja de 24 × 500 g</span></div>
+          <div class="pre" data-k="precio">US$48,00</div>
+          <span class="bt bt-s" data-k="btn-agregar">Agregar al carrito</span>
+        </div>
+        <div class="tarj" data-k="tarjeta">
+          <div class="pimg" data-k="imagen-prod"><svg viewBox="0 0 60 60"><path d="M14 14h32l4 40H10z" fill="#E8D9B5"/><path d="M14 14h32l-2 8H16z" fill="#D8C89E"/><circle cx="30" cy="36" r="8" fill="#E0A526"/></svg></div>
+          <div class="tnom" data-k="titulo-tarjeta">Harina de maíz<span class="tpre">Caja de 12 × 1 kg</span></div>
+          <div class="pre" data-k="precio">US$42,00</div>
+          <span class="bt bt-s" data-k="btn-agregar">Agregar al carrito</span>
+        </div>
+        <div class="tarj" data-k="tarjeta">
+          <div class="pimg" data-k="imagen-prod"><span class="ins" data-k="insignia">Nuevo</span><svg viewBox="0 0 60 60"><rect x="14" y="10" width="32" height="42" rx="4" fill="#8DB86B"/><rect x="14" y="24" width="32" height="14" fill="#FFF8EC"/><circle cx="23" cy="31" r="4" fill="#5E9A4A"/><circle cx="31" cy="31" r="4" fill="#5E9A4A"/><circle cx="39" cy="31" r="4" fill="#5E9A4A"/></svg></div>
+          <div class="tnom" data-k="titulo-tarjeta">Arvejas en conserva<span class="tpre">Caja de 24 × 400 g</span></div>
+          <div class="pre" data-k="precio">US$52,80</div>
+          <span class="bt bt-s" data-k="btn-agregar">Agregar al carrito</span>
+        </div>
+        <div class="tarj" data-k="tarjeta">
+          <div class="pimg" data-k="imagen-prod"><span class="ins" data-k="insignia">−10 %</span><svg viewBox="0 0 60 60"><rect x="16" y="10" width="28" height="7" rx="2" fill="#E0A526"/><rect x="13" y="17" width="34" height="36" rx="8" fill="#7A2E5A"/><rect x="19" y="28" width="22" height="12" rx="3" fill="#FFF8EC"/></svg></div>
+          <div class="tnom" data-k="titulo-tarjeta">Mermelada de mora<span class="tpre">Caja de 12 × 300 g</span></div>
+          <div class="pre" data-k="precio">US$57,60</div>
+          <span class="bt bt-s" data-k="btn-agregar">Agregar al carrito</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sec crema" data-k="porque">
+      <div class="h2" data-k="h2">Por qué elegirnos</div>
+      <div class="porq" data-k="fila-porque">
+        <div><span class="ic" data-k="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8M12 8c-2-1-3-3-3-5 2 1 3 3 3 5zM12 8c2-1 3-3 3-5-2 1-3 3-3 5zM12 14c-2-1-4-2-4-5 2 1 4 2 4 5zM12 14c2-1 4-2 4-5-2 1-4 2-4 5z"/></svg></span>Granos de la región</div>
+        <div><span class="ic" data-k="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-14 15-14 0 10-5 15-13 15"/><path d="M5 19c3-4 6-7 10-9"/></svg></span>Sin conservantes artificiales</div>
+        <div><span class="ic" data-k="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>Entrega en 48 horas</div>
+      </div>
+    </div>
+
+    <div class="sec bol" data-k="boletin">
+      <div>
+        <div class="h2" data-k="h2">Novedades y recetas</div>
+        <p>Una vez al mes, sin spam.</p>
+      </div>
+      <div class="form">
+        <div class="frow"><div class="campo" data-k="campo-correo">Tu correo</div><span class="bt bt-p" data-k="btn-suscribir">Suscribirme</span></div>
+        <div class="casi" data-k="casilla"><i></i>Acepto recibir novedades</div>
+      </div>
+    </div>
+
+    <div class="pie" data-k="pie">
+      <div class="pcol">
+        <div data-k="columnas-pie"><h4>Empresa</h4><span class="e" data-k="enlace-pie">Nosotros</span><span class="e" data-k="enlace-pie">Trabaja con nosotros</span></div>
+        <div data-k="columnas-pie"><h4>Ayuda</h4><span class="e" data-k="enlace-pie">Preguntas frecuentes</span><span class="e" data-k="enlace-pie">Contacto</span></div>
+        <div data-k="columnas-pie"><h4>Legal</h4><span class="e" data-k="enlace-pie">Términos</span><span class="e" data-k="enlace-pie">Privacidad</span></div>
+        <div class="redes" data-k="redes">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 8l6 4-6 4z"/><rect x="3" y="5" width="18" height="14" rx="4"/></svg></span>
+        </div>
+      </div>
+      <div class="der">© 2026 Alimentos Ejemplo</div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<div class="a2l4-dt" id="a2l4-dt" aria-live="polite">
+  <h4>Panel de inspección (de juguete)</h4>
+  <div class="bl"><span class="k">1 · Ruta de partes (lo que verás escrito)</span><div class="rt" id="a2l4-ruta"></div></div>
+  <div class="bl"><span class="k">2 · Tamaño</span><span id="a2l4-tam"></span></div>
+  <div class="bl"><span class="k">3 · Color y tipografía</span><span id="a2l4-col"></span></div>
+</div>
+<div class="readout texto" aria-live="polite" id="a2l4-out"><span></span></div>
+<p class="a2l4-ayuda">Es un juguete: el panel real de un navegador tiene muchas más opciones y se ve distinto en cada uno. Aquí las medidas son las de la página «a escala de computador» (el titular mide 40 px), no las del dibujo. Se mira; no se edita nada.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Inspecciona un botón de un sitio público</h3></div><p>Elige un sitio público que no necesite registro: la portada de <a href="https://es.wikipedia.org/wiki/Wikipedia:Portada" target="_blank" rel="noopener">Wikipedia en español</a> o <a href="https://www.gov.uk/" target="_blank" rel="noopener">gov.uk</a>. Solo vas a mirar; no escribes en ningún campo ni cambias nada. Las herramientas del navegador se describen en la <a href="https://developer.chrome.com/docs/devtools/open" target="_blank" rel="noopener">documentación pública de Chrome para DevTools</a>.</p><ol class="steps"><li><span>Haz clic derecho sobre un botón (por ejemplo, el de «Buscar») y elige «Inspeccionar». También sirve F12 en Windows y Linux, o Cmd + Opción + I en macOS.</span></li><li><span>En el panel que se abre, pasa el puntero sobre las líneas del árbol, una por una, sin editar nada.</span></li><li><span>Fíjate en el rótulo flotante que aparece sobre la página: dice el nombre de la parte y su tamaño.</span></li><li><span>Pasa el puntero sobre las líneas de arriba (por ejemplo, la que dice <code>header</code>) y mira qué parte de la página se resalta.</span></li><li><span>Cierra el panel con F12 o con Cmd + Opción + I.</span></li></ol><p><b>Qué observar:</b> qué parte de la página se resalta cuando pasas el puntero sobre cada línea, cuál es su nombre y qué tamaño tiene. Anota si el botón estaba dentro de un <code>header</code> o un <code>nav</code>. Observa también que el nombre que ves en el panel (en inglés) coincide con el que aprendiste en este capítulo.</p></div><div class="prose"><p>La idea clave: <b>Antes de pedir un cambio, di en qué zona ocurre: «en el hero» y «en el pie» son dos lugares distintos para la IA, aunque para ti sea «la página».</b></p></div><div class="quiz"><h3>Pruébate</h3><details><summary>Andrea pide que el teléfono «se vea más». ¿Qué le falta al pedido para que la IA no tenga que adivinar?</summary><p>La zona (¿el encabezado, el hero, el pie de página?), qué cambia (¿aparece, se agranda, se resalta?) y qué no se toca. Por ejemplo: «Agrega el teléfono en la columna “Ayuda” del pie de página y deja lo demás igual».</p></details><details><summary>¿Qué zonas de una página se repiten en todas las páginas del sitio y cuál cambia?</summary><p>Se repiten el encabezado y el pie de página (y a veces la barra de anuncio). Cambia el contenido principal.</p></details><details><summary>¿Qué es el menú hamburguesa y por qué conviene dejar a la vista el buscador y el carrito en el celular?</summary><p>Es el icono de tres rayas que esconde la barra de navegación en pantallas pequeñas. Lo escondido se ve menos, así que lo más usado debe quedar a la vista.</p></details><details><summary>¿Para qué sirven las migas de pan y cuándo no hacen falta?</summary><p>Muestran el camino desde el inicio hasta la página actual y permiten volver un nivel con un clic. No hacen falta en la página de inicio ni en sitios de un solo nivel.</p></details><details><summary>¿Qué es el patrón de lectura en F y por qué no conviene tratarlo como una ley?</summary><p>Es el recorrido de la mirada que midió Nielsen Norman Group en 2006: una barra arriba, otra más corta debajo y luego el borde izquierdo. Aparece sobre todo cuando el contenido está mal estructurado, así que sirve para recordar que lo importante va arriba a la izquierda, no para obligar a todas las páginas a seguirlo.</p></details><details><summary>¿Qué es el pliegue y por qué importa?</summary><p>Es lo que se ve sin desplazarse. Importa porque lo de arriba se mira mucho más que lo de abajo; el mensaje y la acción principal deben quedar ahí. Depende del aparato.</p></details></div><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es el <b>patrón en capas</b> (<i>layer-cake pattern</i>) y en qué se diferencia de la F para quien recorre una página con títulos claros?<small>Pista: busca «layer-cake pattern eye tracking» en el sitio de Nielsen Norman Group.</small></li><li>¿Por qué un sitio que ya tiene menú publica además un <b>mapa del sitio</b> (<i>site map</i>), y quién lo lee?<small>Pista: busca «sitemap vs navigation menu».</small></li><li>¿Qué es una <b>página de aterrizaje</b> (<i>landing page</i>) y qué zonas del plano de este capítulo suele omitir?<small>Pista: busca «landing page vs home page».</small></li><li>¿Por qué los sitios de gobierno, como GOV.UK, ponen un solo buscador y migas de pan en casi todas las páginas?<small>Pista: mira el componente «Breadcrumbs» del sistema de diseño de GOV.UK.</small></li></ol></div><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content-discovered/" target="_blank" rel="noopener">Nielsen Norman Group: F-Shaped Pattern of Reading on the Web (inglés) <small>referencia</small></a><a class="vid" href="https://www.nngroup.com/articles/page-fold-manifesto/" target="_blank" rel="noopener">Nielsen Norman Group: The Fold Manifesto (inglés) <small>referencia</small></a><a class="vid" href="https://design-system.service.gov.uk/components/header/" target="_blank" rel="noopener">GOV.UK Design System: Header (inglés) <small>catálogo</small></a><a class="vid" href="https://developer.chrome.com/docs/devtools/open" target="_blank" rel="noopener">Chrome para desarrolladores: abrir DevTools (inglés) <small>guía</small></a><a class="vid" href="https://developer.chrome.com/docs/devtools/device-mode" target="_blank" rel="noopener">Chrome para desarrolladores: modo de dispositivo (inglés) <small>guía</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const R=document.querySelector('[id="02-lab-1"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const Z={
+    anun:{es:'la barra de anuncio',en:'announcement bar',nom:'barra de anuncio',falta:'Se pierde el mensaje del envío gratis para todos los visitantes, pero nada deja de funcionar: es la zona de menos riesgo para quitar.',p:'Quita la barra de anuncio de la página de productos y deja el encabezado y el contenido igual'},
+    enc:{es:'el encabezado',en:'header',nom:'encabezado',falta:'Sin encabezado desaparecen el logo, la barra de navegación, el buscador y el carrito: la persona no sabe dónde está ni cómo moverse por el sitio.',p:'Mueve el encabezado, con el logo y la barra de navegación, de nuevo arriba de la página y deja lo demás igual'},
+    mig:{es:'las migas de pan',en:'breadcrumbs',nom:'migas de pan',falta:'Sin migas de pan ya no se ve el camino «Inicio › Productos» ni se puede volver un nivel con un clic. En un sitio de un solo nivel no harían falta.',p:'Quita las migas de pan de la página de productos y deja el encabezado igual'},
+    lat:{es:'la barra lateral',en:'sidebar',nom:'barra lateral',falta:'Sin barra lateral se pierden los filtros y el contenido principal ocupa todo el ancho. Es lo que hace falta quitar en el celular, donde suele esconderse.',p:'Quita la barra lateral de la página de productos y haz que las tarjetas ocupen todo el ancho; deja el encabezado y el pie igual'},
+    main:{es:'el contenido principal',en:'main content',nom:'contenido principal',falta:'Sin contenido principal la página es solo marco: lo único que cambia de una página a otra (los productos) ya no está, y lo que queda se repite en todo el sitio.',p:'Vuelve a mostrar el contenido principal con las tarjetas de productos y no cambies el encabezado ni el pie'},
+    pie:{es:'el pie de página',en:'footer',nom:'pie de página',falta:'Sin pie de página se pierden el contacto, la ayuda y los enlaces legales: nadie lo mira a diario, pero todos lo necesitan alguna vez.',p:'Agrega al final de la página de productos un pie de página con las columnas Empresa, Ayuda y Legal, y no cambies el contenido principal'}
+  };
+  const cb=qa('input[data-z]');
+  function pintar(){
+    const on={};cb.forEach(c=>{on[c.dataset.z]=c.checked;});
+    qa('.a2l1-pg [data-z]').forEach(e=>{e.classList.toggle('hueco',!on[e.dataset.z]);});
+    const k=Object.keys(on),vis=k.filter(z=>on[z]),qui=k.filter(z=>!on[z]);
+    const lst=a=>{const n=a.map(z=>Z[z].nom);return n.length>1?n.slice(0,-1).join(', ')+' y '+n[n.length-1]:n[0]||'nada';};
+    let m;
+    if(!qui.length)m='Están todas las zonas. Quita una y mira cómo se llama el hueco que queda.';
+    else{
+      const u=qui[qui.length-1];
+      m='Quedan: '+lst(vis)+'. Faltan: '+lst(qui)+'. Cada hueco lleva el nombre de la zona que faltó ('+qui.map(z=>Z[z].nom+' = '+Z[z].en).join('; ')+'). '+Z[u].falta+' Para pedirlo: «'+Z[u].p+'».';
+      if(!vis.length)m='No queda ninguna zona: la página está en blanco. Faltan: '+lst(qui)+'. Pónlas una a una y nómbralas al pedirlas.';
+    }
+    q('#a2l1-out').firstElementChild.textContent=m;
+  }
+  cb.forEach(c=>c.addEventListener('change',pintar));
+  q('#a2l1-todo').addEventListener('click',()=>{cb.forEach(c=>c.checked=true);pintar();});
+  q('#a2l1-nada').addEventListener('click',()=>{cb.forEach(c=>c.checked=false);pintar();});
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="02-lab-2"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const DEV={cel:{n:'un celular',alto:480,hero:480},por:{n:'un portátil',alto:720,hero:480},mon:{n:'un monitor grande',alto:960,hero:480}};
+  const K=.24;
+  function fmt(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+  function pintar(){
+    const alto=+q('#a2l2-alto').value,hero=+q('#a2l2-hero').value,pos=+q('#a2l2-pos').value;
+    q('#a2l2-altov').textContent=alto+' px';q('#a2l2-herov').textContent=hero+' px';q('#a2l2-posv').textContent=pos+' %';
+    const B=[['Barra de anuncio','e',36],['Encabezado','e',72],['Hero','c',hero],['Productos destacados','c',520],['Por qué elegirnos','c',300],['Boletín','c',220],['Pie de página','e',280]];
+    const tira=q('#a2l2-tira');tira.textContent='';
+    let y=0;const lim=[];
+    B.forEach(b=>{
+      const d=document.createElement('div');d.className='a2l2-bl '+b[1];d.style.top=(y*K)+'px';d.style.height=(b[2]*K)+'px';
+      d.textContent=b[0];lim.push([b[0],y,y+b[2]]);
+      if(y>=alto)d.classList.add('fuera');
+      tira.appendChild(d);y+=b[2];
+    });
+    tira.style.height=(y*K)+'px';
+    const by=108+hero*pos/100;
+    const bt=document.createElement('div');bt.className='a2l2-bt'+(by>alto?' fuera':'');bt.style.top=(by*K)+'px';bt.textContent='Ver productos';tira.appendChild(bt);
+    const fl=document.createElement('div');fl.className='a2l2-fold';fl.style.top=(alto*K)+'px';fl.innerHTML='<span>pliegue '+alto+' px</span>';tira.appendChild(fl);
+    const completas=lim.filter(b=>b[2]<=alto).map(b=>b[0]);
+    const parcial=lim.find(b=>b[1]<alto&&b[2]>alto);
+    const visto=completas.length?completas.join(', '):'nada completo';
+    let m='En '+DEV[dev].n+' con '+alto+' px de alto se ve completo: '+visto.toLowerCase()+(parcial?', y a medias «'+parcial[0]+'» (se ven '+(alto-parcial[1])+' de sus '+(parcial[2]-parcial[1])+' px)':'')+'. ';
+    if(by+22<=alto)m+='El botón principal «Ver productos» está a '+fmt(by)+' px de la parte de arriba: se ve sin bajar, con '+fmt(alto-by)+' px de margen.';
+    else{
+      const nuevo=Math.max(300,Math.floor(((alto-108-60)/(pos/100))/10)*10);
+      m+='El botón principal «Ver productos» está a '+fmt(by)+' px: queda debajo del pliegue y hay que bajar para llegar a la acción principal. Súbelo con el deslizador de posición, o pide: «Reduce la altura del hero de '+hero+' a '+nuevo+' px para que el botón principal quede sobre el pliegue, y deja el titular igual».';
+    }
+    q('#a2l2-out').firstElementChild.textContent=m;
+  }
+  let dev='cel';
+  function aparato(d){dev=d;const D=DEV[d];q('#a2l2-alto').value=D.alto;q('#a2l2-hero').value=D.hero;q('#a2l2-pos').value=84;qa('#a2l2-dev button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.d===d)));pintar();}
+  qa('#a2l2-dev button').forEach(b=>b.addEventListener('click',()=>aparato(b.dataset.d)));
+  ['#a2l2-alto','#a2l2-hero','#a2l2-pos'].forEach(s=>q(s).addEventListener('input',pintar));
+  aparato('cel');
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="02-lab-3"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const CAM=['Que el teléfono se vea más','Que se note el envío gratis','Que el contacto sea fácil de encontrar'];
+  const ZON=['la barra de anuncio','el encabezado','el hero','el pie de página'];
+  const DEC=[
+    'si va en la barra de anuncio, en el encabezado, en el hero o en el pie (o en los cuatro); con qué tamaño y color; y si reemplaza algo que ya está',
+    'dónde poner el mensaje (anuncio, encabezado, hero o pie), si lo repite en todas las páginas, con qué tamaño y color, y si le quita lugar a otra cosa',
+    'qué es «contacto» (teléfono, correo, formulario o chat), en qué zona va y si se muestra como enlace, como botón o como columna'
+  ];
+  const P=[
+    ['Agrega al final de la barra de anuncio el texto «Llámanos: (000) 000-0000» y deja el mensaje del envío gratis como está',
+     'Agrega el teléfono «(000) 000-0000» a la derecha del buscador, en el encabezado, con un icono de teléfono de 20 px, y no cambies la barra de navegación',
+     'Agrega debajo de los botones del hero una línea con el teléfono «(000) 000-0000», en 16 px y en gris, y deja el titular y los botones igual',
+     'Agrega el teléfono «(000) 000-0000» en la columna «Ayuda» del pie de página, en 14 px, y deja las demás columnas igual'],
+    ['Pasa el texto de la barra de anuncio «Envío gratis en pedidos desde US$100» a negrita y 16 px, y no cambies el encabezado',
+     'Agrega junto al logo del encabezado una insignia mostaza con el texto «Envío gratis» y deja la barra de navegación igual',
+     'Agrega bajo el subtítulo del hero la línea «Envío gratis en pedidos desde US$100», con un icono de camión de 20 px, y deja los botones como están',
+     'Agrega en el pie de página, encima de las columnas, la línea «Envío gratis en pedidos desde US$100» y deja las columnas igual'],
+    ['Agrega a la derecha de la barra de anuncio el enlace «Contacto», subrayado, y deja el mensaje del envío gratis igual',
+     'En el encabezado, mueve el enlace «Contacto» a la derecha, junto al buscador, como botón fantasma, y deja los otros enlaces donde están',
+     'Agrega en el hero un botón fantasma «Escríbenos» a la derecha del botón secundario y deja el titular y el botón principal igual',
+     'Agrega al pie de página una cuarta columna «Contacto» con teléfono y correo, y deja las otras tres igual']
+  ];
+  let c=0,z=0;
+  function pintar(){
+    qa('#a2l3-cam button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.c===c)));
+    qa('#a2l3-zon button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.z===z)));
+    qa('.a2l3-pg [data-z]').forEach(e=>e.classList.toggle('on',+e.dataset.z===z));
+    q('#a2l3-v').innerHTML='<small>Pedido vago</small>«'+CAM[c]+'»';
+    q('#a2l3-p').innerHTML='<small>Pedido preciso para '+ZON[z]+'</small>«'+P[c][z]+'»';
+    q('#a2l3-out').firstElementChild.textContent='Con el pedido vago la IA tiene que decidir sola: '+DEC[c]+'. Con el pedido preciso no queda nada por decidir: nombra la zona ('+ZON[z]+'), el componente, qué cambia y qué no se toca. Prueba otra zona: el mismo cambio se pide distinto en cada una, y la IA lo hará en el lugar que nombres, no en el que imaginas.';
+  }
+  qa('#a2l3-cam button').forEach(b=>b.addEventListener('click',()=>{c=+b.dataset.c;pintar();}));
+  qa('#a2l3-zon button').forEach(b=>b.addEventListener('click',()=>{z=+b.dataset.z;pintar();}));
+  pintar();
+})();
+</script>
+<script>
+(function(){
+  const R=document.querySelector('[id="02-lab-4"]');
+  const q=s=>R.querySelector(s),qa=s=>Array.from(R.querySelectorAll(s));
+  const pg=q('#a2l4-pg'),marco=q('#a2l4-marco'),ancla=q('#a2l4-ancla'),out=q('#a2l4-out'),sel=q('#a2l4-sel');
+  // clave: [nombre del curso, etiqueta que verás escrito]
+  const T={
+    anuncio:['barra de anuncio','div'],encabezado:['encabezado','header'],logo:['logo','a'],nav:['barra de navegación','nav'],'nav-activo':['enlace de la página actual','a'],'nav-enlace':['enlace','a'],
+    hamburguesa:['menú hamburguesa','button'],buscador:['buscador','input'],carrito:['botón de icono del carrito','button'],'insignia-carrito':['insignia','span'],ingresar:['botón fantasma «Ingresar»','a'],
+    hero:['hero','section'],titular:['titular del hero','h1'],subtitulo:['subtítulo del hero','p'],'btn-principal':['botón principal','a'],'btn-secundario':['botón secundario','a'],'imagen-hero':['imagen del hero','img'],
+    productos:['sección «Productos destacados»','section'],h2:['título de sección','h2'],cuadricula:['cuadrícula de tarjetas','ul'],tarjeta:['tarjeta','article'],'imagen-prod':['imagen de producto','img'],insignia:['insignia','span'],
+    'titulo-tarjeta':['nombre y presentación','h3'],precio:['precio','p'],'btn-agregar':['botón secundario «Agregar al carrito»','button'],porque:['sección «Por qué elegirnos»','section'],'fila-porque':['fila de columnas','ul'],icono:['icono','svg'],
+    boletin:['sección de boletín','section'],'campo-correo':['campo de texto','input'],casilla:['casilla','input'],'btn-suscribir':['botón principal «Suscribirme»','button'],pie:['pie de página','footer'],'columnas-pie':['columna del pie','div'],'enlace-pie':['enlace','a'],redes:['iconos de redes','a']
+  };
+  const COL={'#2E6B3A':'verde de la marca','#E0A526':'mostaza (acento)','#FFF8EC':'crema (fondo)','#1F2421':'texto casi negro','#6B6F6C':'gris','#FFFFFF':'blanco','#E8F1E9':'verde muy claro','#F6E3B0':'crema oscuro','#1D4ED8':'azul'};
+  const fuera=['anuncio','encabezado','pie'];
+  function hex(c){const m=c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/);if(!m)return null;if(m[4]!==undefined&&+m[4]===0)return null;return '#'+[1,2,3].map(i=>(+m[i]).toString(16).padStart(2,'0')).join('').toUpperCase();}
+  function nomc(c){const h=hex(c);if(!h)return 'sin color';return (COL[h]||h)+' ('+h+')';}
+  function base(){return parseFloat(getComputedStyle(pg).fontSize)||16;}
+  function px(n){return Math.round(n*16/base());}
+  const lista=qa('[data-k]');
+  const vistos=new Map();lista.forEach(e=>{if(!vistos.has(e.dataset.k)&&T[e.dataset.k])vistos.set(e.dataset.k,e);});
+  vistos.forEach((e,k)=>{const o=document.createElement('option');o.value=k;o.textContent=T[k][0]+' ('+T[k][1]+')';sel.appendChild(o);});
+  const et=document.createElement('div');et.className='a2l4-et';et.style.display='none';ancla.appendChild(et);
+  let bloqueada=null;
+  function datos(e){
+    const k=e.dataset.k,r=e.getBoundingClientRect();
+    return {k:k,w:px(r.width),h:px(r.height),cs:getComputedStyle(e)};
+  }
+  function ruta(e){
+    const n=[];let x=e;
+    while(x&&x!==pg){if(x.dataset&&x.dataset.k&&T[x.dataset.k])n.unshift(x.dataset.k);x=x.parentElement;}
+    const base=['body'];
+    if(n.length&&!fuera.includes(n[0]))base.push('main');
+    return base.concat(n.map(k=>T[k][1])).map((t,i,a)=>[t,i===a.length-1]);
+  }
+  function mostrar(e,fijar){
+    const d=datos(e),t=T[d.k];if(!t)return;
+    if(fijar){bloqueada=e;qa('.sel').forEach(x=>x.classList.remove('sel'));e.classList.add('sel');sel.value=d.k;}
+    const rt=ruta(e);
+    q('#a2l4-ruta').innerHTML=rt.map((p,i)=>(i?'<i>›</i>':'')+'<span'+(p[1]?' class="s"':'')+'>'+p[0]+'</span>').join('');
+    q('#a2l4-tam').textContent='ancho '+d.w+' px · alto '+d.h+' px';
+    const f=d.cs,tam=Math.round(parseFloat(f.fontSize)*16/base()),peso=f.fontWeight;
+    q('#a2l4-col').innerHTML='<span class="sw" style="background:'+f.color+'"></span>texto '+nomc(f.color)+' · <span class="sw" style="background:'+(hex(f.backgroundColor)||'transparent')+'"></span>fondo '+nomc(f.backgroundColor)+' · letra '+tam+' px, peso '+peso+', sans del sistema';
+    out.firstElementChild.textContent='Elegiste «'+t[0]+'». En el panel real verías el nombre «'+t[1]+'» al final de la ruta '+rt.map(p=>p[0]).join(' › ')+'. Mide '+d.w+' × '+d.h+' px (a escala de computador). Con este nombre y esta medida puedes pedirle a la IA: «Cambia '+t[0]+' ... de '+(d.h)+' a ... px y deja lo demás igual».';
+    return d;
+  }
+  pg.addEventListener('mousemove',ev=>{
+    const e=ev.target.closest('[data-k]');if(!e||!T[e.dataset.k]){et.style.display='none';return;}
+    qa('.hov').forEach(x=>x.classList.remove('hov'));e.classList.add('hov');
+    const d=datos(e),r=e.getBoundingClientRect(),a=ancla.getBoundingClientRect();
+    et.textContent=T[d.k][1]+' · '+d.w+' × '+d.h;et.style.display='block';
+    et.style.left=Math.max(0,Math.min(r.left-a.left,a.width-140))+'px';et.style.top=Math.max(16,r.top-a.top)+'px';
+  });
+  pg.addEventListener('mouseleave',()=>{et.style.display='none';qa('.hov').forEach(x=>x.classList.remove('hov'));});
+  pg.addEventListener('click',ev=>{const e=ev.target.closest('[data-k]');if(e&&T[e.dataset.k])mostrar(e,true);});
+  sel.addEventListener('change',()=>mostrar(vistos.get(sel.value),true));
+  function medir(){const w=marco.getBoundingClientRect().width;pg.classList.toggle('mv',forzado==='cel'||(forzado==='auto'&&w<560));if(bloqueada)mostrar(bloqueada,false);}
+  let forzado='auto';
+  qa('#a2l4-vis button').forEach(b=>b.addEventListener('click',()=>{forzado=b.dataset.v;qa('#a2l4-vis button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));ancla.classList.toggle('cel',forzado==='cel');medir();}));
+  if(window.ResizeObserver)new ResizeObserver(medir).observe(marco);
+  medir();
+  out.firstElementChild.textContent='Pasa el puntero sobre la página: un rótulo azul dice la parte y su tamaño. Haz clic para fijarla y ver el panel completo.';
+  mostrar(vistos.get('btn-agregar'),true);
+  out.firstElementChild.textContent='Pasa el puntero sobre la página: un rótulo azul dice la parte y su tamaño. Haz clic en una parte para fijarla y ver su ruta, su tamaño y su color en el panel de arriba.';
+})();
+</script>
+</body>
+</html>

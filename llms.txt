@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/anatomia-de-una-pagina-web/temario.md)
+
+## Parte 1 · Mirar una página con ojos nuevos
+
+- [01. Por qué los nombres](https://aaramirez.github.io/anatomia-de-una-pagina-web/01-por-que-los-nombres.md)
+- [02. La estructura](https://aaramirez.github.io/anatomia-de-una-pagina-web/02-estructura-de-la-pagina.md)
+
+## Parte 2 · Las piezas con que se arma una página
+
+- [03. Botones y enlaces](https://aaramirez.github.io/anatomia-de-una-pagina-web/03-botones-y-enlaces.md)
+- [04. Mostrar contenido](https://aaramirez.github.io/anatomia-de-una-pagina-web/04-mostrar-contenido.md)
+- [05. Capas y avisos](https://aaramirez.github.io/anatomia-de-una-pagina-web/05-capas-y-avisos.md)
+- [06. Navegar y buscar](https://aaramirez.github.io/anatomia-de-una-pagina-web/06-navegar-buscar-y-filtrar.md)
+
+## Parte 3 · Formularios y estados
+
+- [07. Formularios](https://aaramirez.github.io/anatomia-de-una-pagina-web/07-formularios.md)
+- [08. Los estados](https://aaramirez.github.io/anatomia-de-una-pagina-web/08-los-estados.md)
+
+## Parte 4 · El aspecto: disposición, color, sistemas y accesibilidad
+
+- [09. Disposición](https://aaramirez.github.io/anatomia-de-una-pagina-web/09-disposicion-y-espaciado.md)
+- [10. Página adaptable](https://aaramirez.github.io/anatomia-de-una-pagina-web/10-pagina-adaptable.md)
+- [11. Tipografía y color](https://aaramirez.github.io/anatomia-de-una-pagina-web/11-tipografia-color-e-iconos.md)
+- [12. Sistemas de diseño](https://aaramirez.github.io/anatomia-de-una-pagina-web/12-sistemas-de-diseno.md)
+- [13. Accesibilidad](https://aaramirez.github.io/anatomia-de-una-pagina-web/13-accesibilidad.md)
+- [14. Buenas prácticas](https://aaramirez.github.io/anatomia-de-una-pagina-web/14-buenas-practicas.md)
+
+## Parte 5 · Patrones y cómo pedirle a la IA
+
+- [15. Patrones de página](https://aaramirez.github.io/anatomia-de-una-pagina-web/15-patrones-de-pagina.md)
+- [16. Pedirle a la IA](https://aaramirez.github.io/anatomia-de-una-pagina-web/16-pedirle-cambios-a-la-ia.md)

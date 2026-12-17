@@ -41,7 +41,7 @@ Las grandes zonas de una página y los nombres con que se pide mover, agregar o 
 
 - El plano de una casa: las zonas fijas que casi toda página repite
 - Encabezado (*header*) y barra de navegación (*navigation bar*, *navbar*): el logo, los enlaces y la acción principal
-- Menú hamburguesa (*hamburger menu*): el ícono de tres rayas que esconde el menú en el celular
+- Menú hamburguesa (*hamburger menu*): el icono de tres rayas que esconde el menú en el celular
 - Portada o *hero*: la primera zona grande, con el titular, la frase de apoyo y el botón de llamada a la acción (*call to action*, CTA)
 - Secciones (*sections*) y barra lateral (*sidebar*): el cuerpo de la página y lo que lo acompaña
 - Pie de página (*footer*): contacto, enlaces legales y mapa del sitio
@@ -72,16 +72,16 @@ Los componentes: botones, tarjetas, listas, tablas, capas emergentes, avisos y l
 La diferencia entre un botón y un enlace, los tres tipos de botón y cómo se pide que una acción importe más o menos.
 
 - El timbre y el cartel: un botón hace algo, un enlace lleva a otro lugar
-- Botón primario (*primary button*): la acción principal, una sola por zona
+- Botón principal (*primary button*): la acción principal, una sola por zona
 - Botón secundario (*secondary button*) y botón fantasma (*ghost button*, *text button*): las acciones que acompañan sin competir
-- Botón de peligro (*destructive button*): eliminar y cancelar, y por qué no se parecen al primario
-- Enlace (*link*), botón de ícono (*icon button*) y botón flotante (*floating action button*, FAB)
+- Botón de peligro (*destructive button*): eliminar y cancelar, y por qué no se parecen al principal
+- Enlace (*link*), botón de icono (*icon button*) y botón flotante (*floating action button*, FAB)
 - Tamaños, etiquetas y la regla del verbo: «Comprar ahora», no «Aceptar»
 
 **Laboratorios**
 
-- Taller de botones: cambia el tipo (primario, secundario, fantasma), el tamaño y la etiqueta de un botón y mira cómo se llama cada combinación
-- Tres botones iguales: pon tres botones primarios en la misma zona y mira que ninguno gana; reordénalos hasta que la jerarquía quede clara
+- Taller de botones: cambia el tipo (principal, secundario, fantasma), el tamaño y el texto de un botón y mira cómo se llama cada combinación
+- Tres botones iguales: pon tres botones principales en la misma zona y mira que ninguno gana; reordénalos hasta que la jerarquía quede clara
 
 **La idea clave:** Una pantalla tiene una acción principal: si todos los botones gritan igual, el usuario no sabe cuál tocar y la IA tampoco sabe cuál destacar.
 
@@ -94,7 +94,7 @@ Los componentes que organizan información y las diferencias entre ellos, para e
 - Lista (*list*) y tabla (*table*): cuándo una fila basta y cuándo se necesitan columnas
 - Pestañas (*tabs*) y acordeón (*accordion*): esconder contenido sin sacarlo de la página
 - Carrusel (*carousel*, *slider*): para qué sirve, para qué no y por qué muchas personas nunca ven la tercera imagen
-- Avatar (*avatar*), insignia (*badge*) y etiqueta (*tag*): los detalles pequeños que dan contexto
+- Avatar (*avatar*), insignia (*badge*) y chip (*chip*): los detalles pequeños que dan contexto
 - Imágenes, ilustraciones y vídeo: proporción, recorte y texto sobre una imagen
 
 **Laboratorios**
@@ -158,7 +158,7 @@ Cómo pide datos una página y cómo se ve cada componente según lo que le est�
 Cada pieza de un formulario con su nombre, las reglas para que se llene sin errores y cómo se pide un mensaje de error útil.
 
 - El formulario en papel: lo que se pide, cómo se llena y qué pasa si se hace mal
-- Campo de texto (*text field*, *input*), etiqueta (*label*) y marcador de posición (*placeholder*): por qué el *placeholder* no reemplaza a la etiqueta
+- Campo de texto (*text field*, *input*), etiqueta del campo (*label*) y marcador de posición (*placeholder*): por qué el *placeholder* no reemplaza a la etiqueta del campo
 - Lista desplegable (*select*, *dropdown*), casilla (*checkbox*) y botón de opción (*radio button*): elegir una o varias
 - Interruptor (*toggle*, *switch*) y deslizador (*slider*): dos maneras de elegir sin escribir
 - Selector de fecha (*date picker*), carga de archivos (*file upload*) y campos con formato (teléfono, tarjeta)
@@ -203,12 +203,12 @@ Un componente no es una imagen fija: tiene un estado normal, uno al pasar el cur
 
 Cómo se ordenan las cosas en la pantalla, cómo se eligen letras y colores, qué es un sistema de diseño y cómo se cuida que todas las personas puedan usar la página.
 
-### 09. Disposición: rejilla, espaciado, alineación y jerarquía visual
+### 09. Disposición: cuadrícula, espaciado, alineación y jerarquía visual
 
 Las palabras con que se pide más aire, más orden o más claridad sin decir «que se vea más bonito».
 
 - La mesa bien puesta: lo que hace que una página se vea ordenada sin saber por qué
-- Rejilla (*grid*), columnas (*columns*) y contenedor (*container*): el esqueleto invisible de la página
+- Cuadrícula (*grid*), columnas (*columns*) y contenedor (*container*): el esqueleto invisible de la página
 - Margen (*margin*) y relleno (*padding*): el espacio por fuera y por dentro de cada caja
 - Espaciado (*spacing*) y espacio en blanco (*whitespace*): la regla de la escala de 4 u 8 puntos
 - Alineación (*alignment*): izquierda, centro y justificado, y qué se lee mejor
@@ -218,7 +218,7 @@ Las palabras con que se pide más aire, más orden o más claridad sin decir «q
 **Laboratorios**
 
 - Margen y relleno: mueve los deslizadores de margen y de relleno de una tarjeta y mira qué parte crece, cuál es la de afuera y cuál la de adentro
-- La rejilla invisible: activa la rejilla de 12 columnas sobre la página de Alimentos Ejemplo y mueve las secciones entre columnas
+- La cuadrícula invisible: activa la cuadrícula de 12 columnas sobre la página de Alimentos Ejemplo y mueve las secciones entre columnas
 - Jerarquía en tres segundos: mira una página una vez y marca qué viste primero; cambia tamaños y pesos hasta que lo primero sea lo importante
 
 **La idea clave:** Más aire, más orden y más contraste entre lo importante y lo secundario resuelven casi todo lo que llamamos «que se vea más profesional».
@@ -231,7 +231,7 @@ Cómo una misma página cambia de forma según el tamaño de la pantalla y cómo
 - Diseño adaptable (*responsive design*) y puntos de quiebre (*breakpoints*): el ancho en que la página cambia de disposición
 - Móvil primero (*mobile first*): por qué se diseña primero para el celular
 - Qué cambia entre pantallas: columnas que se apilan, menú que se esconde, tablas que se desplazan
-- Zonas táctiles (*touch targets*): el tamaño mínimo de un botón para un dedo
+- Áreas táctiles (*touch targets*): el tamaño mínimo de un botón para un dedo
 - Orientación (*portrait*, *landscape*) y la pantalla con muesca o con teclado abierto
 - Revisar en el celular: cómo comprobar el resultado antes de aprobarlo
 
@@ -245,16 +245,16 @@ Cómo una misma página cambia de forma según el tamaño de la pantalla y cómo
 
 - En el navegador, abre las herramientas del desarrollador con F12 y activa la vista de dispositivo móvil sobre un sitio público. Qué observar: a qué ancho cambia el menú y qué se apila
 
-**La idea clave:** La mayoría de tus visitantes llega desde un celular: pide el cambio para el celular y revísalo en el celular antes de dar nada por bueno.
+**La idea clave:** En muchos negocios, buena parte de las visitas llega desde un celular: pide el cambio para el celular y revísalo en el celular antes de dar nada por bueno.
 
-### 11. Tipografía, color e íconos
+### 11. Tipografía, color e iconos
 
 Las palabras con que se pide cambiar las letras, los colores y las imágenes pequeñas de una página.
 
 - La ropa de la página: letras y colores que dicen quién es la marca
 - Familia tipográfica (*font family*), con serifa (*serif*) y sin serifa (*sans-serif*): cómo elegir y cuántas usar
 - Tamaño (*size*), peso (*weight*), interlineado (*line height*) y ancho de línea: lo que hace una lectura cómoda
-- Paleta de colores (*color palette*): primario, secundario, de acento y neutros
+- Paleta de colores (*color palette*): principal, secundario, de acento y neutros
 - Colores semánticos: el rojo de error, el verde de éxito, el ámbar de aviso y el azul de información
 - Contraste (*contrast*) y modo oscuro (*dark mode*): cómo se ve la misma paleta de noche
 - Íconos (*icons*): estilo lineal o relleno, tamaño y cuándo llevan texto
@@ -263,8 +263,8 @@ Las palabras con que se pide cambiar las letras, los colores y las imágenes peq
 **Laboratorios**
 
 - Probador de letras: cambia familia, tamaño, peso e interlineado de un texto de Alimentos Ejemplo y mira cuál combinación se lee mejor en el celular
-- Paleta con rol: asigna los colores de la marca a primario, acento, éxito y error y mira la página completa pintarse
-- Claro y oscuro: activa el modo oscuro y mira qué colores se rompen, qué íconos desaparecen y qué sombras sobran
+- Paleta con rol: asigna los colores de la marca a principal, acento, éxito y error y mira la página completa pintarse
+- Claro y oscuro: activa el modo oscuro y mira qué colores se rompen, qué iconos desaparecen y qué sombras sobran
 
 **La idea clave:** Pide la tipografía y el color por sus roles («color de acento», «texto secundario»), no por tonos sueltos: así cambian todos a la vez y combinan.
 
@@ -274,7 +274,7 @@ Qué es un sistema de diseño, por qué hace que una página se vea coherente y 
 
 - El manual de la cadena de tiendas: todas se ven igual porque siguen el mismo manual
 - Sistema de diseño (*design system*): reglas, componentes y documentación en un solo lugar
-- Tokens de diseño (*design tokens*): los valores con nombre, como «color primario» o «espacio mediano»
+- Tokens de diseño (*design tokens*): los valores con nombre, como «color principal» o «espacio mediano»
 - Biblioteca de componentes (*component library*) y guía de estilo (*style guide*): la diferencia entre ambas
 - Ejemplos públicos: Material Design de Google, Fluent de Microsoft, Carbon de IBM y Polaris de Shopify
 - Herramientas de diseño y de IA que usan estos sistemas: de un diseño en Figma a una página generada
@@ -283,7 +283,7 @@ Qué es un sistema de diseño, por qué hace que una página se vea coherente y 
 
 **Laboratorios**
 
-- Cambia un token, cambia todo: mueve el color primario y el radio de las esquinas y mira cómo se transforman a la vez los botones, las tarjetas y los campos de la página
+- Cambia un token, cambia todo: mueve el color principal y el radio de las esquinas y mira cómo se transforman a la vez los botones, las tarjetas y los campos de la página
 - Tres sistemas, el mismo botón: mira un botón y un campo en Material, Fluent y Carbon y compara cómo se llama y cómo se ve lo mismo
 - Página sin sistema: compara dos versiones de una página, una con reglas y otra donde cada botón es distinto, y cuenta las inconsistencias
 
@@ -313,7 +313,7 @@ Las cuatro prácticas básicas que puedes pedir y verificar sin ser técnico, y 
 
 **Prácticas**
 
-- Abre el verificador de contraste de WebAIM (webaim.org/resources/contrastchecker) y prueba el color del texto y del fondo de la página de tu empresa. Qué observar: qué razón da, si pasa el nivel AA y qué color de texto lo arregla
+- Abre el verificador de contraste de WebAIM y prueba el color del texto y del fondo de la página de tu empresa. Qué observar: qué razón da, si pasa el nivel AA y qué color de texto lo arregla
 
 **La idea clave:** La accesibilidad se pide y se verifica con cuatro cosas concretas, contraste, texto alternativo, teclado y foco visible, y se revisa antes de publicar, no después.
 
